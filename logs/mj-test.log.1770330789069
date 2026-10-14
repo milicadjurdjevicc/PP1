@@ -1,0 +1,90 @@
+INFO  23:30:16,749 - Compiling source file: C:\Users\milica\Desktop\ETF\PP1\projekat\workspace\MJCompiler\test\program.mj
+INFO  23:30:16,762 - #2 program
+INFO  23:30:16,762 - #15 MJProgram
+INFO  23:30:16,762 - #15 int
+INFO  23:30:16,763 - #15 x
+INFO  23:30:16,763 - #6 ;
+INFO  23:30:16,763 - #15 int
+INFO  23:30:16,764 - #15 y
+INFO  23:30:16,764 - #6 ;
+INFO  23:30:16,764 - #4 {
+INFO  23:30:16,764 - #15 int
+INFO  23:30:16,765 - #15 main
+INFO  23:30:16,765 - #7 (
+INFO  23:30:16,765 - #8 )
+INFO  23:30:16,766 - #4 {
+INFO  23:30:16,766 - #10 print
+INFO  23:30:16,766 - #7 (
+INFO  23:30:16,766 - #14 1
+INFO  23:30:16,766 - #8 )
+INFO  23:30:16,767 - #6 ;
+INFO  23:30:16,767 - #10 print
+INFO  23:30:16,767 - #7 (
+INFO  23:30:16,776 - #14 2
+INFO  23:30:16,776 - #8 )
+INFO  23:30:16,776 - #6 ;
+INFO  23:30:16,776 - #5 }
+INFO  23:30:16,776 - #5 }
+INFO  23:30:16,778 - Program(
+ MJProgram
+  VarDeclarations(
+    VarDeclarations(
+      NoVarDeclaration(
+      ) [NoVarDeclaration]
+      VarDecl(
+        Type(
+         int
+        ) [Type]
+       x
+      ) [VarDecl]
+    ) [VarDeclarations]
+    VarDecl(
+      Type(
+       int
+      ) [Type]
+     y
+    ) [VarDecl]
+  ) [VarDeclarations]
+  MethodDeclarations(
+    NoMethodDeclaration(
+    ) [NoMethodDeclaration]
+    MethodDecl(
+      Type(
+       int
+      ) [Type]
+     main
+      NoFormParams(
+      ) [NoFormParams]
+      NoVarDeclaration(
+      ) [NoVarDeclaration]
+      Statements(
+        Statements(
+          NoStat(
+          ) [NoStat]
+          PrintStat(
+            TermExpr(
+              Term(
+                Const(
+                 1
+                ) [Const]
+              ) [Term]
+            ) [TermExpr]
+          ) [PrintStat]
+        ) [Statements]
+        PrintStat(
+          TermExpr(
+            Term(
+              Const(
+               2
+              ) [Const]
+            ) [Term]
+          ) [TermExpr]
+        ) [PrintStat]
+      ) [Statements]
+    ) [MethodDecl]
+  ) [MethodDeclarations]
+) [Program]
+INFO  23:30:16,778 - ===================================
+INFO  23:30:16,779 - Prepoznata naredba print!
+INFO  23:30:16,779 - Prepoznata naredba print!
+INFO  23:30:16,779 -  Print count calls = 2

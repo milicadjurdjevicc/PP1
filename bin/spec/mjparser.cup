@@ -1,0 +1,429 @@
+package rs.ac.bg.etf.pp1;
+
+import java_cup.runtime.*; 
+import org.apache.log4j.*;
+import rs.ac.bg.etf.pp1.ast.*;
+
+
+parser code{:
+	
+	Logger log = Logger.getLogger(getClass());
+   
+   
+    // slede redefinisani metodi za prijavu gresaka radi izmene teksta poruke
+     
+    public void report_fatal_error(String message, Object info) throws java.lang.Exception {
+      done_parsing();
+      report_error(message, info);
+    }
+  
+    public void syntax_error(Symbol cur_token) {
+        report_error("\nSintaksna greska", cur_token);
+    }
+  
+    public void unrecovered_syntax_error(Symbol cur_token) throws java.lang.Exception {
+        report_fatal_error("Fatalna greska, parsiranje se ne moze nastaviti", cur_token);
+    }
+
+    public void report_error(String message, Object info) {
+    	StringBuilder msg = new StringBuilder(message); 
+    	if (info instanceof Symbol)
+            msg.append (" na liniji ").append(((Symbol)info).left);
+        log.error(msg.toString());
+    }
+	
+
+:}
+
+scan with{:
+	Symbol s = this.getScanner().next_token();
+	return s;
+:}
+
+terminal PROG, CONST, ENUM, CLASS, EXTENDS, ABSTRACT, VOID;
+terminal BREAK, CONTINUE, RETURN, IF, ELSE, READ, PRINT, SWITCH, CASE, LENGTH, FOR, NEW;
+terminal ASSIGN, OR, AND, MINUS, PLUS, MUL, DIV, MOD, INCREMENT, DECREMENT;
+terminal SEMI, COMMA, LBRACE, RBRACE, LBRACK, RBRACK, LPAREN, RPAREN, COLON, QUESTION, DOT;
+terminal LESS, NOTEQUAL, GREATER, GREATEREQUAL, LESSEQUAL, EQUAL;
+
+terminal String IDENT;
+terminal Character CharConstant;
+terminal Integer NumConstant;
+terminal Boolean BoolConstant;
+
+nonterminal DeclList, Declaration;
+nonterminal MethodDeclList, VarList, ConstDecl, VarDecl, ClassDecl, EnumDecl, EnumConstList, AbstractClassDecl;
+nonterminal TypeConstant, ConstList;
+nonterminal ClassMethods, ClassVars, ClassFlds, AbstractClassMethods, AbstractClassMethodList, AbstractMethodDecl, AbstractClassName, Abstract;
+nonterminal ReturnType, FormPars, StatementList, ActPars, ActualPars, FormalPars;
+nonterminal Statement, IfStatement, IfElseStatement, OnlyIfStatement, DesignatorStatement;
+nonterminal SwitchStatement, CaseStatementList, CaseStatement, SwitchStart;
+nonterminal ForStatement, ForStart, ForInitializer, ForAction, StartParams;
+nonterminal ReadStatement, PrintStatement, ReturnStatement, BreakStatement, ContinueStatement;
+nonterminal AssignOp, RelOp, AddOp, MulOp;
+nonterminal PrintArgument, IfStart, ElseStart, EndCondition, Or, Question, Colon, Lparen, Rparen, CaseStart, CaseConstant;
+
+nonterminal rs.etf.pp1.symboltable.concepts.Obj ProgramName, Program, MethodDecl;
+nonterminal rs.etf.pp1.symboltable.concepts.Obj Constant, Variable, EnumName, EnumConstant;
+nonterminal rs.etf.pp1.symboltable.concepts.Obj MethodName, FormPar, AbstractMethodName;
+nonterminal rs.etf.pp1.symboltable.concepts.Obj ClassName, Designator, Factor;
+nonterminal rs.etf.pp1.symboltable.concepts.Obj DDesignator, LDesignator;
+nonterminal rs.etf.pp1.symboltable.concepts.Obj Expr, NonternaryExpr, TernaryExpr, AddExpr;
+nonterminal rs.etf.pp1.symboltable.concepts.Obj Term, Condition, CondTerm, CondFact, ForCondition;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct Type;
+
+precedence left ELSE;
+
+start with Program;
+
+
+Program ::= (Program)PROG ProgramName:progName DeclList LBRACE MethodDeclList RBRACE;
+
+ProgramName ::= (ProgramName)IDENT:name;
+
+DeclList ::= (DeclarationList)DeclList Declaration
+			|
+			(EmptyDecList)/*epsilon*/
+			;
+			
+Declaration ::= (ConstDeclaration)ConstDecl
+			|
+			(VarDeclaration)VarDecl
+			| 
+			(ClassDeclaration)ClassDecl
+			|
+			(EnumDeclaration)EnumDecl
+			|
+			(AbstractClassDeclaration)AbstractClassDecl
+			;
+			
+ConstDecl ::= (ConstDecl)ConstList SEMI;
+			
+ConstList ::= (MultipleConstList)ConstList COMMA Constant
+				|
+				(SingleConstList)CONST Type:type Constant
+				;
+
+Constant ::= (Constant)IDENT:constName ASSIGN TypeConstant:constVal;
+
+TypeConstant::= (NumConst)NumConstant:numConstVal
+			|
+			(CharConst)CharConstant:charConstVal
+			|
+			(BoolConst)BoolConstant:boolConstVal
+			;
+			
+VarDecl ::= (VarDecl)Type VarList SEMI;			
+
+VarList ::= (MultipleVarList)VarList COMMA Variable
+				|
+				(SingleVarList)Variable
+				;
+				
+Variable ::= (SingleVariable)IDENT:varName
+			|
+			(ArrayVariable)IDENT:varName LBRACK RBRACK
+			;
+			
+EnumDecl ::= (EnumDecl)ENUM EnumName:enumName LBRACE EnumConstList RBRACE;
+
+EnumName ::= (EnumName)IDENT:enumName;
+
+EnumConstList ::= (MultipleEnumConst)EnumConstList COMMA EnumConstant
+			|
+			(SingleEnumConst)EnumConstant
+			;
+
+EnumConstant ::= (SimpleEnum)IDENT:enumName
+			|
+			(AssignEnum)IDENT:enumName ASSIGN NumConstant:enumValue
+			;
+			
+ClassDecl ::= (ClassDecl)ClassName:className LBRACE ClassFlds ClassMethods RBRACE;
+
+ClassName ::= (SimpleClassName)CLASS IDENT:className
+			|
+			(DerivedClassName)CLASS IDENT:className EXTENDS Type:parentType
+			;
+			
+ClassMethods ::= (ClassMethodList)LBRACE MethodDeclList RBRACE
+				|
+				(NoClassMethods)/*epsilon*/
+				;
+				
+ClassVars ::= (ClassVariableList)ClassVars VarDecl
+				|
+				(NoClassVariables)/*epsilon*/
+				;
+				
+ClassFlds ::= (ClassFlds) ClassVars;
+				
+AbstractClassDecl ::= (AbstractClassDecl)AbstractClassName LBRACE ClassFlds AbstractClassMethods RBRACE;
+
+AbstractClassName ::= (AbstractClassName) ABSTRACT ClassName;
+
+AbstractClassMethods ::= (AbstractMethodList)LBRACE AbstractClassMethodList RBRACE
+						|
+						(NoAbstractClassMethods)/*epsilon*/
+						;
+
+AbstractClassMethodList ::= (ConcreteMethodAdded)AbstractClassMethodList MethodDecl
+							|
+							(AbstractMethodAdded)AbstractClassMethodList AbstractMethodDecl SEMI
+							|
+							(SingleConcreteMethod)MethodDecl
+							|
+							(SingleAbstractMethod)AbstractMethodDecl SEMI
+							;
+							
+AbstractMethodDecl ::= (AbstractMethodDecl)AbstractMethodName LPAREN FormPars RPAREN;
+
+AbstractMethodName ::= Abstract ReturnType MethodName:methodName;
+
+Abstract ::= (Abstract) ABSTRACT;
+			
+ReturnType ::= (VoidReturn)VOID
+				|
+				(TypeReturn)Type
+				;
+				
+MethodDeclList ::= (MethodList)MethodDeclList MethodDecl 
+					|
+					(EmptyMethodList)/*epsilon*/
+					;
+					
+MethodDecl ::= (MethodDecl)ReturnType MethodName LPAREN FormPars RPAREN ClassVars LBRACE StatementList RBRACE;
+
+MethodName ::= (MethodName) IDENT:methName;
+			
+FormPars ::= (FormalParsList)FormalPars
+					|
+					(NoFormPars)/*epsilon*/
+					;
+					
+FormalPars ::= (FormParsList)FormalPars COMMA FormPar
+				|
+				(OneFormalPar)FormPar
+				;
+					
+FormPar ::= (FormPar)Type Variable:varName;
+
+Type ::= (Type)IDENT:type;
+
+StatementList ::= (MultipleStatementList)StatementList Statement
+					|
+					(EmptyStatementList)/*epsilon*/
+					;
+					
+Statement ::= (DesignatorStmt)DesignatorStatement SEMI
+			|
+			(IfStmt)IfStatement
+			|
+			(BreakStmt)BreakStatement
+			|
+			(ContinueStmt)ContinueStatement
+			|
+			(ReturnStmt)ReturnStatement
+			|
+			(ReadStmt)ReadStatement
+			|
+			(PrintStmt)PrintStatement
+			|
+			(SwitchStmt)SwitchStatement
+			|
+			(ForStmt)ForStatement
+			|
+			(MultipleStmt)LBRACE StatementList RBRACE
+			;
+			
+BreakStatement ::= (BreakStatement)BREAK SEMI;
+
+ContinueStatement ::= (ContinueStatement)CONTINUE SEMI;
+
+IfStatement ::= (OnlyIfStmt)OnlyIfStatement
+				|
+				(IfElseStmt)IfElseStatement
+				;
+			
+IfElseStatement ::= (IfElseStatement)IfStart LPAREN Condition EndCondition Statement ElseStart Statement;
+
+ElseStart ::= (ElseStart)ELSE;
+
+IfStart ::= (IfStart) IF;
+
+EndCondition ::= (EndCondition) RPAREN;
+			
+OnlyIfStatement ::= (OnlyIfStatement)IfStart LPAREN Condition EndCondition Statement;
+				
+ReadStatement ::= (ReadStatement)READ LPAREN LDesignator RPAREN SEMI;
+
+PrintStatement ::= (PrintStatement)PRINT LPAREN PrintArgument RPAREN SEMI;
+				
+PrintArgument ::= (MultiplePrintArgument)Expr COMMA NumConstant
+				|
+				(SinglePrintArgument)Expr
+				;
+				
+SwitchStatement ::= (SwitchStatement)SwitchStart LBRACE CaseStatementList RBRACE;	
+
+SwitchStart ::= (SwitchStart)SWITCH LPAREN Expr RPAREN;			
+				
+CaseStatementList ::= (MultipleCaseStatementList)CaseStatementList CaseStatement
+						|
+						(EmptyCaseStatementList)/*epsilon*/
+						;
+						
+CaseStatement ::= (CaseStatement)CaseConstant COLON StatementList;
+
+CaseConstant ::= (CaseConstant) CaseStart NumConstant;
+
+CaseStart ::= (CaseStart)CASE;
+
+ForStatement ::= (ForStatement)ForStart Statement;
+
+ForStart ::= (ForStart)FOR LPAREN ForInitializer SEMI ForCondition SEMI ForAction RPAREN;
+
+ForInitializer ::= (ForInitializerStmt)DesignatorStatement
+					|
+					(NoForInitializer)/*epsilon*/
+					;
+					
+ForCondition ::= (ForCond)Condition
+				|
+				(NoForCondition)/*epsilon*/
+				;
+				
+ForAction ::= (ForActionStmt)DesignatorStatement
+				|
+				(NoForAction)/*epsilon*/
+				;
+
+ReturnStatement ::= (ExprReturnStatement)RETURN Expr SEMI
+					|
+					(VoidReturnStatement)RETURN SEMI
+					;
+
+DesignatorStatement ::=  (AssignAction)LDesignator AssignOp Expr
+					|
+					(FunctionCallAction) DDesignator StartParams ActPars RPAREN
+					|
+					(IncrementAciton)LDesignator INCREMENT
+					|
+					(DecrementAction)LDesignator DECREMENT
+					;
+					
+LDesignator ::= (LDesignator) Designator;
+
+DDesignator ::= (DDesignator) Designator;
+
+ActPars ::= (ActualParams)ActualPars
+			|
+			(NoActualParams)/*epsilon*/
+			;
+					
+ActualPars ::= (ActParsList)ActualPars COMMA Expr
+					|
+					(OneActualPar) Expr
+					;
+					
+					
+Condition ::= (MultipleCondition)Condition Or CondTerm
+					|
+					(SingleCondition)CondTerm
+					;
+
+Or ::= (OrOp) OR;
+					
+CondTerm ::= (MultipleTermCondition)CondTerm AND CondFact
+				|
+				(SingleTermCondition)CondFact
+				;
+
+CondFact ::= (MultipleFactCondition)NonternaryExpr RelOp NonternaryExpr
+					|
+					(SimpleFactCondition)NonternaryExpr
+					;
+
+Expr::= (NTExpr)NonternaryExpr
+				|
+				(TExpr)TernaryExpr
+				;
+			
+NonternaryExpr::= (NonternaryExpr)AddExpr;
+				
+TernaryExpr::= (TernaryExpr)Condition Question Expr:exprFalse Colon Expr:exprTrue;
+
+Question ::= (Question)QUESTION;
+
+Colon ::= (Colon)COLON;
+		
+AddExpr::= (AddOperation)AddExpr AddOp Term
+				|
+				(SingleTerm)Term
+				|
+				(SignedTerm)MINUS Term
+				;
+				
+Term ::= (MulOperation)Term MulOp Factor
+		|
+		(SingleFactor)Factor
+		;
+	
+Factor ::= (DesignatorFact)DDesignator
+			|
+			(FunctionFactor)DDesignator StartParams ActPars RPAREN
+			|
+			(NumFactor)NumConstant
+			|
+			(CharFactor)CharConstant
+			|
+			(BoolFactor)BoolConstant
+			|
+			(ExprFactor)Lparen Expr Rparen
+			|
+			(NewArrayFactor)NEW Type LBRACK Expr RBRACK
+			|
+			(NewSimpleFactor)NEW Type
+			;
+			
+Lparen ::= (Lparen) LPAREN;
+
+Rparen ::= (Rparen) RPAREN;		
+
+StartParams ::= (StartParams) LPAREN;	
+				
+Designator ::= (AccessDesignator)Designator DOT IDENT:ident
+				|
+				(LengthDesignator)Designator DOT LENGTH
+				|
+				(ArrayAccessDesignator)Designator LBRACK Expr RBRACK
+				|
+				(IdentDesignator)IDENT:name 
+				;
+				
+AssignOp ::= (AssignOp)ASSIGN;
+
+RelOp ::= (EqualOp)EQUAL
+			|
+			(NotEqualOp)NOTEQUAL
+			|
+			(GreaterOp)GREATER
+			|
+			(GreaterEqualOp)GREATEREQUAL
+			|
+			(LessOp)LESS
+			|
+			(LessEqualOp)LESSEQUAL
+			;
+
+AddOp ::= (PlusOp)PLUS
+			|
+			(MinusOp)MINUS
+			;
+			
+MulOp ::= (MullOp)MUL
+			|
+			(DivOp)DIV
+			|
+			(ModOp)MOD
+			;

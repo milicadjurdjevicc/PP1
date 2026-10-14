@@ -1,0 +1,2124 @@
+INFO  22:11:01,135 - Compiling source file: C:\Users\milica\Desktop\ETF\PP1\projekat\workspace\MJCompiler\test\test301.mj
+INFO  22:11:01,173 - #2 program
+INFO  22:11:01,173 - #48 test301
+INFO  22:11:01,173 - #4 enum
+INFO  22:11:01,174 - #48 Broj
+INFO  22:11:01,174 - #33 {
+INFO  22:11:01,174 - #48 NULA
+INFO  22:11:01,174 - #32 ,
+INFO  22:11:01,175 - #48 JEDAN
+INFO  22:11:01,175 - #32 ,
+INFO  22:11:01,175 - #48 PET
+INFO  22:11:01,175 - #21 =
+INFO  22:11:01,175 - #50 5
+INFO  22:11:01,175 - #32 ,
+INFO  22:11:01,176 - #48 DESET
+INFO  22:11:01,176 - #21 =
+INFO  22:11:01,176 - #50 10
+INFO  22:11:01,176 - #34 }
+INFO  22:11:01,176 - #3 const
+INFO  22:11:01,178 - #48 int
+INFO  22:11:01,178 - #48 nula
+INFO  22:11:01,179 - #21 =
+INFO  22:11:01,187 - #50 0
+INFO  22:11:01,187 - #31 ;
+INFO  22:11:01,188 - #3 const
+INFO  22:11:01,189 - #48 int
+INFO  22:11:01,189 - #48 jedan
+INFO  22:11:01,189 - #21 =
+INFO  22:11:01,189 - #50 1
+INFO  22:11:01,189 - #31 ;
+INFO  22:11:01,190 - #3 const
+INFO  22:11:01,190 - #48 int
+INFO  22:11:01,190 - #48 pet
+INFO  22:11:01,190 - #21 =
+INFO  22:11:01,190 - #50 5
+INFO  22:11:01,190 - #31 ;
+INFO  22:11:01,191 - #48 int
+INFO  22:11:01,191 - #48 niz
+INFO  22:11:01,191 - #35 [
+INFO  22:11:01,191 - #36 ]
+INFO  22:11:01,191 - #31 ;
+INFO  22:11:01,191 - #48 char
+INFO  22:11:01,192 - #48 nizch
+INFO  22:11:01,193 - #35 [
+INFO  22:11:01,193 - #36 ]
+INFO  22:11:01,193 - #31 ;
+INFO  22:11:01,193 - #48 int
+INFO  22:11:01,193 - #48 a
+INFO  22:11:01,193 - #31 ;
+INFO  22:11:01,193 - #33 {
+INFO  22:11:01,194 - #8 void
+INFO  22:11:01,194 - #48 main
+INFO  22:11:01,195 - #37 (
+INFO  22:11:01,195 - #38 )
+INFO  22:11:01,196 - #48 int
+INFO  22:11:01,196 - #48 bodovi
+INFO  22:11:01,196 - #31 ;
+INFO  22:11:01,196 - #48 int
+INFO  22:11:01,196 - #48 temp
+INFO  22:11:01,196 - #31 ;
+INFO  22:11:01,197 - #48 Broj
+INFO  22:11:01,197 - #48 nula
+INFO  22:11:01,197 - #32 ,
+INFO  22:11:01,197 - #48 jedan
+INFO  22:11:01,197 - #31 ;
+INFO  22:11:01,197 - #48 bool
+INFO  22:11:01,197 - #48 bt
+INFO  22:11:01,197 - #31 ;
+INFO  22:11:01,198 - #33 {
+INFO  22:11:01,198 - #48 nula
+INFO  22:11:01,198 - #21 =
+INFO  22:11:01,200 - #48 Broj
+INFO  22:11:01,201 - #41 .
+INFO  22:11:01,201 - #48 NULA
+INFO  22:11:01,201 - #31 ;
+INFO  22:11:01,203 - #48 jedan
+INFO  22:11:01,203 - #21 =
+INFO  22:11:01,203 - #48 Broj
+INFO  22:11:01,203 - #41 .
+INFO  22:11:01,203 - #48 JEDAN
+INFO  22:11:01,203 - #31 ;
+INFO  22:11:01,204 - #48 bodovi
+INFO  22:11:01,204 - #21 =
+INFO  22:11:01,204 - #50 0
+INFO  22:11:01,204 - #31 ;
+INFO  22:11:01,204 - #48 bodovi
+INFO  22:11:01,204 - #29 ++
+INFO  22:11:01,204 - #31 ;
+INFO  22:11:01,205 - #48 bodovi
+INFO  22:11:01,205 - #21 =
+INFO  22:11:01,205 - #48 bodovi
+INFO  22:11:01,205 - #25 +
+INFO  22:11:01,205 - #48 jedan
+INFO  22:11:01,206 - #31 ;
+INFO  22:11:01,206 - #48 bodovi
+INFO  22:11:01,206 - #21 =
+INFO  22:11:01,206 - #48 bodovi
+INFO  22:11:01,206 - #26 *
+INFO  22:11:01,207 - #48 pet
+INFO  22:11:01,207 - #31 ;
+INFO  22:11:01,207 - #48 bodovi
+INFO  22:11:01,208 - #30 --
+INFO  22:11:01,208 - #31 ;
+INFO  22:11:01,208 - #15 print
+INFO  22:11:01,208 - #37 (
+INFO  22:11:01,208 - #48 bodovi
+INFO  22:11:01,208 - #38 )
+INFO  22:11:01,209 - #31 ;
+INFO  22:11:01,209 - #15 print
+INFO  22:11:01,209 - #37 (
+INFO  22:11:01,210 - #48 eol
+INFO  22:11:01,210 - #38 )
+INFO  22:11:01,210 - #31 ;
+INFO  22:11:01,210 - #48 niz
+INFO  22:11:01,210 - #21 =
+INFO  22:11:01,210 - #20 new
+INFO  22:11:01,210 - #48 int
+INFO  22:11:01,210 - #35 [
+INFO  22:11:01,210 - #50 3
+INFO  22:11:01,210 - #36 ]
+INFO  22:11:01,210 - #31 ;
+INFO  22:11:01,211 - #48 niz
+INFO  22:11:01,211 - #35 [
+INFO  22:11:01,211 - #48 nula
+INFO  22:11:01,211 - #36 ]
+INFO  22:11:01,211 - #21 =
+INFO  22:11:01,211 - #50 2
+INFO  22:11:01,211 - #31 ;
+INFO  22:11:01,211 - #48 niz
+INFO  22:11:01,212 - #35 [
+INFO  22:11:01,212 - #48 jedan
+INFO  22:11:01,212 - #36 ]
+INFO  22:11:01,212 - #21 =
+INFO  22:11:01,212 - #50 3
+INFO  22:11:01,212 - #31 ;
+INFO  22:11:01,212 - #48 niz
+INFO  22:11:01,212 - #35 [
+INFO  22:11:01,213 - #48 niz
+INFO  22:11:01,213 - #35 [
+INFO  22:11:01,213 - #48 nula
+INFO  22:11:01,213 - #36 ]
+INFO  22:11:01,213 - #36 ]
+INFO  22:11:01,213 - #21 =
+INFO  22:11:01,213 - #48 niz
+INFO  22:11:01,213 - #35 [
+INFO  22:11:01,213 - #50 1
+INFO  22:11:01,213 - #36 ]
+INFO  22:11:01,214 - #26 *
+INFO  22:11:01,214 - #50 4
+INFO  22:11:01,214 - #31 ;
+INFO  22:11:01,214 - #48 bodovi
+INFO  22:11:01,214 - #21 =
+INFO  22:11:01,214 - #48 niz
+INFO  22:11:01,214 - #35 [
+INFO  22:11:01,214 - #50 2
+INFO  22:11:01,214 - #36 ]
+INFO  22:11:01,214 - #27 /
+INFO  22:11:01,214 - #48 niz
+INFO  22:11:01,215 - #35 [
+INFO  22:11:01,215 - #50 0
+INFO  22:11:01,215 - #36 ]
+INFO  22:11:01,215 - #31 ;
+INFO  22:11:01,215 - #15 print
+INFO  22:11:01,215 - #37 (
+INFO  22:11:01,215 - #48 bodovi
+INFO  22:11:01,215 - #38 )
+INFO  22:11:01,216 - #31 ;
+INFO  22:11:01,216 - #15 print
+INFO  22:11:01,216 - #37 (
+INFO  22:11:01,216 - #48 eol
+INFO  22:11:01,216 - #38 )
+INFO  22:11:01,216 - #31 ;
+INFO  22:11:01,216 - #15 print
+INFO  22:11:01,216 - #37 (
+INFO  22:11:01,216 - #48 niz
+INFO  22:11:01,216 - #35 [
+INFO  22:11:01,216 - #50 2
+INFO  22:11:01,216 - #36 ]
+INFO  22:11:01,216 - #38 )
+INFO  22:11:01,217 - #31 ;
+INFO  22:11:01,217 - #15 print
+INFO  22:11:01,217 - #37 (
+INFO  22:11:01,217 - #48 eol
+INFO  22:11:01,217 - #38 )
+INFO  22:11:01,217 - #31 ;
+INFO  22:11:01,217 - #48 nizch
+INFO  22:11:01,217 - #21 =
+INFO  22:11:01,217 - #20 new
+INFO  22:11:01,217 - #48 char
+INFO  22:11:01,217 - #35 [
+INFO  22:11:01,217 - #50 3
+INFO  22:11:01,217 - #36 ]
+INFO  22:11:01,218 - #31 ;
+INFO  22:11:01,218 - #48 nizch
+INFO  22:11:01,218 - #35 [
+INFO  22:11:01,218 - #50 0
+INFO  22:11:01,218 - #36 ]
+INFO  22:11:01,219 - #21 =
+INFO  22:11:01,219 - #49 a
+INFO  22:11:01,219 - #31 ;
+INFO  22:11:01,219 - #48 nizch
+INFO  22:11:01,219 - #35 [
+INFO  22:11:01,219 - #48 jedan
+INFO  22:11:01,219 - #36 ]
+INFO  22:11:01,219 - #21 =
+INFO  22:11:01,219 - #49 b
+INFO  22:11:01,220 - #31 ;
+INFO  22:11:01,220 - #48 nizch
+INFO  22:11:01,220 - #35 [
+INFO  22:11:01,220 - #48 pet
+INFO  22:11:01,220 - #24 -
+INFO  22:11:01,220 - #50 3
+INFO  22:11:01,221 - #36 ]
+INFO  22:11:01,221 - #21 =
+INFO  22:11:01,221 - #49 c
+INFO  22:11:01,221 - #31 ;
+INFO  22:11:01,221 - #15 print
+INFO  22:11:01,221 - #37 (
+INFO  22:11:01,221 - #48 nizch
+INFO  22:11:01,221 - #35 [
+INFO  22:11:01,221 - #50 1
+INFO  22:11:01,221 - #36 ]
+INFO  22:11:01,221 - #38 )
+INFO  22:11:01,221 - #31 ;
+INFO  22:11:01,222 - #15 print
+INFO  22:11:01,222 - #37 (
+INFO  22:11:01,222 - #48 eol
+INFO  22:11:01,222 - #38 )
+INFO  22:11:01,222 - #31 ;
+INFO  22:11:01,222 - #15 print
+INFO  22:11:01,222 - #37 (
+INFO  22:11:01,222 - #48 nizch
+INFO  22:11:01,222 - #35 [
+INFO  22:11:01,222 - #48 jedan
+INFO  22:11:01,222 - #26 *
+INFO  22:11:01,222 - #50 2
+INFO  22:11:01,222 - #36 ]
+INFO  22:11:01,222 - #38 )
+INFO  22:11:01,223 - #31 ;
+INFO  22:11:01,223 - #15 print
+INFO  22:11:01,223 - #37 (
+INFO  22:11:01,223 - #48 eol
+INFO  22:11:01,223 - #38 )
+INFO  22:11:01,223 - #31 ;
+INFO  22:11:01,223 - #15 print
+INFO  22:11:01,223 - #37 (
+INFO  22:11:01,223 - #48 ord
+INFO  22:11:01,223 - #37 (
+INFO  22:11:01,223 - #48 nizch
+INFO  22:11:01,223 - #35 [
+INFO  22:11:01,223 - #50 0
+INFO  22:11:01,223 - #36 ]
+INFO  22:11:01,223 - #38 )
+INFO  22:11:01,224 - #38 )
+INFO  22:11:01,224 - #31 ;
+INFO  22:11:01,224 - #15 print
+INFO  22:11:01,224 - #37 (
+INFO  22:11:01,224 - #48 nizch
+INFO  22:11:01,224 - #41 .
+INFO  22:11:01,224 - #18 length
+INFO  22:11:01,225 - #38 )
+INFO  22:11:01,225 - #31 ;
+INFO  22:11:01,225 - #15 print
+INFO  22:11:01,225 - #37 (
+INFO  22:11:01,225 - #48 niz
+INFO  22:11:01,225 - #41 .
+INFO  22:11:01,225 - #18 length
+INFO  22:11:01,225 - #38 )
+INFO  22:11:01,225 - #31 ;
+INFO  22:11:01,225 - #48 a
+INFO  22:11:01,226 - #21 =
+INFO  22:11:01,226 - #50 1
+INFO  22:11:01,226 - #31 ;
+INFO  22:11:01,226 - #14 read
+INFO  22:11:01,226 - #37 (
+INFO  22:11:01,226 - #48 bodovi
+INFO  22:11:01,226 - #38 )
+INFO  22:11:01,226 - #31 ;
+INFO  22:11:01,226 - #48 bodovi
+INFO  22:11:01,227 - #21 =
+INFO  22:11:01,227 - #24 -
+INFO  22:11:01,227 - #48 bodovi
+INFO  22:11:01,227 - #25 +
+INFO  22:11:01,228 - #37 (
+INFO  22:11:01,228 - #48 pet
+INFO  22:11:01,228 - #26 *
+INFO  22:11:01,228 - #48 a
+INFO  22:11:01,228 - #27 /
+INFO  22:11:01,228 - #50 2
+INFO  22:11:01,228 - #24 -
+INFO  22:11:01,228 - #48 nula
+INFO  22:11:01,228 - #38 )
+INFO  22:11:01,229 - #26 *
+INFO  22:11:01,229 - #48 bodovi
+INFO  22:11:01,229 - #24 -
+INFO  22:11:01,229 - #37 (
+INFO  22:11:01,229 - #50 3
+INFO  22:11:01,229 - #28 %
+INFO  22:11:01,229 - #50 2
+INFO  22:11:01,229 - #25 +
+INFO  22:11:01,230 - #50 3
+INFO  22:11:01,230 - #26 *
+INFO  22:11:01,230 - #50 2
+INFO  22:11:01,230 - #24 -
+INFO  22:11:01,230 - #50 7
+INFO  22:11:01,230 - #38 )
+INFO  22:11:01,230 - #31 ;
+INFO  22:11:01,230 - #15 print
+INFO  22:11:01,231 - #37 (
+INFO  22:11:01,231 - #48 bodovi
+INFO  22:11:01,231 - #38 )
+INFO  22:11:01,231 - #31 ;
+INFO  22:11:01,231 - #14 read
+INFO  22:11:01,232 - #37 (
+INFO  22:11:01,232 - #48 bodovi
+INFO  22:11:01,232 - #38 )
+INFO  22:11:01,232 - #31 ;
+INFO  22:11:01,232 - #48 bt
+INFO  22:11:01,232 - #21 =
+INFO  22:11:01,232 - #51 true
+INFO  22:11:01,232 - #31 ;
+INFO  22:11:01,233 - #15 print
+INFO  22:11:01,233 - #37 (
+INFO  22:11:01,233 - #48 bt
+INFO  22:11:01,233 - #40 ?
+INFO  22:11:01,234 - #48 bodovi
+INFO  22:11:01,234 - #39 :
+INFO  22:11:01,234 - #48 bodovi
+INFO  22:11:01,234 - #25 +
+INFO  22:11:01,234 - #50 10
+INFO  22:11:01,234 - #38 )
+INFO  22:11:01,235 - #31 ;
+INFO  22:11:01,235 - #15 print
+INFO  22:11:01,235 - #37 (
+INFO  22:11:01,235 - #51 false
+INFO  22:11:01,235 - #40 ?
+INFO  22:11:01,235 - #48 bodovi
+INFO  22:11:01,236 - #25 +
+INFO  22:11:01,236 - #50 20
+INFO  22:11:01,236 - #39 :
+INFO  22:11:01,236 - #48 bodovi
+INFO  22:11:01,236 - #25 +
+INFO  22:11:01,236 - #50 30
+INFO  22:11:01,236 - #38 )
+INFO  22:11:01,236 - #31 ;
+INFO  22:11:01,236 - #15 print
+INFO  22:11:01,236 - #37 (
+INFO  22:11:01,236 - #48 bodovi
+INFO  22:11:01,236 - #44 >
+INFO  22:11:01,237 - #50 10
+INFO  22:11:01,237 - #40 ?
+INFO  22:11:01,238 - #49 +
+INFO  22:11:01,238 - #39 :
+INFO  22:11:01,238 - #49 -
+INFO  22:11:01,238 - #38 )
+INFO  22:11:01,238 - #31 ;
+INFO  22:11:01,238 - #34 }
+INFO  22:11:01,238 - #34 }
+INFO  22:11:01,249 - Program(
+ test301
+  DeclarationList(
+    DeclarationList(
+      DeclarationList(
+        DeclarationList(
+          DeclarationList(
+            DeclarationList(
+              DeclarationList(
+                EmptyDecList(
+                ) [EmptyDecList]
+                EnumDeclaration(
+                  EnumDecl(
+                   Broj
+                    MultipleEnumConst(
+                      MultipleEnumConst(
+                        MultipleEnumConst(
+                          SingleEnumConst(
+                            SimpleEnum(
+                             NULA
+                            ) [SimpleEnum]
+                          ) [SingleEnumConst]
+                          SimpleEnum(
+                           JEDAN
+                          ) [SimpleEnum]
+                        ) [MultipleEnumConst]
+                        AssignEnum(
+                         PET
+                         5
+                        ) [AssignEnum]
+                      ) [MultipleEnumConst]
+                      AssignEnum(
+                       DESET
+                       10
+                      ) [AssignEnum]
+                    ) [MultipleEnumConst]
+                  ) [EnumDecl]
+                ) [EnumDeclaration]
+              ) [DeclarationList]
+              ConstDeclaration(
+                ConstDecl(
+                  SingleConstList(
+                    Type(
+                     int
+                    ) [Type]
+                    Constant(
+                     nula
+                      NumConstant(
+                       0
+                      ) [NumConstant]
+                    ) [Constant]
+                  ) [SingleConstList]
+                ) [ConstDecl]
+              ) [ConstDeclaration]
+            ) [DeclarationList]
+            ConstDeclaration(
+              ConstDecl(
+                SingleConstList(
+                  Type(
+                   int
+                  ) [Type]
+                  Constant(
+                   jedan
+                    NumConstant(
+                     1
+                    ) [NumConstant]
+                  ) [Constant]
+                ) [SingleConstList]
+              ) [ConstDecl]
+            ) [ConstDeclaration]
+          ) [DeclarationList]
+          ConstDeclaration(
+            ConstDecl(
+              SingleConstList(
+                Type(
+                 int
+                ) [Type]
+                Constant(
+                 pet
+                  NumConstant(
+                   5
+                  ) [NumConstant]
+                ) [Constant]
+              ) [SingleConstList]
+            ) [ConstDecl]
+          ) [ConstDeclaration]
+        ) [DeclarationList]
+        VarDeclaration(
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              ArrayVariable(
+               niz
+              ) [ArrayVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [VarDeclaration]
+      ) [DeclarationList]
+      VarDeclaration(
+        VarDecl(
+          Type(
+           char
+          ) [Type]
+          SingleVarList(
+            ArrayVariable(
+             nizch
+            ) [ArrayVariable]
+          ) [SingleVarList]
+        ) [VarDecl]
+      ) [VarDeclaration]
+    ) [DeclarationList]
+    VarDeclaration(
+      VarDecl(
+        Type(
+         int
+        ) [Type]
+        SingleVarList(
+          SingleVariable(
+           a
+          ) [SingleVariable]
+        ) [SingleVarList]
+      ) [VarDecl]
+    ) [VarDeclaration]
+  ) [DeclarationList]
+  MethodList(
+    EmptyMethodList(
+    ) [EmptyMethodList]
+    MethodDecl(
+      VoidReturn(
+      ) [VoidReturn]
+     main
+      NoFormPars(
+      ) [NoFormPars]
+      ClassVariableList(
+        ClassVariableList(
+          ClassVariableList(
+            ClassVariableList(
+              NoClassVariables(
+              ) [NoClassVariables]
+              VarDecl(
+                Type(
+                 int
+                ) [Type]
+                SingleVarList(
+                  SingleVariable(
+                   bodovi
+                  ) [SingleVariable]
+                ) [SingleVarList]
+              ) [VarDecl]
+            ) [ClassVariableList]
+            VarDecl(
+              Type(
+               int
+              ) [Type]
+              SingleVarList(
+                SingleVariable(
+                 temp
+                ) [SingleVariable]
+              ) [SingleVarList]
+            ) [VarDecl]
+          ) [ClassVariableList]
+          VarDecl(
+            Type(
+             Broj
+            ) [Type]
+            MultipleVarList(
+              SingleVarList(
+                SingleVariable(
+                 nula
+                ) [SingleVariable]
+              ) [SingleVarList]
+              SingleVariable(
+               jedan
+              ) [SingleVariable]
+            ) [MultipleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        VarDecl(
+          Type(
+           bool
+          ) [Type]
+          SingleVarList(
+            SingleVariable(
+             bt
+            ) [SingleVariable]
+          ) [SingleVarList]
+        ) [VarDecl]
+      ) [ClassVariableList]
+      MultipleStatementList(
+        MultipleStatementList(
+          MultipleStatementList(
+            MultipleStatementList(
+              MultipleStatementList(
+                MultipleStatementList(
+                  MultipleStatementList(
+                    MultipleStatementList(
+                      MultipleStatementList(
+                        MultipleStatementList(
+                          MultipleStatementList(
+                            MultipleStatementList(
+                              MultipleStatementList(
+                                MultipleStatementList(
+                                  MultipleStatementList(
+                                    MultipleStatementList(
+                                      MultipleStatementList(
+                                        MultipleStatementList(
+                                          MultipleStatementList(
+                                            MultipleStatementList(
+                                              MultipleStatementList(
+                                                MultipleStatementList(
+                                                  MultipleStatementList(
+                                                    MultipleStatementList(
+                                                      MultipleStatementList(
+                                                        MultipleStatementList(
+                                                          MultipleStatementList(
+                                                            MultipleStatementList(
+                                                              MultipleStatementList(
+                                                                MultipleStatementList(
+                                                                  MultipleStatementList(
+                                                                    MultipleStatementList(
+                                                                      MultipleStatementList(
+                                                                        MultipleStatementList(
+                                                                          MultipleStatementList(
+                                                                            MultipleStatementList(
+                                                                              MultipleStatementList(
+                                                                                MultipleStatementList(
+                                                                                  EmptyStatementList(
+                                                                                  ) [EmptyStatementList]
+                                                                                  DesignatorStmt(
+                                                                                    DesignatorStatement(
+                                                                                      IdentDesignator(
+                                                                                       nula
+                                                                                      ) [IdentDesignator]
+                                                                                      AssignAction(
+                                                                                        AssignOp(
+                                                                                        ) [AssignOp]
+                                                                                        NTExpr(
+                                                                                          NonternaryExpr(
+                                                                                            SingleTerm(
+                                                                                              NoSign(
+                                                                                              ) [NoSign]
+                                                                                              SingleFactor(
+                                                                                                DesignatorFact(
+                                                                                                  AccessDesignator(
+                                                                                                    IdentDesignator(
+                                                                                                     Broj
+                                                                                                    ) [IdentDesignator]
+                                                                                                   NULA
+                                                                                                  ) [AccessDesignator]
+                                                                                                  DesignatorFactor(
+                                                                                                  ) [DesignatorFactor]
+                                                                                                ) [DesignatorFact]
+                                                                                              ) [SingleFactor]
+                                                                                            ) [SingleTerm]
+                                                                                          ) [NonternaryExpr]
+                                                                                        ) [NTExpr]
+                                                                                      ) [AssignAction]
+                                                                                    ) [DesignatorStatement]
+                                                                                  ) [DesignatorStmt]
+                                                                                ) [MultipleStatementList]
+                                                                                DesignatorStmt(
+                                                                                  DesignatorStatement(
+                                                                                    IdentDesignator(
+                                                                                     jedan
+                                                                                    ) [IdentDesignator]
+                                                                                    AssignAction(
+                                                                                      AssignOp(
+                                                                                      ) [AssignOp]
+                                                                                      NTExpr(
+                                                                                        NonternaryExpr(
+                                                                                          SingleTerm(
+                                                                                            NoSign(
+                                                                                            ) [NoSign]
+                                                                                            SingleFactor(
+                                                                                              DesignatorFact(
+                                                                                                AccessDesignator(
+                                                                                                  IdentDesignator(
+                                                                                                   Broj
+                                                                                                  ) [IdentDesignator]
+                                                                                                 JEDAN
+                                                                                                ) [AccessDesignator]
+                                                                                                DesignatorFactor(
+                                                                                                ) [DesignatorFactor]
+                                                                                              ) [DesignatorFact]
+                                                                                            ) [SingleFactor]
+                                                                                          ) [SingleTerm]
+                                                                                        ) [NonternaryExpr]
+                                                                                      ) [NTExpr]
+                                                                                    ) [AssignAction]
+                                                                                  ) [DesignatorStatement]
+                                                                                ) [DesignatorStmt]
+                                                                              ) [MultipleStatementList]
+                                                                              DesignatorStmt(
+                                                                                DesignatorStatement(
+                                                                                  IdentDesignator(
+                                                                                   bodovi
+                                                                                  ) [IdentDesignator]
+                                                                                  AssignAction(
+                                                                                    AssignOp(
+                                                                                    ) [AssignOp]
+                                                                                    NTExpr(
+                                                                                      NonternaryExpr(
+                                                                                        SingleTerm(
+                                                                                          NoSign(
+                                                                                          ) [NoSign]
+                                                                                          SingleFactor(
+                                                                                            NumFactor(
+                                                                                             0
+                                                                                            ) [NumFactor]
+                                                                                          ) [SingleFactor]
+                                                                                        ) [SingleTerm]
+                                                                                      ) [NonternaryExpr]
+                                                                                    ) [NTExpr]
+                                                                                  ) [AssignAction]
+                                                                                ) [DesignatorStatement]
+                                                                              ) [DesignatorStmt]
+                                                                            ) [MultipleStatementList]
+                                                                            DesignatorStmt(
+                                                                              DesignatorStatement(
+                                                                                IdentDesignator(
+                                                                                 bodovi
+                                                                                ) [IdentDesignator]
+                                                                                IncrementAciton(
+                                                                                ) [IncrementAciton]
+                                                                              ) [DesignatorStatement]
+                                                                            ) [DesignatorStmt]
+                                                                          ) [MultipleStatementList]
+                                                                          DesignatorStmt(
+                                                                            DesignatorStatement(
+                                                                              IdentDesignator(
+                                                                               bodovi
+                                                                              ) [IdentDesignator]
+                                                                              AssignAction(
+                                                                                AssignOp(
+                                                                                ) [AssignOp]
+                                                                                NTExpr(
+                                                                                  NonternaryExpr(
+                                                                                    AddOperation(
+                                                                                      SingleTerm(
+                                                                                        NoSign(
+                                                                                        ) [NoSign]
+                                                                                        SingleFactor(
+                                                                                          DesignatorFact(
+                                                                                            IdentDesignator(
+                                                                                             bodovi
+                                                                                            ) [IdentDesignator]
+                                                                                            DesignatorFactor(
+                                                                                            ) [DesignatorFactor]
+                                                                                          ) [DesignatorFact]
+                                                                                        ) [SingleFactor]
+                                                                                      ) [SingleTerm]
+                                                                                      PlusOp(
+                                                                                      ) [PlusOp]
+                                                                                      SingleFactor(
+                                                                                        DesignatorFact(
+                                                                                          IdentDesignator(
+                                                                                           jedan
+                                                                                          ) [IdentDesignator]
+                                                                                          DesignatorFactor(
+                                                                                          ) [DesignatorFactor]
+                                                                                        ) [DesignatorFact]
+                                                                                      ) [SingleFactor]
+                                                                                    ) [AddOperation]
+                                                                                  ) [NonternaryExpr]
+                                                                                ) [NTExpr]
+                                                                              ) [AssignAction]
+                                                                            ) [DesignatorStatement]
+                                                                          ) [DesignatorStmt]
+                                                                        ) [MultipleStatementList]
+                                                                        DesignatorStmt(
+                                                                          DesignatorStatement(
+                                                                            IdentDesignator(
+                                                                             bodovi
+                                                                            ) [IdentDesignator]
+                                                                            AssignAction(
+                                                                              AssignOp(
+                                                                              ) [AssignOp]
+                                                                              NTExpr(
+                                                                                NonternaryExpr(
+                                                                                  SingleTerm(
+                                                                                    NoSign(
+                                                                                    ) [NoSign]
+                                                                                    MulOperation(
+                                                                                      SingleFactor(
+                                                                                        DesignatorFact(
+                                                                                          IdentDesignator(
+                                                                                           bodovi
+                                                                                          ) [IdentDesignator]
+                                                                                          DesignatorFactor(
+                                                                                          ) [DesignatorFactor]
+                                                                                        ) [DesignatorFact]
+                                                                                      ) [SingleFactor]
+                                                                                      MulOp(
+                                                                                      ) [MulOp]
+                                                                                      DesignatorFact(
+                                                                                        IdentDesignator(
+                                                                                         pet
+                                                                                        ) [IdentDesignator]
+                                                                                        DesignatorFactor(
+                                                                                        ) [DesignatorFactor]
+                                                                                      ) [DesignatorFact]
+                                                                                    ) [MulOperation]
+                                                                                  ) [SingleTerm]
+                                                                                ) [NonternaryExpr]
+                                                                              ) [NTExpr]
+                                                                            ) [AssignAction]
+                                                                          ) [DesignatorStatement]
+                                                                        ) [DesignatorStmt]
+                                                                      ) [MultipleStatementList]
+                                                                      DesignatorStmt(
+                                                                        DesignatorStatement(
+                                                                          IdentDesignator(
+                                                                           bodovi
+                                                                          ) [IdentDesignator]
+                                                                          DecrementAction(
+                                                                          ) [DecrementAction]
+                                                                        ) [DesignatorStatement]
+                                                                      ) [DesignatorStmt]
+                                                                    ) [MultipleStatementList]
+                                                                    PrintStmt(
+                                                                      PrintStatement(
+                                                                        SinglePrintArgument(
+                                                                          NTExpr(
+                                                                            NonternaryExpr(
+                                                                              SingleTerm(
+                                                                                NoSign(
+                                                                                ) [NoSign]
+                                                                                SingleFactor(
+                                                                                  DesignatorFact(
+                                                                                    IdentDesignator(
+                                                                                     bodovi
+                                                                                    ) [IdentDesignator]
+                                                                                    DesignatorFactor(
+                                                                                    ) [DesignatorFactor]
+                                                                                  ) [DesignatorFact]
+                                                                                ) [SingleFactor]
+                                                                              ) [SingleTerm]
+                                                                            ) [NonternaryExpr]
+                                                                          ) [NTExpr]
+                                                                        ) [SinglePrintArgument]
+                                                                      ) [PrintStatement]
+                                                                    ) [PrintStmt]
+                                                                  ) [MultipleStatementList]
+                                                                  PrintStmt(
+                                                                    PrintStatement(
+                                                                      SinglePrintArgument(
+                                                                        NTExpr(
+                                                                          NonternaryExpr(
+                                                                            SingleTerm(
+                                                                              NoSign(
+                                                                              ) [NoSign]
+                                                                              SingleFactor(
+                                                                                DesignatorFact(
+                                                                                  IdentDesignator(
+                                                                                   eol
+                                                                                  ) [IdentDesignator]
+                                                                                  DesignatorFactor(
+                                                                                  ) [DesignatorFactor]
+                                                                                ) [DesignatorFact]
+                                                                              ) [SingleFactor]
+                                                                            ) [SingleTerm]
+                                                                          ) [NonternaryExpr]
+                                                                        ) [NTExpr]
+                                                                      ) [SinglePrintArgument]
+                                                                    ) [PrintStatement]
+                                                                  ) [PrintStmt]
+                                                                ) [MultipleStatementList]
+                                                                DesignatorStmt(
+                                                                  DesignatorStatement(
+                                                                    IdentDesignator(
+                                                                     niz
+                                                                    ) [IdentDesignator]
+                                                                    AssignAction(
+                                                                      AssignOp(
+                                                                      ) [AssignOp]
+                                                                      NTExpr(
+                                                                        NonternaryExpr(
+                                                                          SingleTerm(
+                                                                            NoSign(
+                                                                            ) [NoSign]
+                                                                            SingleFactor(
+                                                                              NewFactor(
+                                                                                Type(
+                                                                                 int
+                                                                                ) [Type]
+                                                                                NewArrayFactor(
+                                                                                  NTExpr(
+                                                                                    NonternaryExpr(
+                                                                                      SingleTerm(
+                                                                                        NoSign(
+                                                                                        ) [NoSign]
+                                                                                        SingleFactor(
+                                                                                          NumFactor(
+                                                                                           3
+                                                                                          ) [NumFactor]
+                                                                                        ) [SingleFactor]
+                                                                                      ) [SingleTerm]
+                                                                                    ) [NonternaryExpr]
+                                                                                  ) [NTExpr]
+                                                                                ) [NewArrayFactor]
+                                                                              ) [NewFactor]
+                                                                            ) [SingleFactor]
+                                                                          ) [SingleTerm]
+                                                                        ) [NonternaryExpr]
+                                                                      ) [NTExpr]
+                                                                    ) [AssignAction]
+                                                                  ) [DesignatorStatement]
+                                                                ) [DesignatorStmt]
+                                                              ) [MultipleStatementList]
+                                                              DesignatorStmt(
+                                                                DesignatorStatement(
+                                                                  ArrayAccessDesignator(
+                                                                    IdentDesignator(
+                                                                     niz
+                                                                    ) [IdentDesignator]
+                                                                    NTExpr(
+                                                                      NonternaryExpr(
+                                                                        SingleTerm(
+                                                                          NoSign(
+                                                                          ) [NoSign]
+                                                                          SingleFactor(
+                                                                            DesignatorFact(
+                                                                              IdentDesignator(
+                                                                               nula
+                                                                              ) [IdentDesignator]
+                                                                              DesignatorFactor(
+                                                                              ) [DesignatorFactor]
+                                                                            ) [DesignatorFact]
+                                                                          ) [SingleFactor]
+                                                                        ) [SingleTerm]
+                                                                      ) [NonternaryExpr]
+                                                                    ) [NTExpr]
+                                                                  ) [ArrayAccessDesignator]
+                                                                  AssignAction(
+                                                                    AssignOp(
+                                                                    ) [AssignOp]
+                                                                    NTExpr(
+                                                                      NonternaryExpr(
+                                                                        SingleTerm(
+                                                                          NoSign(
+                                                                          ) [NoSign]
+                                                                          SingleFactor(
+                                                                            NumFactor(
+                                                                             2
+                                                                            ) [NumFactor]
+                                                                          ) [SingleFactor]
+                                                                        ) [SingleTerm]
+                                                                      ) [NonternaryExpr]
+                                                                    ) [NTExpr]
+                                                                  ) [AssignAction]
+                                                                ) [DesignatorStatement]
+                                                              ) [DesignatorStmt]
+                                                            ) [MultipleStatementList]
+                                                            DesignatorStmt(
+                                                              DesignatorStatement(
+                                                                ArrayAccessDesignator(
+                                                                  IdentDesignator(
+                                                                   niz
+                                                                  ) [IdentDesignator]
+                                                                  NTExpr(
+                                                                    NonternaryExpr(
+                                                                      SingleTerm(
+                                                                        NoSign(
+                                                                        ) [NoSign]
+                                                                        SingleFactor(
+                                                                          DesignatorFact(
+                                                                            IdentDesignator(
+                                                                             jedan
+                                                                            ) [IdentDesignator]
+                                                                            DesignatorFactor(
+                                                                            ) [DesignatorFactor]
+                                                                          ) [DesignatorFact]
+                                                                        ) [SingleFactor]
+                                                                      ) [SingleTerm]
+                                                                    ) [NonternaryExpr]
+                                                                  ) [NTExpr]
+                                                                ) [ArrayAccessDesignator]
+                                                                AssignAction(
+                                                                  AssignOp(
+                                                                  ) [AssignOp]
+                                                                  NTExpr(
+                                                                    NonternaryExpr(
+                                                                      SingleTerm(
+                                                                        NoSign(
+                                                                        ) [NoSign]
+                                                                        SingleFactor(
+                                                                          NumFactor(
+                                                                           3
+                                                                          ) [NumFactor]
+                                                                        ) [SingleFactor]
+                                                                      ) [SingleTerm]
+                                                                    ) [NonternaryExpr]
+                                                                  ) [NTExpr]
+                                                                ) [AssignAction]
+                                                              ) [DesignatorStatement]
+                                                            ) [DesignatorStmt]
+                                                          ) [MultipleStatementList]
+                                                          DesignatorStmt(
+                                                            DesignatorStatement(
+                                                              ArrayAccessDesignator(
+                                                                IdentDesignator(
+                                                                 niz
+                                                                ) [IdentDesignator]
+                                                                NTExpr(
+                                                                  NonternaryExpr(
+                                                                    SingleTerm(
+                                                                      NoSign(
+                                                                      ) [NoSign]
+                                                                      SingleFactor(
+                                                                        DesignatorFact(
+                                                                          ArrayAccessDesignator(
+                                                                            IdentDesignator(
+                                                                             niz
+                                                                            ) [IdentDesignator]
+                                                                            NTExpr(
+                                                                              NonternaryExpr(
+                                                                                SingleTerm(
+                                                                                  NoSign(
+                                                                                  ) [NoSign]
+                                                                                  SingleFactor(
+                                                                                    DesignatorFact(
+                                                                                      IdentDesignator(
+                                                                                       nula
+                                                                                      ) [IdentDesignator]
+                                                                                      DesignatorFactor(
+                                                                                      ) [DesignatorFactor]
+                                                                                    ) [DesignatorFact]
+                                                                                  ) [SingleFactor]
+                                                                                ) [SingleTerm]
+                                                                              ) [NonternaryExpr]
+                                                                            ) [NTExpr]
+                                                                          ) [ArrayAccessDesignator]
+                                                                          DesignatorFactor(
+                                                                          ) [DesignatorFactor]
+                                                                        ) [DesignatorFact]
+                                                                      ) [SingleFactor]
+                                                                    ) [SingleTerm]
+                                                                  ) [NonternaryExpr]
+                                                                ) [NTExpr]
+                                                              ) [ArrayAccessDesignator]
+                                                              AssignAction(
+                                                                AssignOp(
+                                                                ) [AssignOp]
+                                                                NTExpr(
+                                                                  NonternaryExpr(
+                                                                    SingleTerm(
+                                                                      NoSign(
+                                                                      ) [NoSign]
+                                                                      MulOperation(
+                                                                        SingleFactor(
+                                                                          DesignatorFact(
+                                                                            ArrayAccessDesignator(
+                                                                              IdentDesignator(
+                                                                               niz
+                                                                              ) [IdentDesignator]
+                                                                              NTExpr(
+                                                                                NonternaryExpr(
+                                                                                  SingleTerm(
+                                                                                    NoSign(
+                                                                                    ) [NoSign]
+                                                                                    SingleFactor(
+                                                                                      NumFactor(
+                                                                                       1
+                                                                                      ) [NumFactor]
+                                                                                    ) [SingleFactor]
+                                                                                  ) [SingleTerm]
+                                                                                ) [NonternaryExpr]
+                                                                              ) [NTExpr]
+                                                                            ) [ArrayAccessDesignator]
+                                                                            DesignatorFactor(
+                                                                            ) [DesignatorFactor]
+                                                                          ) [DesignatorFact]
+                                                                        ) [SingleFactor]
+                                                                        MulOp(
+                                                                        ) [MulOp]
+                                                                        NumFactor(
+                                                                         4
+                                                                        ) [NumFactor]
+                                                                      ) [MulOperation]
+                                                                    ) [SingleTerm]
+                                                                  ) [NonternaryExpr]
+                                                                ) [NTExpr]
+                                                              ) [AssignAction]
+                                                            ) [DesignatorStatement]
+                                                          ) [DesignatorStmt]
+                                                        ) [MultipleStatementList]
+                                                        DesignatorStmt(
+                                                          DesignatorStatement(
+                                                            IdentDesignator(
+                                                             bodovi
+                                                            ) [IdentDesignator]
+                                                            AssignAction(
+                                                              AssignOp(
+                                                              ) [AssignOp]
+                                                              NTExpr(
+                                                                NonternaryExpr(
+                                                                  SingleTerm(
+                                                                    NoSign(
+                                                                    ) [NoSign]
+                                                                    MulOperation(
+                                                                      SingleFactor(
+                                                                        DesignatorFact(
+                                                                          ArrayAccessDesignator(
+                                                                            IdentDesignator(
+                                                                             niz
+                                                                            ) [IdentDesignator]
+                                                                            NTExpr(
+                                                                              NonternaryExpr(
+                                                                                SingleTerm(
+                                                                                  NoSign(
+                                                                                  ) [NoSign]
+                                                                                  SingleFactor(
+                                                                                    NumFactor(
+                                                                                     2
+                                                                                    ) [NumFactor]
+                                                                                  ) [SingleFactor]
+                                                                                ) [SingleTerm]
+                                                                              ) [NonternaryExpr]
+                                                                            ) [NTExpr]
+                                                                          ) [ArrayAccessDesignator]
+                                                                          DesignatorFactor(
+                                                                          ) [DesignatorFactor]
+                                                                        ) [DesignatorFact]
+                                                                      ) [SingleFactor]
+                                                                      DivOp(
+                                                                      ) [DivOp]
+                                                                      DesignatorFact(
+                                                                        ArrayAccessDesignator(
+                                                                          IdentDesignator(
+                                                                           niz
+                                                                          ) [IdentDesignator]
+                                                                          NTExpr(
+                                                                            NonternaryExpr(
+                                                                              SingleTerm(
+                                                                                NoSign(
+                                                                                ) [NoSign]
+                                                                                SingleFactor(
+                                                                                  NumFactor(
+                                                                                   0
+                                                                                  ) [NumFactor]
+                                                                                ) [SingleFactor]
+                                                                              ) [SingleTerm]
+                                                                            ) [NonternaryExpr]
+                                                                          ) [NTExpr]
+                                                                        ) [ArrayAccessDesignator]
+                                                                        DesignatorFactor(
+                                                                        ) [DesignatorFactor]
+                                                                      ) [DesignatorFact]
+                                                                    ) [MulOperation]
+                                                                  ) [SingleTerm]
+                                                                ) [NonternaryExpr]
+                                                              ) [NTExpr]
+                                                            ) [AssignAction]
+                                                          ) [DesignatorStatement]
+                                                        ) [DesignatorStmt]
+                                                      ) [MultipleStatementList]
+                                                      PrintStmt(
+                                                        PrintStatement(
+                                                          SinglePrintArgument(
+                                                            NTExpr(
+                                                              NonternaryExpr(
+                                                                SingleTerm(
+                                                                  NoSign(
+                                                                  ) [NoSign]
+                                                                  SingleFactor(
+                                                                    DesignatorFact(
+                                                                      IdentDesignator(
+                                                                       bodovi
+                                                                      ) [IdentDesignator]
+                                                                      DesignatorFactor(
+                                                                      ) [DesignatorFactor]
+                                                                    ) [DesignatorFact]
+                                                                  ) [SingleFactor]
+                                                                ) [SingleTerm]
+                                                              ) [NonternaryExpr]
+                                                            ) [NTExpr]
+                                                          ) [SinglePrintArgument]
+                                                        ) [PrintStatement]
+                                                      ) [PrintStmt]
+                                                    ) [MultipleStatementList]
+                                                    PrintStmt(
+                                                      PrintStatement(
+                                                        SinglePrintArgument(
+                                                          NTExpr(
+                                                            NonternaryExpr(
+                                                              SingleTerm(
+                                                                NoSign(
+                                                                ) [NoSign]
+                                                                SingleFactor(
+                                                                  DesignatorFact(
+                                                                    IdentDesignator(
+                                                                     eol
+                                                                    ) [IdentDesignator]
+                                                                    DesignatorFactor(
+                                                                    ) [DesignatorFactor]
+                                                                  ) [DesignatorFact]
+                                                                ) [SingleFactor]
+                                                              ) [SingleTerm]
+                                                            ) [NonternaryExpr]
+                                                          ) [NTExpr]
+                                                        ) [SinglePrintArgument]
+                                                      ) [PrintStatement]
+                                                    ) [PrintStmt]
+                                                  ) [MultipleStatementList]
+                                                  PrintStmt(
+                                                    PrintStatement(
+                                                      SinglePrintArgument(
+                                                        NTExpr(
+                                                          NonternaryExpr(
+                                                            SingleTerm(
+                                                              NoSign(
+                                                              ) [NoSign]
+                                                              SingleFactor(
+                                                                DesignatorFact(
+                                                                  ArrayAccessDesignator(
+                                                                    IdentDesignator(
+                                                                     niz
+                                                                    ) [IdentDesignator]
+                                                                    NTExpr(
+                                                                      NonternaryExpr(
+                                                                        SingleTerm(
+                                                                          NoSign(
+                                                                          ) [NoSign]
+                                                                          SingleFactor(
+                                                                            NumFactor(
+                                                                             2
+                                                                            ) [NumFactor]
+                                                                          ) [SingleFactor]
+                                                                        ) [SingleTerm]
+                                                                      ) [NonternaryExpr]
+                                                                    ) [NTExpr]
+                                                                  ) [ArrayAccessDesignator]
+                                                                  DesignatorFactor(
+                                                                  ) [DesignatorFactor]
+                                                                ) [DesignatorFact]
+                                                              ) [SingleFactor]
+                                                            ) [SingleTerm]
+                                                          ) [NonternaryExpr]
+                                                        ) [NTExpr]
+                                                      ) [SinglePrintArgument]
+                                                    ) [PrintStatement]
+                                                  ) [PrintStmt]
+                                                ) [MultipleStatementList]
+                                                PrintStmt(
+                                                  PrintStatement(
+                                                    SinglePrintArgument(
+                                                      NTExpr(
+                                                        NonternaryExpr(
+                                                          SingleTerm(
+                                                            NoSign(
+                                                            ) [NoSign]
+                                                            SingleFactor(
+                                                              DesignatorFact(
+                                                                IdentDesignator(
+                                                                 eol
+                                                                ) [IdentDesignator]
+                                                                DesignatorFactor(
+                                                                ) [DesignatorFactor]
+                                                              ) [DesignatorFact]
+                                                            ) [SingleFactor]
+                                                          ) [SingleTerm]
+                                                        ) [NonternaryExpr]
+                                                      ) [NTExpr]
+                                                    ) [SinglePrintArgument]
+                                                  ) [PrintStatement]
+                                                ) [PrintStmt]
+                                              ) [MultipleStatementList]
+                                              DesignatorStmt(
+                                                DesignatorStatement(
+                                                  IdentDesignator(
+                                                   nizch
+                                                  ) [IdentDesignator]
+                                                  AssignAction(
+                                                    AssignOp(
+                                                    ) [AssignOp]
+                                                    NTExpr(
+                                                      NonternaryExpr(
+                                                        SingleTerm(
+                                                          NoSign(
+                                                          ) [NoSign]
+                                                          SingleFactor(
+                                                            NewFactor(
+                                                              Type(
+                                                               char
+                                                              ) [Type]
+                                                              NewArrayFactor(
+                                                                NTExpr(
+                                                                  NonternaryExpr(
+                                                                    SingleTerm(
+                                                                      NoSign(
+                                                                      ) [NoSign]
+                                                                      SingleFactor(
+                                                                        NumFactor(
+                                                                         3
+                                                                        ) [NumFactor]
+                                                                      ) [SingleFactor]
+                                                                    ) [SingleTerm]
+                                                                  ) [NonternaryExpr]
+                                                                ) [NTExpr]
+                                                              ) [NewArrayFactor]
+                                                            ) [NewFactor]
+                                                          ) [SingleFactor]
+                                                        ) [SingleTerm]
+                                                      ) [NonternaryExpr]
+                                                    ) [NTExpr]
+                                                  ) [AssignAction]
+                                                ) [DesignatorStatement]
+                                              ) [DesignatorStmt]
+                                            ) [MultipleStatementList]
+                                            DesignatorStmt(
+                                              DesignatorStatement(
+                                                ArrayAccessDesignator(
+                                                  IdentDesignator(
+                                                   nizch
+                                                  ) [IdentDesignator]
+                                                  NTExpr(
+                                                    NonternaryExpr(
+                                                      SingleTerm(
+                                                        NoSign(
+                                                        ) [NoSign]
+                                                        SingleFactor(
+                                                          NumFactor(
+                                                           0
+                                                          ) [NumFactor]
+                                                        ) [SingleFactor]
+                                                      ) [SingleTerm]
+                                                    ) [NonternaryExpr]
+                                                  ) [NTExpr]
+                                                ) [ArrayAccessDesignator]
+                                                AssignAction(
+                                                  AssignOp(
+                                                  ) [AssignOp]
+                                                  NTExpr(
+                                                    NonternaryExpr(
+                                                      SingleTerm(
+                                                        NoSign(
+                                                        ) [NoSign]
+                                                        SingleFactor(
+                                                          CharFactor(
+                                                           a
+                                                          ) [CharFactor]
+                                                        ) [SingleFactor]
+                                                      ) [SingleTerm]
+                                                    ) [NonternaryExpr]
+                                                  ) [NTExpr]
+                                                ) [AssignAction]
+                                              ) [DesignatorStatement]
+                                            ) [DesignatorStmt]
+                                          ) [MultipleStatementList]
+                                          DesignatorStmt(
+                                            DesignatorStatement(
+                                              ArrayAccessDesignator(
+                                                IdentDesignator(
+                                                 nizch
+                                                ) [IdentDesignator]
+                                                NTExpr(
+                                                  NonternaryExpr(
+                                                    SingleTerm(
+                                                      NoSign(
+                                                      ) [NoSign]
+                                                      SingleFactor(
+                                                        DesignatorFact(
+                                                          IdentDesignator(
+                                                           jedan
+                                                          ) [IdentDesignator]
+                                                          DesignatorFactor(
+                                                          ) [DesignatorFactor]
+                                                        ) [DesignatorFact]
+                                                      ) [SingleFactor]
+                                                    ) [SingleTerm]
+                                                  ) [NonternaryExpr]
+                                                ) [NTExpr]
+                                              ) [ArrayAccessDesignator]
+                                              AssignAction(
+                                                AssignOp(
+                                                ) [AssignOp]
+                                                NTExpr(
+                                                  NonternaryExpr(
+                                                    SingleTerm(
+                                                      NoSign(
+                                                      ) [NoSign]
+                                                      SingleFactor(
+                                                        CharFactor(
+                                                         b
+                                                        ) [CharFactor]
+                                                      ) [SingleFactor]
+                                                    ) [SingleTerm]
+                                                  ) [NonternaryExpr]
+                                                ) [NTExpr]
+                                              ) [AssignAction]
+                                            ) [DesignatorStatement]
+                                          ) [DesignatorStmt]
+                                        ) [MultipleStatementList]
+                                        DesignatorStmt(
+                                          DesignatorStatement(
+                                            ArrayAccessDesignator(
+                                              IdentDesignator(
+                                               nizch
+                                              ) [IdentDesignator]
+                                              NTExpr(
+                                                NonternaryExpr(
+                                                  AddOperation(
+                                                    SingleTerm(
+                                                      NoSign(
+                                                      ) [NoSign]
+                                                      SingleFactor(
+                                                        DesignatorFact(
+                                                          IdentDesignator(
+                                                           pet
+                                                          ) [IdentDesignator]
+                                                          DesignatorFactor(
+                                                          ) [DesignatorFactor]
+                                                        ) [DesignatorFact]
+                                                      ) [SingleFactor]
+                                                    ) [SingleTerm]
+                                                    MinusOp(
+                                                    ) [MinusOp]
+                                                    SingleFactor(
+                                                      NumFactor(
+                                                       3
+                                                      ) [NumFactor]
+                                                    ) [SingleFactor]
+                                                  ) [AddOperation]
+                                                ) [NonternaryExpr]
+                                              ) [NTExpr]
+                                            ) [ArrayAccessDesignator]
+                                            AssignAction(
+                                              AssignOp(
+                                              ) [AssignOp]
+                                              NTExpr(
+                                                NonternaryExpr(
+                                                  SingleTerm(
+                                                    NoSign(
+                                                    ) [NoSign]
+                                                    SingleFactor(
+                                                      CharFactor(
+                                                       c
+                                                      ) [CharFactor]
+                                                    ) [SingleFactor]
+                                                  ) [SingleTerm]
+                                                ) [NonternaryExpr]
+                                              ) [NTExpr]
+                                            ) [AssignAction]
+                                          ) [DesignatorStatement]
+                                        ) [DesignatorStmt]
+                                      ) [MultipleStatementList]
+                                      PrintStmt(
+                                        PrintStatement(
+                                          SinglePrintArgument(
+                                            NTExpr(
+                                              NonternaryExpr(
+                                                SingleTerm(
+                                                  NoSign(
+                                                  ) [NoSign]
+                                                  SingleFactor(
+                                                    DesignatorFact(
+                                                      ArrayAccessDesignator(
+                                                        IdentDesignator(
+                                                         nizch
+                                                        ) [IdentDesignator]
+                                                        NTExpr(
+                                                          NonternaryExpr(
+                                                            SingleTerm(
+                                                              NoSign(
+                                                              ) [NoSign]
+                                                              SingleFactor(
+                                                                NumFactor(
+                                                                 1
+                                                                ) [NumFactor]
+                                                              ) [SingleFactor]
+                                                            ) [SingleTerm]
+                                                          ) [NonternaryExpr]
+                                                        ) [NTExpr]
+                                                      ) [ArrayAccessDesignator]
+                                                      DesignatorFactor(
+                                                      ) [DesignatorFactor]
+                                                    ) [DesignatorFact]
+                                                  ) [SingleFactor]
+                                                ) [SingleTerm]
+                                              ) [NonternaryExpr]
+                                            ) [NTExpr]
+                                          ) [SinglePrintArgument]
+                                        ) [PrintStatement]
+                                      ) [PrintStmt]
+                                    ) [MultipleStatementList]
+                                    PrintStmt(
+                                      PrintStatement(
+                                        SinglePrintArgument(
+                                          NTExpr(
+                                            NonternaryExpr(
+                                              SingleTerm(
+                                                NoSign(
+                                                ) [NoSign]
+                                                SingleFactor(
+                                                  DesignatorFact(
+                                                    IdentDesignator(
+                                                     eol
+                                                    ) [IdentDesignator]
+                                                    DesignatorFactor(
+                                                    ) [DesignatorFactor]
+                                                  ) [DesignatorFact]
+                                                ) [SingleFactor]
+                                              ) [SingleTerm]
+                                            ) [NonternaryExpr]
+                                          ) [NTExpr]
+                                        ) [SinglePrintArgument]
+                                      ) [PrintStatement]
+                                    ) [PrintStmt]
+                                  ) [MultipleStatementList]
+                                  PrintStmt(
+                                    PrintStatement(
+                                      SinglePrintArgument(
+                                        NTExpr(
+                                          NonternaryExpr(
+                                            SingleTerm(
+                                              NoSign(
+                                              ) [NoSign]
+                                              SingleFactor(
+                                                DesignatorFact(
+                                                  ArrayAccessDesignator(
+                                                    IdentDesignator(
+                                                     nizch
+                                                    ) [IdentDesignator]
+                                                    NTExpr(
+                                                      NonternaryExpr(
+                                                        SingleTerm(
+                                                          NoSign(
+                                                          ) [NoSign]
+                                                          MulOperation(
+                                                            SingleFactor(
+                                                              DesignatorFact(
+                                                                IdentDesignator(
+                                                                 jedan
+                                                                ) [IdentDesignator]
+                                                                DesignatorFactor(
+                                                                ) [DesignatorFactor]
+                                                              ) [DesignatorFact]
+                                                            ) [SingleFactor]
+                                                            MulOp(
+                                                            ) [MulOp]
+                                                            NumFactor(
+                                                             2
+                                                            ) [NumFactor]
+                                                          ) [MulOperation]
+                                                        ) [SingleTerm]
+                                                      ) [NonternaryExpr]
+                                                    ) [NTExpr]
+                                                  ) [ArrayAccessDesignator]
+                                                  DesignatorFactor(
+                                                  ) [DesignatorFactor]
+                                                ) [DesignatorFact]
+                                              ) [SingleFactor]
+                                            ) [SingleTerm]
+                                          ) [NonternaryExpr]
+                                        ) [NTExpr]
+                                      ) [SinglePrintArgument]
+                                    ) [PrintStatement]
+                                  ) [PrintStmt]
+                                ) [MultipleStatementList]
+                                PrintStmt(
+                                  PrintStatement(
+                                    SinglePrintArgument(
+                                      NTExpr(
+                                        NonternaryExpr(
+                                          SingleTerm(
+                                            NoSign(
+                                            ) [NoSign]
+                                            SingleFactor(
+                                              DesignatorFact(
+                                                IdentDesignator(
+                                                 eol
+                                                ) [IdentDesignator]
+                                                DesignatorFactor(
+                                                ) [DesignatorFactor]
+                                              ) [DesignatorFact]
+                                            ) [SingleFactor]
+                                          ) [SingleTerm]
+                                        ) [NonternaryExpr]
+                                      ) [NTExpr]
+                                    ) [SinglePrintArgument]
+                                  ) [PrintStatement]
+                                ) [PrintStmt]
+                              ) [MultipleStatementList]
+                              PrintStmt(
+                                PrintStatement(
+                                  SinglePrintArgument(
+                                    NTExpr(
+                                      NonternaryExpr(
+                                        SingleTerm(
+                                          NoSign(
+                                          ) [NoSign]
+                                          SingleFactor(
+                                            DesignatorFact(
+                                              IdentDesignator(
+                                               ord
+                                              ) [IdentDesignator]
+                                              FunctionFactor(
+                                                ActualParams(
+                                                  OneActualPar(
+                                                    NTExpr(
+                                                      NonternaryExpr(
+                                                        SingleTerm(
+                                                          NoSign(
+                                                          ) [NoSign]
+                                                          SingleFactor(
+                                                            DesignatorFact(
+                                                              ArrayAccessDesignator(
+                                                                IdentDesignator(
+                                                                 nizch
+                                                                ) [IdentDesignator]
+                                                                NTExpr(
+                                                                  NonternaryExpr(
+                                                                    SingleTerm(
+                                                                      NoSign(
+                                                                      ) [NoSign]
+                                                                      SingleFactor(
+                                                                        NumFactor(
+                                                                         0
+                                                                        ) [NumFactor]
+                                                                      ) [SingleFactor]
+                                                                    ) [SingleTerm]
+                                                                  ) [NonternaryExpr]
+                                                                ) [NTExpr]
+                                                              ) [ArrayAccessDesignator]
+                                                              DesignatorFactor(
+                                                              ) [DesignatorFactor]
+                                                            ) [DesignatorFact]
+                                                          ) [SingleFactor]
+                                                        ) [SingleTerm]
+                                                      ) [NonternaryExpr]
+                                                    ) [NTExpr]
+                                                  ) [OneActualPar]
+                                                ) [ActualParams]
+                                              ) [FunctionFactor]
+                                            ) [DesignatorFact]
+                                          ) [SingleFactor]
+                                        ) [SingleTerm]
+                                      ) [NonternaryExpr]
+                                    ) [NTExpr]
+                                  ) [SinglePrintArgument]
+                                ) [PrintStatement]
+                              ) [PrintStmt]
+                            ) [MultipleStatementList]
+                            PrintStmt(
+                              PrintStatement(
+                                SinglePrintArgument(
+                                  NTExpr(
+                                    NonternaryExpr(
+                                      SingleTerm(
+                                        NoSign(
+                                        ) [NoSign]
+                                        SingleFactor(
+                                          DesignatorFact(
+                                            LengthDesignator(
+                                              IdentDesignator(
+                                               nizch
+                                              ) [IdentDesignator]
+                                            ) [LengthDesignator]
+                                            DesignatorFactor(
+                                            ) [DesignatorFactor]
+                                          ) [DesignatorFact]
+                                        ) [SingleFactor]
+                                      ) [SingleTerm]
+                                    ) [NonternaryExpr]
+                                  ) [NTExpr]
+                                ) [SinglePrintArgument]
+                              ) [PrintStatement]
+                            ) [PrintStmt]
+                          ) [MultipleStatementList]
+                          PrintStmt(
+                            PrintStatement(
+                              SinglePrintArgument(
+                                NTExpr(
+                                  NonternaryExpr(
+                                    SingleTerm(
+                                      NoSign(
+                                      ) [NoSign]
+                                      SingleFactor(
+                                        DesignatorFact(
+                                          LengthDesignator(
+                                            IdentDesignator(
+                                             niz
+                                            ) [IdentDesignator]
+                                          ) [LengthDesignator]
+                                          DesignatorFactor(
+                                          ) [DesignatorFactor]
+                                        ) [DesignatorFact]
+                                      ) [SingleFactor]
+                                    ) [SingleTerm]
+                                  ) [NonternaryExpr]
+                                ) [NTExpr]
+                              ) [SinglePrintArgument]
+                            ) [PrintStatement]
+                          ) [PrintStmt]
+                        ) [MultipleStatementList]
+                        DesignatorStmt(
+                          DesignatorStatement(
+                            IdentDesignator(
+                             a
+                            ) [IdentDesignator]
+                            AssignAction(
+                              AssignOp(
+                              ) [AssignOp]
+                              NTExpr(
+                                NonternaryExpr(
+                                  SingleTerm(
+                                    NoSign(
+                                    ) [NoSign]
+                                    SingleFactor(
+                                      NumFactor(
+                                       1
+                                      ) [NumFactor]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                ) [NonternaryExpr]
+                              ) [NTExpr]
+                            ) [AssignAction]
+                          ) [DesignatorStatement]
+                        ) [DesignatorStmt]
+                      ) [MultipleStatementList]
+                      ReadStmt(
+                        ReadStatement(
+                          IdentDesignator(
+                           bodovi
+                          ) [IdentDesignator]
+                        ) [ReadStatement]
+                      ) [ReadStmt]
+                    ) [MultipleStatementList]
+                    DesignatorStmt(
+                      DesignatorStatement(
+                        IdentDesignator(
+                         bodovi
+                        ) [IdentDesignator]
+                        AssignAction(
+                          AssignOp(
+                          ) [AssignOp]
+                          NTExpr(
+                            NonternaryExpr(
+                              AddOperation(
+                                AddOperation(
+                                  SingleTerm(
+                                    NegativeSign(
+                                    ) [NegativeSign]
+                                    SingleFactor(
+                                      DesignatorFact(
+                                        IdentDesignator(
+                                         bodovi
+                                        ) [IdentDesignator]
+                                        DesignatorFactor(
+                                        ) [DesignatorFactor]
+                                      ) [DesignatorFact]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                  PlusOp(
+                                  ) [PlusOp]
+                                  MulOperation(
+                                    SingleFactor(
+                                      ExprFactor(
+                                        NTExpr(
+                                          NonternaryExpr(
+                                            AddOperation(
+                                              SingleTerm(
+                                                NoSign(
+                                                ) [NoSign]
+                                                MulOperation(
+                                                  MulOperation(
+                                                    SingleFactor(
+                                                      DesignatorFact(
+                                                        IdentDesignator(
+                                                         pet
+                                                        ) [IdentDesignator]
+                                                        DesignatorFactor(
+                                                        ) [DesignatorFactor]
+                                                      ) [DesignatorFact]
+                                                    ) [SingleFactor]
+                                                    MulOp(
+                                                    ) [MulOp]
+                                                    DesignatorFact(
+                                                      IdentDesignator(
+                                                       a
+                                                      ) [IdentDesignator]
+                                                      DesignatorFactor(
+                                                      ) [DesignatorFactor]
+                                                    ) [DesignatorFact]
+                                                  ) [MulOperation]
+                                                  DivOp(
+                                                  ) [DivOp]
+                                                  NumFactor(
+                                                   2
+                                                  ) [NumFactor]
+                                                ) [MulOperation]
+                                              ) [SingleTerm]
+                                              MinusOp(
+                                              ) [MinusOp]
+                                              SingleFactor(
+                                                DesignatorFact(
+                                                  IdentDesignator(
+                                                   nula
+                                                  ) [IdentDesignator]
+                                                  DesignatorFactor(
+                                                  ) [DesignatorFactor]
+                                                ) [DesignatorFact]
+                                              ) [SingleFactor]
+                                            ) [AddOperation]
+                                          ) [NonternaryExpr]
+                                        ) [NTExpr]
+                                      ) [ExprFactor]
+                                    ) [SingleFactor]
+                                    MulOp(
+                                    ) [MulOp]
+                                    DesignatorFact(
+                                      IdentDesignator(
+                                       bodovi
+                                      ) [IdentDesignator]
+                                      DesignatorFactor(
+                                      ) [DesignatorFactor]
+                                    ) [DesignatorFact]
+                                  ) [MulOperation]
+                                ) [AddOperation]
+                                MinusOp(
+                                ) [MinusOp]
+                                SingleFactor(
+                                  ExprFactor(
+                                    NTExpr(
+                                      NonternaryExpr(
+                                        AddOperation(
+                                          AddOperation(
+                                            SingleTerm(
+                                              NoSign(
+                                              ) [NoSign]
+                                              MulOperation(
+                                                SingleFactor(
+                                                  NumFactor(
+                                                   3
+                                                  ) [NumFactor]
+                                                ) [SingleFactor]
+                                                ModOp(
+                                                ) [ModOp]
+                                                NumFactor(
+                                                 2
+                                                ) [NumFactor]
+                                              ) [MulOperation]
+                                            ) [SingleTerm]
+                                            PlusOp(
+                                            ) [PlusOp]
+                                            MulOperation(
+                                              SingleFactor(
+                                                NumFactor(
+                                                 3
+                                                ) [NumFactor]
+                                              ) [SingleFactor]
+                                              MulOp(
+                                              ) [MulOp]
+                                              NumFactor(
+                                               2
+                                              ) [NumFactor]
+                                            ) [MulOperation]
+                                          ) [AddOperation]
+                                          MinusOp(
+                                          ) [MinusOp]
+                                          SingleFactor(
+                                            NumFactor(
+                                             7
+                                            ) [NumFactor]
+                                          ) [SingleFactor]
+                                        ) [AddOperation]
+                                      ) [NonternaryExpr]
+                                    ) [NTExpr]
+                                  ) [ExprFactor]
+                                ) [SingleFactor]
+                              ) [AddOperation]
+                            ) [NonternaryExpr]
+                          ) [NTExpr]
+                        ) [AssignAction]
+                      ) [DesignatorStatement]
+                    ) [DesignatorStmt]
+                  ) [MultipleStatementList]
+                  PrintStmt(
+                    PrintStatement(
+                      SinglePrintArgument(
+                        NTExpr(
+                          NonternaryExpr(
+                            SingleTerm(
+                              NoSign(
+                              ) [NoSign]
+                              SingleFactor(
+                                DesignatorFact(
+                                  IdentDesignator(
+                                   bodovi
+                                  ) [IdentDesignator]
+                                  DesignatorFactor(
+                                  ) [DesignatorFactor]
+                                ) [DesignatorFact]
+                              ) [SingleFactor]
+                            ) [SingleTerm]
+                          ) [NonternaryExpr]
+                        ) [NTExpr]
+                      ) [SinglePrintArgument]
+                    ) [PrintStatement]
+                  ) [PrintStmt]
+                ) [MultipleStatementList]
+                ReadStmt(
+                  ReadStatement(
+                    IdentDesignator(
+                     bodovi
+                    ) [IdentDesignator]
+                  ) [ReadStatement]
+                ) [ReadStmt]
+              ) [MultipleStatementList]
+              DesignatorStmt(
+                DesignatorStatement(
+                  IdentDesignator(
+                   bt
+                  ) [IdentDesignator]
+                  AssignAction(
+                    AssignOp(
+                    ) [AssignOp]
+                    NTExpr(
+                      NonternaryExpr(
+                        SingleTerm(
+                          NoSign(
+                          ) [NoSign]
+                          SingleFactor(
+                            BoolFactor(
+                             true
+                            ) [BoolFactor]
+                          ) [SingleFactor]
+                        ) [SingleTerm]
+                      ) [NonternaryExpr]
+                    ) [NTExpr]
+                  ) [AssignAction]
+                ) [DesignatorStatement]
+              ) [DesignatorStmt]
+            ) [MultipleStatementList]
+            PrintStmt(
+              PrintStatement(
+                SinglePrintArgument(
+                  TExpr(
+                    TernaryExpr(
+                      SingleTermCondition(
+                        SingleFactCondition(
+                          SimpleFactCondition(
+                            NonternaryExpr(
+                              SingleTerm(
+                                NoSign(
+                                ) [NoSign]
+                                SingleFactor(
+                                  DesignatorFact(
+                                    IdentDesignator(
+                                     bt
+                                    ) [IdentDesignator]
+                                    DesignatorFactor(
+                                    ) [DesignatorFactor]
+                                  ) [DesignatorFact]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                          ) [SimpleFactCondition]
+                        ) [SingleFactCondition]
+                      ) [SingleTermCondition]
+                      NTExpr(
+                        NonternaryExpr(
+                          SingleTerm(
+                            NoSign(
+                            ) [NoSign]
+                            SingleFactor(
+                              DesignatorFact(
+                                IdentDesignator(
+                                 bodovi
+                                ) [IdentDesignator]
+                                DesignatorFactor(
+                                ) [DesignatorFactor]
+                              ) [DesignatorFact]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                      NTExpr(
+                        NonternaryExpr(
+                          AddOperation(
+                            SingleTerm(
+                              NoSign(
+                              ) [NoSign]
+                              SingleFactor(
+                                DesignatorFact(
+                                  IdentDesignator(
+                                   bodovi
+                                  ) [IdentDesignator]
+                                  DesignatorFactor(
+                                  ) [DesignatorFactor]
+                                ) [DesignatorFact]
+                              ) [SingleFactor]
+                            ) [SingleTerm]
+                            PlusOp(
+                            ) [PlusOp]
+                            SingleFactor(
+                              NumFactor(
+                               10
+                              ) [NumFactor]
+                            ) [SingleFactor]
+                          ) [AddOperation]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                    ) [TernaryExpr]
+                  ) [TExpr]
+                ) [SinglePrintArgument]
+              ) [PrintStatement]
+            ) [PrintStmt]
+          ) [MultipleStatementList]
+          PrintStmt(
+            PrintStatement(
+              SinglePrintArgument(
+                TExpr(
+                  TernaryExpr(
+                    SingleTermCondition(
+                      SingleFactCondition(
+                        SimpleFactCondition(
+                          NonternaryExpr(
+                            SingleTerm(
+                              NoSign(
+                              ) [NoSign]
+                              SingleFactor(
+                                BoolFactor(
+                                 false
+                                ) [BoolFactor]
+                              ) [SingleFactor]
+                            ) [SingleTerm]
+                          ) [NonternaryExpr]
+                        ) [SimpleFactCondition]
+                      ) [SingleFactCondition]
+                    ) [SingleTermCondition]
+                    NTExpr(
+                      NonternaryExpr(
+                        AddOperation(
+                          SingleTerm(
+                            NoSign(
+                            ) [NoSign]
+                            SingleFactor(
+                              DesignatorFact(
+                                IdentDesignator(
+                                 bodovi
+                                ) [IdentDesignator]
+                                DesignatorFactor(
+                                ) [DesignatorFactor]
+                              ) [DesignatorFact]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                          PlusOp(
+                          ) [PlusOp]
+                          SingleFactor(
+                            NumFactor(
+                             20
+                            ) [NumFactor]
+                          ) [SingleFactor]
+                        ) [AddOperation]
+                      ) [NonternaryExpr]
+                    ) [NTExpr]
+                    NTExpr(
+                      NonternaryExpr(
+                        AddOperation(
+                          SingleTerm(
+                            NoSign(
+                            ) [NoSign]
+                            SingleFactor(
+                              DesignatorFact(
+                                IdentDesignator(
+                                 bodovi
+                                ) [IdentDesignator]
+                                DesignatorFactor(
+                                ) [DesignatorFactor]
+                              ) [DesignatorFact]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                          PlusOp(
+                          ) [PlusOp]
+                          SingleFactor(
+                            NumFactor(
+                             30
+                            ) [NumFactor]
+                          ) [SingleFactor]
+                        ) [AddOperation]
+                      ) [NonternaryExpr]
+                    ) [NTExpr]
+                  ) [TernaryExpr]
+                ) [TExpr]
+              ) [SinglePrintArgument]
+            ) [PrintStatement]
+          ) [PrintStmt]
+        ) [MultipleStatementList]
+        PrintStmt(
+          PrintStatement(
+            SinglePrintArgument(
+              TExpr(
+                TernaryExpr(
+                  SingleTermCondition(
+                    SingleFactCondition(
+                      ComplexFactCondition(
+                        NonternaryExpr(
+                          SingleTerm(
+                            NoSign(
+                            ) [NoSign]
+                            SingleFactor(
+                              DesignatorFact(
+                                IdentDesignator(
+                                 bodovi
+                                ) [IdentDesignator]
+                                DesignatorFactor(
+                                ) [DesignatorFactor]
+                              ) [DesignatorFact]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                        GreaterOp(
+                        ) [GreaterOp]
+                        NonternaryExpr(
+                          SingleTerm(
+                            NoSign(
+                            ) [NoSign]
+                            SingleFactor(
+                              NumFactor(
+                               10
+                              ) [NumFactor]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [ComplexFactCondition]
+                    ) [SingleFactCondition]
+                  ) [SingleTermCondition]
+                  NTExpr(
+                    NonternaryExpr(
+                      SingleTerm(
+                        NoSign(
+                        ) [NoSign]
+                        SingleFactor(
+                          CharFactor(
+                           +
+                          ) [CharFactor]
+                        ) [SingleFactor]
+                      ) [SingleTerm]
+                    ) [NonternaryExpr]
+                  ) [NTExpr]
+                  NTExpr(
+                    NonternaryExpr(
+                      SingleTerm(
+                        NoSign(
+                        ) [NoSign]
+                        SingleFactor(
+                          CharFactor(
+                           -
+                          ) [CharFactor]
+                        ) [SingleFactor]
+                      ) [SingleTerm]
+                    ) [NonternaryExpr]
+                  ) [NTExpr]
+                ) [TernaryExpr]
+              ) [TExpr]
+            ) [SinglePrintArgument]
+          ) [PrintStatement]
+        ) [PrintStmt]
+      ) [MultipleStatementList]
+    ) [MethodDecl]
+  ) [MethodList]
+) [Program]
+INFO  22:11:01,253 - ===================================

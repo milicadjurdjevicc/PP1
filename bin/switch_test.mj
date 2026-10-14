@@ -1,0 +1,23 @@
+program switch_test
+
+{
+
+	void main()int x;int i; 
+	{	
+		
+		
+		read(x);
+		
+		switch(x){
+		case 2:{
+			print('a');
+			break;
+		}
+		case 5:{
+			print('b');
+		}
+		}
+		
+		
+	}
+}

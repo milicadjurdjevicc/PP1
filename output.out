@@ -1,0 +1,1242 @@
+Buildfile: C:\Users\milica\Desktop\ETF\PP1\projekat\workspace\MJCompiler\build.xml
+
+disasm:
+     [java] codeSize=993
+     [java] dataSize=34
+     [java] mainPC=158
+     [java] 0: enter 1 1
+     [java] 3: load_0
+     [java] 4: arraylength
+     [java] 5: exit
+     [java] 6: return
+     [java] 7: enter 1 1
+     [java] 10: load_0
+     [java] 11: exit
+     [java] 12: return
+     [java] 13: enter 1 1
+     [java] 16: load_0
+     [java] 17: exit
+     [java] 18: return
+     [java] 19: enter 1 1
+     [java] 22: new 16
+     [java] 25: dup
+     [java] 26: const 0
+     [java] 31: putfield 0
+     [java] 34: exit
+     [java] 35: return
+     [java] 36: trap 1
+     [java] 38: enter 1 1
+     [java] 41: load 0
+     [java] 43: getfield 2
+     [java] 46: exit
+     [java] 47: return
+     [java] 48: trap 1
+     [java] 50: enter 2 2
+     [java] 53: load 0
+     [java] 55: load_1
+     [java] 56: putfield 2
+     [java] 59: exit
+     [java] 60: return
+     [java] 61: enter 1 1
+     [java] 64: const_3
+     [java] 65: exit
+     [java] 66: return
+     [java] 67: trap 1
+     [java] 69: enter 3 3
+     [java] 72: load_1
+     [java] 73: const_0
+     [java] 74: print
+     [java] 75: const 10
+     [java] 80: const_0
+     [java] 81: bprint
+     [java] 82: load_2
+     [java] 83: const_0
+     [java] 84: print
+     [java] 85: const 10
+     [java] 90: const_0
+     [java] 91: bprint
+     [java] 92: exit
+     [java] 93: return
+     [java] 94: enter 1 1
+     [java] 97: load 0
+     [java] 99: dup
+     [java] 100: load_0
+     [java] 101: dup
+     [java] 102: getfield 0
+     [java] 105: invokevirtual tri
+     [java] 122: dup_x1
+     [java] 123: pop
+     [java] 124: const_4
+     [java] 125: dup_x1
+     [java] 126: pop
+     [java] 127: getfield 0
+     [java] 130: invokevirtual p
+     [java] 139: const 100
+     [java] 144: call -131 (=13)
+     [java] 147: const_0
+     [java] 148: bprint
+     [java] 149: const 10
+     [java] 154: const_0
+     [java] 155: bprint
+     [java] 156: exit
+     [java] 157: return
+     [java] 158: const 109
+     [java] 163: putstatic 1
+     [java] 166: const 101
+     [java] 171: putstatic 2
+     [java] 174: const 116
+     [java] 179: putstatic 3
+     [java] 182: const 111
+     [java] 187: putstatic 4
+     [java] 190: const 100
+     [java] 195: putstatic 5
+     [java] 198: const_m1
+     [java] 199: putstatic 6
+     [java] 202: const 19
+     [java] 207: putstatic 7
+     [java] 210: const 103
+     [java] 215: putstatic 8
+     [java] 218: const 101
+     [java] 223: putstatic 9
+     [java] 226: const 116
+     [java] 231: putstatic 10
+     [java] 234: const 95
+     [java] 239: putstatic 11
+     [java] 242: const 105
+     [java] 247: putstatic 12
+     [java] 250: const_m1
+     [java] 251: putstatic 13
+     [java] 254: const 38
+     [java] 259: putstatic 14
+     [java] 262: const 115
+     [java] 267: putstatic 15
+     [java] 270: const 101
+     [java] 275: putstatic 16
+     [java] 278: const 116
+     [java] 283: putstatic 17
+     [java] 286: const 95
+     [java] 291: putstatic 18
+     [java] 294: const 105
+     [java] 299: putstatic 19
+     [java] 302: const_m1
+     [java] 303: putstatic 20
+     [java] 306: const 50
+     [java] 311: putstatic 21
+     [java] 314: const 116
+     [java] 319: putstatic 22
+     [java] 322: const 114
+     [java] 327: putstatic 23
+     [java] 330: const 105
+     [java] 335: putstatic 24
+     [java] 338: const_m1
+     [java] 339: putstatic 25
+     [java] 342: const 61
+     [java] 347: putstatic 26
+     [java] 350: const 112
+     [java] 355: putstatic 27
+     [java] 358: const_m1
+     [java] 359: putstatic 28
+     [java] 362: const 69
+     [java] 367: putstatic 29
+     [java] 370: const 97
+     [java] 375: putstatic 30
+     [java] 378: const_m1
+     [java] 379: putstatic 31
+     [java] 382: const 94
+     [java] 387: putstatic 32
+     [java] 390: const -2
+     [java] 395: putstatic 33
+     [java] 398: enter 0 4
+     [java] 401: new 16
+     [java] 404: dup
+     [java] 405: const 1
+     [java] 410: putfield 0
+     [java] 413: store_0
+     [java] 414: load_0
+     [java] 415: new 16
+     [java] 418: dup
+     [java] 419: const 1
+     [java] 424: putfield 0
+     [java] 427: putfield 1
+     [java] 430: const_5
+     [java] 431: putstatic 0
+     [java] 434: load_0
+     [java] 435: getstatic 0
+     [java] 438: const_1
+     [java] 439: sub
+     [java] 440: putfield 2
+     [java] 443: load_0
+     [java] 444: getfield 1
+     [java] 447: getstatic 0
+     [java] 450: const_5
+     [java] 451: mul
+     [java] 452: putfield 2
+     [java] 455: load_0
+     [java] 456: getfield 2
+     [java] 459: const_0
+     [java] 460: print
+     [java] 461: const 10
+     [java] 466: const_0
+     [java] 467: bprint
+     [java] 468: load_0
+     [java] 469: getfield 1
+     [java] 472: getfield 2
+     [java] 475: const_0
+     [java] 476: print
+     [java] 477: const 10
+     [java] 482: const_0
+     [java] 483: bprint
+     [java] 484: const_2
+     [java] 485: newarray 1
+     [java] 487: store_1
+     [java] 488: const_0
+     [java] 489: load_1
+     [java] 490: dup_x1
+     [java] 491: pop
+     [java] 492: load_0
+     [java] 493: astore
+     [java] 494: const_1
+     [java] 495: load_1
+     [java] 496: dup_x1
+     [java] 497: pop
+     [java] 498: load_0
+     [java] 499: getfield 1
+     [java] 502: astore
+     [java] 503: const_0
+     [java] 504: load_1
+     [java] 505: dup_x1
+     [java] 506: pop
+     [java] 507: aload
+     [java] 508: getfield 2
+     [java] 511: const_0
+     [java] 512: print
+     [java] 513: const 10
+     [java] 518: const_0
+     [java] 519: bprint
+     [java] 520: const_1
+     [java] 521: load_1
+     [java] 522: dup_x1
+     [java] 523: pop
+     [java] 524: aload
+     [java] 525: const 6
+     [java] 530: putfield 2
+     [java] 533: load_0
+     [java] 534: getfield 1
+     [java] 537: getfield 2
+     [java] 540: const_0
+     [java] 541: print
+     [java] 542: const 10
+     [java] 547: const_0
+     [java] 548: bprint
+     [java] 549: load_0
+     [java] 550: dup
+     [java] 551: getfield 2
+     [java] 554: const_1
+     [java] 555: sub
+     [java] 556: putfield 2
+     [java] 559: load_0
+     [java] 560: getfield 2
+     [java] 563: const_0
+     [java] 564: print
+     [java] 565: const 10
+     [java] 570: const_0
+     [java] 571: bprint
+     [java] 572: load_0
+     [java] 573: const_3
+     [java] 574: newarray 1
+     [java] 576: putfield 3
+     [java] 579: load_0
+     [java] 580: const_0
+     [java] 581: dup_x1
+     [java] 582: pop
+     [java] 583: getfield 3
+     [java] 586: dup_x1
+     [java] 587: pop
+     [java] 588: load_0
+     [java] 589: getfield 1
+     [java] 592: getfield 2
+     [java] 595: const_1
+     [java] 596: add
+     [java] 597: astore
+     [java] 598: load_0
+     [java] 599: const_0
+     [java] 600: dup_x1
+     [java] 601: pop
+     [java] 602: getfield 3
+     [java] 605: dup_x1
+     [java] 606: pop
+     [java] 607: aload
+     [java] 608: const_0
+     [java] 609: print
+     [java] 610: const 10
+     [java] 615: const_0
+     [java] 616: bprint
+     [java] 617: load_0
+     [java] 618: const_0
+     [java] 619: dup_x1
+     [java] 620: pop
+     [java] 621: getfield 3
+     [java] 624: dup_x1
+     [java] 625: pop
+     [java] 626: dup2
+     [java] 627: aload
+     [java] 628: const_1
+     [java] 629: add
+     [java] 630: astore
+     [java] 631: load_0
+     [java] 632: const_0
+     [java] 633: dup_x1
+     [java] 634: pop
+     [java] 635: getfield 3
+     [java] 638: dup_x1
+     [java] 639: pop
+     [java] 640: aload
+     [java] 641: const_0
+     [java] 642: print
+     [java] 643: const 10
+     [java] 648: const_0
+     [java] 649: bprint
+     [java] 650: const 100
+     [java] 655: call -642 (=13)
+     [java] 658: const_0
+     [java] 659: bprint
+     [java] 660: const 10
+     [java] 665: const_0
+     [java] 666: bprint
+     [java] 667: load_0
+     [java] 668: dup
+     [java] 669: const_5
+     [java] 670: dup_x1
+     [java] 671: pop
+     [java] 672: getfield 0
+     [java] 675: invokevirtual set_i
+     [java] 700: load_0
+     [java] 701: getfield 2
+     [java] 704: const_0
+     [java] 705: print
+     [java] 706: const 10
+     [java] 711: const_0
+     [java] 712: bprint
+     [java] 713: load_0
+     [java] 714: dup
+     [java] 715: getfield 0
+     [java] 718: invokevirtual get_i
+     [java] 743: const_0
+     [java] 744: print
+     [java] 745: const 10
+     [java] 750: const_0
+     [java] 751: bprint
+     [java] 752: load_0
+     [java] 753: dup
+     [java] 754: const 8
+     [java] 759: dup_x1
+     [java] 760: pop
+     [java] 761: const 9
+     [java] 766: dup_x1
+     [java] 767: pop
+     [java] 768: getfield 0
+     [java] 771: invokevirtual p
+     [java] 780: load_0
+     [java] 781: dup
+     [java] 782: getfield 0
+     [java] 785: invokevirtual a
+     [java] 794: load_0
+     [java] 795: dup
+     [java] 796: getfield 0
+     [java] 799: invokevirtual tri
+     [java] 816: const_0
+     [java] 817: print
+     [java] 818: const 10
+     [java] 823: const_0
+     [java] 824: bprint
+     [java] 825: load_0
+     [java] 826: dup
+     [java] 827: getfield 0
+     [java] 830: invokevirtual tri
+     [java] 847: putstatic 0
+     [java] 850: getstatic 0
+     [java] 853: const_0
+     [java] 854: print
+     [java] 855: const 10
+     [java] 860: const_0
+     [java] 861: bprint
+     [java] 862: const 97
+     [java] 867: const_0
+     [java] 868: bprint
+     [java] 869: const 10
+     [java] 874: const_0
+     [java] 875: bprint
+     [java] 876: load_0
+     [java] 877: dup
+     [java] 878: getfield 0
+     [java] 881: invokevirtual metod
+     [java] 906: store_2
+     [java] 907: load_2
+     [java] 908: const_5
+     [java] 909: putfield 2
+     [java] 912: load_2
+     [java] 913: dup
+     [java] 914: getfield 0
+     [java] 917: invokevirtual tri
+     [java] 934: const_0
+     [java] 935: print
+     [java] 936: load_2
+     [java] 937: dup
+     [java] 938: getfield 0
+     [java] 941: invokevirtual metod
+     [java] 966: store_3
+     [java] 967: load_3
+     [java] 968: dup
+     [java] 969: getfield 0
+     [java] 972: invokevirtual tri
+     [java] 989: const_0
+     [java] 990: print
+     [java] 991: exit
+     [java] 992: return
+
+debug:
+     [java] 
+     [java]   pos: instruction operands
+     [java]      | expressionstack
+     [java] -----------------------------
+     [java]   158: const       109 
+     [java]      | 109 
+     [java]   163: putstatic   1 
+     [java]      | 
+     [java]   166: const       101 
+     [java]      | 101 
+     [java]   171: putstatic   2 
+     [java]      | 
+     [java]   174: const       116 
+     [java]      | 116 
+     [java]   179: putstatic   3 
+     [java]      | 
+     [java]   182: const       111 
+     [java]      | 111 
+     [java]   187: putstatic   4 
+     [java]      | 
+     [java]   190: const       100 
+     [java]      | 100 
+     [java]   195: putstatic   5 
+     [java]      | 
+     [java]   198: const_m1    
+     [java]      | -1 
+     [java]   199: putstatic   6 
+     [java]      | 
+     [java]   202: const       19 
+     [java]      | 19 
+     [java]   207: putstatic   7 
+     [java]      | 
+     [java]   210: const       103 
+     [java]      | 103 
+     [java]   215: putstatic   8 
+     [java]      | 
+     [java]   218: const       101 
+     [java]      | 101 
+     [java]   223: putstatic   9 
+     [java]      | 
+     [java]   226: const       116 
+     [java]      | 116 
+     [java]   231: putstatic   10 
+     [java]      | 
+     [java]   234: const       95 
+     [java]      | 95 
+     [java]   239: putstatic   11 
+     [java]      | 
+     [java]   242: const       105 
+     [java]      | 105 
+     [java]   247: putstatic   12 
+     [java]      | 
+     [java]   250: const_m1    
+     [java]      | -1 
+     [java]   251: putstatic   13 
+     [java]      | 
+     [java]   254: const       38 
+     [java]      | 38 
+     [java]   259: putstatic   14 
+     [java]      | 
+     [java]   262: const       115 
+     [java]      | 115 
+     [java]   267: putstatic   15 
+     [java]      | 
+     [java]   270: const       101 
+     [java]      | 101 
+     [java]   275: putstatic   16 
+     [java]      | 
+     [java]   278: const       116 
+     [java]      | 116 
+     [java]   283: putstatic   17 
+     [java]      | 
+     [java]   286: const       95 
+     [java]      | 95 
+     [java]   291: putstatic   18 
+     [java]      | 
+     [java]   294: const       105 
+     [java]      | 105 
+     [java]   299: putstatic   19 
+     [java]      | 
+     [java]   302: const_m1    
+     [java]      | -1 
+     [java]   303: putstatic   20 
+     [java]      | 
+     [java]   306: const       50 
+     [java]      | 50 
+     [java]   311: putstatic   21 
+     [java]      | 
+     [java]   314: const       116 
+     [java]      | 116 
+     [java]   319: putstatic   22 
+     [java]      | 
+     [java]   322: const       114 
+     [java]      | 114 
+     [java]   327: putstatic   23 
+     [java]      | 
+     [java]   330: const       105 
+     [java]      | 105 
+     [java]   335: putstatic   24 
+     [java]      | 
+     [java]   338: const_m1    
+     [java]      | -1 
+     [java]   339: putstatic   25 
+     [java]      | 
+     [java]   342: const       61 
+     [java]      | 61 
+     [java]   347: putstatic   26 
+     [java]      | 
+     [java]   350: const       112 
+     [java]      | 112 
+     [java]   355: putstatic   27 
+     [java]      | 
+     [java]   358: const_m1    
+     [java]      | -1 
+     [java]   359: putstatic   28 
+     [java]      | 
+     [java]   362: const       69 
+     [java]      | 69 
+     [java]   367: putstatic   29 
+     [java]      | 
+     [java]   370: const       97 
+     [java]      | 97 
+     [java]   375: putstatic   30 
+     [java]      | 
+     [java]   378: const_m1    
+     [java]      | -1 
+     [java]   379: putstatic   31 
+     [java]      | 
+     [java]   382: const       94 
+     [java]      | 94 
+     [java]   387: putstatic   32 
+     [java]      | 
+     [java]   390: const       -2 
+     [java]      | -2 
+     [java]   395: putstatic   33 
+     [java]      | 
+     [java]   398: enter       0 4 
+     [java]      | 
+     [java]   401: new         16 
+     [java]      | 1 
+     [java]   404: dup         
+     [java]      | 1 1 
+     [java]   405: const       1 
+     [java]      | 1 1 1 
+     [java]   410: putfield    0 
+     [java]      | 1 
+     [java]   413: store_0     
+     [java]      | 
+     [java]   414: load_0      
+     [java]      | 1 
+     [java]   415: new         16 
+     [java]      | 1 5 
+     [java]   418: dup         
+     [java]      | 1 5 5 
+     [java]   419: const       1 
+     [java]      | 1 5 5 1 
+     [java]   424: putfield    0 
+     [java]      | 1 5 
+     [java]   427: putfield    1 
+     [java]      | 
+     [java]   430: const_5     
+     [java]      | 5 
+     [java]   431: putstatic   0 
+     [java]      | 
+     [java]   434: load_0      
+     [java]      | 1 
+     [java]   435: getstatic   0 
+     [java]      | 1 5 
+     [java]   438: const_1     
+     [java]      | 1 5 1 
+     [java]   439: sub         
+     [java]      | 1 4 
+     [java]   440: putfield    2 
+     [java]      | 
+     [java]   443: load_0      
+     [java]      | 1 
+     [java]   444: getfield    1 
+     [java]      | 5 
+     [java]   447: getstatic   0 
+     [java]      | 5 5 
+     [java]   450: const_5     
+     [java]      | 5 5 5 
+     [java]   451: mul         
+     [java]      | 5 25 
+     [java]   452: putfield    2 
+     [java]      | 
+     [java]   455: load_0      
+     [java]      | 1 
+     [java]   456: getfield    2 
+     [java]      | 4 
+     [java]   459: const_0     
+     [java]      | 4 0 
+     [java]   460: print       4
+     [java]      | 
+     [java]   461: const       10 
+     [java]      | 10 
+     [java]   466: const_0     
+     [java]      | 10 0 
+     [java]   467: bprint      
+     [java] 
+     [java]      | 
+     [java]   468: load_0      
+     [java]      | 1 
+     [java]   469: getfield    1 
+     [java]      | 5 
+     [java]   472: getfield    2 
+     [java]      | 25 
+     [java]   475: const_0     
+     [java]      | 25 0 
+     [java]   476: print       25
+     [java]      | 
+     [java]   477: const       10 
+     [java]      | 10 
+     [java]   482: const_0     
+     [java]      | 10 0 
+     [java]   483: bprint      
+     [java] 
+     [java]      | 
+     [java]   484: const_2     
+     [java]      | 2 
+     [java]   485: newarray    1 
+     [java]      | 10 
+     [java]   487: store_1     
+     [java]      | 
+     [java]   488: const_0     
+     [java]      | 0 
+     [java]   489: load_1      
+     [java]      | 0 10 
+     [java]   490: ???         
+     [java]      | 10 0 10 
+     [java]   491: pop         
+     [java]      | 10 0 
+     [java]   492: load_0      
+     [java]      | 10 0 1 
+     [java]   493: astore      
+     [java] Arraylength = 2
+     [java] Address = 10
+     [java] Index = 0
+     [java] Value = 1
+     [java] 
+     [java]      | 
+     [java]   494: const_1     
+     [java]      | 1 
+     [java]   495: load_1      
+     [java]      | 1 10 
+     [java]   496: ???         
+     [java]      | 10 1 10 
+     [java]   497: pop         
+     [java]      | 10 1 
+     [java]   498: load_0      
+     [java]      | 10 1 1 
+     [java]   499: getfield    1 
+     [java]      | 10 1 5 
+     [java]   502: astore      
+     [java] Arraylength = 2
+     [java] Address = 10
+     [java] Index = 1
+     [java] Value = 5
+     [java] 
+     [java]      | 
+     [java]   503: const_0     
+     [java]      | 0 
+     [java]   504: load_1      
+     [java]      | 0 10 
+     [java]   505: ???         
+     [java]      | 10 0 10 
+     [java]   506: pop         
+     [java]      | 10 0 
+     [java]   507: aload       
+     [java]      | 1 
+     [java]   508: getfield    2 
+     [java]      | 4 
+     [java]   511: const_0     
+     [java]      | 4 0 
+     [java]   512: print       4
+     [java]      | 
+     [java]   513: const       10 
+     [java]      | 10 
+     [java]   518: const_0     
+     [java]      | 10 0 
+     [java]   519: bprint      
+     [java] 
+     [java]      | 
+     [java]   520: const_1     
+     [java]      | 1 
+     [java]   521: load_1      
+     [java]      | 1 10 
+     [java]   522: ???         
+     [java]      | 10 1 10 
+     [java]   523: pop         
+     [java]      | 10 1 
+     [java]   524: aload       
+     [java]      | 5 
+     [java]   525: const       6 
+     [java]      | 5 6 
+     [java]   530: putfield    2 
+     [java]      | 
+     [java]   533: load_0      
+     [java]      | 1 
+     [java]   534: getfield    1 
+     [java]      | 5 
+     [java]   537: getfield    2 
+     [java]      | 6 
+     [java]   540: const_0     
+     [java]      | 6 0 
+     [java]   541: print       6
+     [java]      | 
+     [java]   542: const       10 
+     [java]      | 10 
+     [java]   547: const_0     
+     [java]      | 10 0 
+     [java]   548: bprint      
+     [java] 
+     [java]      | 
+     [java]   549: load_0      
+     [java]      | 1 
+     [java]   550: dup         
+     [java]      | 1 1 
+     [java]   551: getfield    2 
+     [java]      | 1 4 
+     [java]   554: const_1     
+     [java]      | 1 4 1 
+     [java]   555: sub         
+     [java]      | 1 3 
+     [java]   556: putfield    2 
+     [java]      | 
+     [java]   559: load_0      
+     [java]      | 1 
+     [java]   560: getfield    2 
+     [java]      | 3 
+     [java]   563: const_0     
+     [java]      | 3 0 
+     [java]   564: print       3
+     [java]      | 
+     [java]   565: const       10 
+     [java]      | 10 
+     [java]   570: const_0     
+     [java]      | 10 0 
+     [java]   571: bprint      
+     [java] 
+     [java]      | 
+     [java]   572: load_0      
+     [java]      | 1 
+     [java]   573: const_3     
+     [java]      | 1 3 
+     [java]   574: newarray    1 
+     [java]      | 1 13 
+     [java]   576: putfield    3 
+     [java]      | 
+     [java]   579: load_0      
+     [java]      | 1 
+     [java]   580: const_0     
+     [java]      | 1 0 
+     [java]   581: ???         
+     [java]      | 0 1 0 
+     [java]   582: pop         
+     [java]      | 0 1 
+     [java]   583: getfield    3 
+     [java]      | 0 13 
+     [java]   586: ???         
+     [java]      | 13 0 13 
+     [java]   587: pop         
+     [java]      | 13 0 
+     [java]   588: load_0      
+     [java]      | 13 0 1 
+     [java]   589: getfield    1 
+     [java]      | 13 0 5 
+     [java]   592: getfield    2 
+     [java]      | 13 0 6 
+     [java]   595: const_1     
+     [java]      | 13 0 6 1 
+     [java]   596: add         
+     [java]      | 13 0 7 
+     [java]   597: astore      
+     [java] Arraylength = 3
+     [java] Address = 13
+     [java] Index = 0
+     [java] Value = 7
+     [java] 
+     [java]      | 
+     [java]   598: load_0      
+     [java]      | 1 
+     [java]   599: const_0     
+     [java]      | 1 0 
+     [java]   600: ???         
+     [java]      | 0 1 0 
+     [java]   601: pop         
+     [java]      | 0 1 
+     [java]   602: getfield    3 
+     [java]      | 0 13 
+     [java]   605: ???         
+     [java]      | 13 0 13 
+     [java]   606: pop         
+     [java]      | 13 0 
+     [java]   607: aload       
+     [java]      | 7 
+     [java]   608: const_0     
+     [java]      | 7 0 
+     [java]   609: print       7
+     [java]      | 
+     [java]   610: const       10 
+     [java]      | 10 
+     [java]   615: const_0     
+     [java]      | 10 0 
+     [java]   616: bprint      
+     [java] 
+     [java]      | 
+     [java]   617: load_0      
+     [java]      | 1 
+     [java]   618: const_0     
+     [java]      | 1 0 
+     [java]   619: ???         
+     [java]      | 0 1 0 
+     [java]   620: pop         
+     [java]      | 0 1 
+     [java]   621: getfield    3 
+     [java]      | 0 13 
+     [java]   624: ???         
+     [java]      | 13 0 13 
+     [java]   625: pop         
+     [java]      | 13 0 
+     [java]   626: dup2        
+     [java]      | 13 0 13 0 
+     [java]   627: aload       
+     [java]      | 13 0 7 
+     [java]   628: const_1     
+     [java]      | 13 0 7 1 
+     [java]   629: add         
+     [java]      | 13 0 8 
+     [java]   630: astore      
+     [java] Arraylength = 3
+     [java] Address = 13
+     [java] Index = 0
+     [java] Value = 8
+     [java] 
+     [java]      | 
+     [java]   631: load_0      
+     [java]      | 1 
+     [java]   632: const_0     
+     [java]      | 1 0 
+     [java]   633: ???         
+     [java]      | 0 1 0 
+     [java]   634: pop         
+     [java]      | 0 1 
+     [java]   635: getfield    3 
+     [java]      | 0 13 
+     [java]   638: ???         
+     [java]      | 13 0 13 
+     [java]   639: pop         
+     [java]      | 13 0 
+     [java]   640: aload       
+     [java]      | 8 
+     [java]   641: const_0     
+     [java]      | 8 0 
+     [java]   642: print       8
+     [java]      | 
+     [java]   643: const       10 
+     [java]      | 10 
+     [java]   648: const_0     
+     [java]      | 10 0 
+     [java]   649: bprint      
+     [java] 
+     [java]      | 
+     [java]   650: const       100 
+     [java]      | 100 
+     [java]   655: call        -642 
+     [java]      | 100 
+     [java]    13: enter       1 1 
+     [java]      | 
+     [java]    16: load_0      
+     [java]      | 100 
+     [java]    17: exit        
+     [java]      | 100 
+     [java]    18: return      
+     [java]      | 100 
+     [java]   658: const_0     
+     [java]      | 100 0 
+     [java]   659: bprint      d
+     [java]      | 
+     [java]   660: const       10 
+     [java]      | 10 
+     [java]   665: const_0     
+     [java]      | 10 0 
+     [java]   666: bprint      
+     [java] 
+     [java]      | 
+     [java]   667: load_0      
+     [java]      | 1 
+     [java]   668: dup         
+     [java]      | 1 1 
+     [java]   669: const_5     
+     [java]      | 1 1 5 
+     [java]   670: ???         
+     [java]      | 1 5 1 5 
+     [java]   671: pop         
+     [java]      | 1 5 1 
+     [java]   672: getfield    0 
+     [java]      | 1 5 1 
+     [java]   675: invokevirtual 115 115 115 101 116 95 105 -1 
+     [java]      | 1 5 
+     [java]    50: enter       2 2 
+     [java]      | 
+     [java]    53: load        0 
+     [java]      | 1 
+     [java]    55: load_1      
+     [java]      | 1 5 
+     [java]    56: putfield    2 
+     [java]      | 
+     [java]    59: exit        
+     [java]      | 
+     [java]    60: return      
+     [java]      | 
+     [java]   700: load_0      
+     [java]      | 1 
+     [java]   701: getfield    2 
+     [java]      | 5 
+     [java]   704: const_0     
+     [java]      | 5 0 
+     [java]   705: print       5
+     [java]      | 
+     [java]   706: const       10 
+     [java]      | 10 
+     [java]   711: const_0     
+     [java]      | 10 0 
+     [java]   712: bprint      
+     [java] 
+     [java]      | 
+     [java]   713: load_0      
+     [java]      | 1 
+     [java]   714: dup         
+     [java]      | 1 1 
+     [java]   715: getfield    0 
+     [java]      | 1 1 
+     [java]   718: invokevirtual 103 103 101 116 95 105 -1 
+     [java]      | 1 
+     [java]    38: enter       1 1 
+     [java]      | 
+     [java]    41: load        0 
+     [java]      | 1 
+     [java]    43: getfield    2 
+     [java]      | 5 
+     [java]    46: exit        
+     [java]      | 5 
+     [java]    47: return      
+     [java]      | 5 
+     [java]   743: const_0     
+     [java]      | 5 0 
+     [java]   744: print       5
+     [java]      | 
+     [java]   745: const       10 
+     [java]      | 10 
+     [java]   750: const_0     
+     [java]      | 10 0 
+     [java]   751: bprint      
+     [java] 
+     [java]      | 
+     [java]   752: load_0      
+     [java]      | 1 
+     [java]   753: dup         
+     [java]      | 1 1 
+     [java]   754: const       8 
+     [java]      | 1 1 8 
+     [java]   759: ???         
+     [java]      | 1 8 1 8 
+     [java]   760: pop         
+     [java]      | 1 8 1 
+     [java]   761: const       9 
+     [java]      | 1 8 1 9 
+     [java]   766: ???         
+     [java]      | 1 8 9 1 9 
+     [java]   767: pop         
+     [java]      | 1 8 9 1 
+     [java]   768: getfield    0 
+     [java]      | 1 8 9 1 
+     [java]   771: invokevirtual 112 112 112 112 112 -1 
+     [java]      | 1 8 9 
+     [java]    69: enter       3 3 
+     [java]      | 
+     [java]    72: load_1      
+     [java]      | 8 
+     [java]    73: const_0     
+     [java]      | 8 0 
+     [java]    74: print       8
+     [java]      | 
+     [java]    75: const       10 
+     [java]      | 10 
+     [java]    80: const_0     
+     [java]      | 10 0 
+     [java]    81: bprint      
+     [java] 
+     [java]      | 
+     [java]    82: load_2      
+     [java]      | 9 
+     [java]    83: const_0     
+     [java]      | 9 0 
+     [java]    84: print       9
+     [java]      | 
+     [java]    85: const       10 
+     [java]      | 10 
+     [java]    90: const_0     
+     [java]      | 10 0 
+     [java]    91: bprint      
+     [java] 
+     [java]      | 
+     [java]    92: exit        
+     [java]      | 
+     [java]    93: return      
+     [java]      | 
+     [java]   780: load_0      
+     [java]      | 1 
+     [java]   781: dup         
+     [java]      | 1 1 
+     [java]   782: getfield    0 
+     [java]      | 1 1 
+     [java]   785: invokevirtual 97 97 97 97 97 97 -1 
+     [java]      | 1 
+     [java]    94: enter       1 1 
+     [java]      | 
+     [java]    97: load        0 
+     [java]      | 1 
+     [java]    99: dup         
+     [java]      | 1 1 
+     [java]   100: load_0      
+     [java]      | 1 1 1 
+     [java]   101: dup         
+     [java]      | 1 1 1 1 
+     [java]   102: getfield    0 
+     [java]      | 1 1 1 1 
+     [java]   105: invokevirtual 116 116 116 116 114 105 -1 
+     [java]      | 1 1 1 
+     [java]    61: enter       1 1 
+     [java]      | 1 1 
+     [java]    64: const_3     
+     [java]      | 1 1 3 
+     [java]    65: exit        
+     [java]      | 1 1 3 
+     [java]    66: return      
+     [java]      | 1 1 3 
+     [java]   122: ???         
+     [java]      | 1 3 1 3 
+     [java]   123: pop         
+     [java]      | 1 3 1 
+     [java]   124: const_4     
+     [java]      | 1 3 1 4 
+     [java]   125: ???         
+     [java]      | 1 3 4 1 4 
+     [java]   126: pop         
+     [java]      | 1 3 4 1 
+     [java]   127: getfield    0 
+     [java]      | 1 3 4 1 
+     [java]   130: invokevirtual 112 112 112 112 112 -1 
+     [java]      | 1 3 4 
+     [java]    69: enter       3 3 
+     [java]      | 
+     [java]    72: load_1      
+     [java]      | 3 
+     [java]    73: const_0     
+     [java]      | 3 0 
+     [java]    74: print       3
+     [java]      | 
+     [java]    75: const       10 
+     [java]      | 10 
+     [java]    80: const_0     
+     [java]      | 10 0 
+     [java]    81: bprint      
+     [java] 
+     [java]      | 
+     [java]    82: load_2      
+     [java]      | 4 
+     [java]    83: const_0     
+     [java]      | 4 0 
+     [java]    84: print       4
+     [java]      | 
+     [java]    85: const       10 
+     [java]      | 10 
+     [java]    90: const_0     
+     [java]      | 10 0 
+     [java]    91: bprint      
+     [java] 
+     [java]      | 
+     [java]    92: exit        
+     [java]      | 
+     [java]    93: return      
+     [java]      | 
+     [java]   139: const       100 
+     [java]      | 100 
+     [java]   144: call        -131 
+     [java]      | 100 
+     [java]    13: enter       1 1 
+     [java]      | 
+     [java]    16: load_0      
+     [java]      | 100 
+     [java]    17: exit        
+     [java]      | 100 
+     [java]    18: return      
+     [java]      | 100 
+     [java]   147: const_0     
+     [java]      | 100 0 
+     [java]   148: bprint      d
+     [java]      | 
+     [java]   149: const       10 
+     [java]      | 10 
+     [java]   154: const_0     
+     [java]      | 10 0 
+     [java]   155: bprint      
+     [java] 
+     [java]      | 
+     [java]   156: exit        
+     [java]      | 
+     [java]   157: return      
+     [java]      | 
+     [java]   794: load_0      
+     [java]      | 1 
+     [java]   795: dup         
+     [java]      | 1 1 
+     [java]   796: getfield    0 
+     [java]      | 1 1 
+     [java]   799: invokevirtual 116 116 116 116 114 105 -1 
+     [java]      | 1 
+     [java]    61: enter       1 1 
+     [java]      | 
+     [java]    64: const_3     
+     [java]      | 3 
+     [java]    65: exit        
+     [java]      | 3 
+     [java]    66: return      
+     [java]      | 3 
+     [java]   816: const_0     
+     [java]      | 3 0 
+     [java]   817: print       3
+     [java]      | 
+     [java]   818: const       10 
+     [java]      | 10 
+     [java]   823: const_0     
+     [java]      | 10 0 
+     [java]   824: bprint      
+     [java] 
+     [java]      | 
+     [java]   825: load_0      
+     [java]      | 1 
+     [java]   826: dup         
+     [java]      | 1 1 
+     [java]   827: getfield    0 
+     [java]      | 1 1 
+     [java]   830: invokevirtual 116 116 116 116 114 105 -1 
+     [java]      | 1 
+     [java]    61: enter       1 1 
+     [java]      | 
+     [java]    64: const_3     
+     [java]      | 3 
+     [java]    65: exit        
+     [java]      | 3 
+     [java]    66: return      
+     [java]      | 3 
+     [java]   847: putstatic   0 
+     [java]      | 
+     [java]   850: getstatic   0 
+     [java]      | 3 
+     [java]   853: const_0     
+     [java]      | 3 0 
+     [java]   854: print       3
+     [java]      | 
+     [java]   855: const       10 
+     [java]      | 10 
+     [java]   860: const_0     
+     [java]      | 10 0 
+     [java]   861: bprint      
+     [java] 
+     [java]      | 
+     [java]   862: const       97 
+     [java]      | 97 
+     [java]   867: const_0     
+     [java]      | 97 0 
+     [java]   868: bprint      a
+     [java]      | 
+     [java]   869: const       10 
+     [java]      | 10 
+     [java]   874: const_0     
+     [java]      | 10 0 
+     [java]   875: bprint      
+     [java] 
+     [java]      | 
+     [java]   876: load_0      
+     [java]      | 1 
+     [java]   877: dup         
+     [java]      | 1 1 
+     [java]   878: getfield    0 
+     [java]      | 1 1 
+     [java]   881: invokevirtual 109 101 116 111 100 -1 
+     [java]      | 1 
+     [java]    19: enter       1 1 
+     [java]      | 
+     [java]    22: new         16 
+     [java]      | 16 
+     [java]    25: dup         
+     [java]      | 16 16 
+     [java]    26: const       0 
+     [java]      | 16 16 0 
+     [java]    31: putfield    0 
+     [java]      | 16 
+     [java]    34: exit        
+     [java]      | 16 
+     [java]    35: return      
+     [java]      | 16 
+     [java]   906: store_2     
+     [java]      | 
+     [java]   907: load_2      
+     [java]      | 16 
+     [java]   908: const_5     
+     [java]      | 16 5 
+     [java]   909: putfield    2 
+     [java]      | 
+     [java]   912: load_2      
+     [java]      | 16 
+     [java]   913: dup         
+     [java]      | 16 16 
+     [java]   914: getfield    0 
+     [java]      | 16 0 
+     [java]   917: invokevirtual 116 116 116 116 114 105 -1 
+     [java]      | 16 
+     [java]    61: enter       1 1 
+     [java]      | 
+     [java]    64: const_3     
+     [java]      | 3 
+     [java]    65: exit        
+     [java]      | 3 
+     [java]    66: return      
+     [java]      | 3 
+     [java]   934: const_0     
+     [java]      | 3 0 
+     [java]   935: print       3
+     [java]      | 
+     [java]   936: load_2      
+     [java]      | 16 
+     [java]   937: dup         
+     [java]      | 16 16 
+     [java]   938: getfield    0 
+     [java]      | 16 0 
+     [java]   941: invokevirtual 109 109 109 109 109 109 109 101 116 111 100 -1 
+     [java] -- exception at address 965: method address not found
+     [java] 
+     [java] Completion took 18 ms
+
+BUILD SUCCESSFUL
+Total time: 0 seconds

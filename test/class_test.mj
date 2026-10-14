@@ -1,0 +1,101 @@
+program class_test
+int m;
+class Klasa{
+	Klasa k;
+	int i;
+	int niz[];
+	{
+		Klasa metod(){ return new Klasa;}
+		int get_i() {return i;}
+		void set_i(int n){
+			i = n;
+		}
+		int tri() {return 3;}
+		void p(int x, int y){
+			print(x);
+			print(eol);
+			print(y);
+			print(eol);
+		}
+		void a(){
+			p(this.tri(), 4);
+			print(chr(100));
+			print(eol);
+		}
+	}
+}
+{
+	void main()
+	Klasa klasa;
+	Klasa niz[];
+	Klasa k1;
+	Klasa k2;
+	{
+	
+		//inicijalizacija klase i lancanje pristupa
+		klasa = new Klasa;
+		klasa.k = new Klasa;
+		m = 5;
+		klasa.i = m-1;
+		klasa.k.i = m*5;
+		print(klasa.i); //4
+		print(eol);
+		print(klasa.k.i); //25
+		print(eol);
+		
+		//lancanje indeksiranja i pristupa
+		niz = new Klasa[2];
+		niz[0] = klasa;
+		niz[1] = klasa.k;
+		print(niz[0].i); //4
+		print(eol);
+		niz[1].i = 6;
+		print(klasa.k.i); //6
+		print(eol);
+		
+		//inkrementiranje/dekrementiranje polja
+		klasa.i--;
+		print(klasa.i); //3
+		print(eol);
+		
+		//indeksiranje polja
+		klasa.niz = new int[3];
+		klasa.niz[0] = klasa.k.i+1;
+		print(klasa.niz[0]); //7
+		print(eol);
+		
+		//lancanje pristupa, indeksa i inkrementa
+		klasa.niz[0]++;
+		print(klasa.niz[0]); //8
+		print(eol);
+		
+		print(chr(100)); //d
+		print(eol);
+		
+		//poziv metoda klase
+		klasa.set_i(5);
+		print(klasa.i); //5
+		print(eol);
+		print(klasa.get_i()); //5
+		print(eol);
+		klasa.p(8, 9); //8 // 9
+		klasa.a(); //3 //4 //d
+		print(klasa.tri()); //3
+		print(eol);
+		
+		m = klasa.tri();
+		print(m);
+		print(eol); //3
+		
+		print('a'); //a
+		print(eol);
+		
+		k1 = klasa.metod();
+		k1.i = 5;
+		print(k1.tri()); //3
+		
+		k2 = k1.metod();
+		print(k2.tri());
+		
+	}
+}

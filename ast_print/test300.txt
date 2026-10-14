@@ -1,0 +1,4102 @@
+ERROR 22:20:14,127 - 
+Sintaksna greska na liniji 2
+ERROR 22:20:14,127 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 2
+ERROR 22:20:35,293 - 
+Sintaksna greska na liniji 4
+ERROR 22:20:35,293 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 4
+ERROR 22:21:00,390 - 
+Sintaksna greska na liniji 4
+ERROR 22:21:00,390 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 4
+ERROR 22:21:28,090 - 
+Sintaksna greska na liniji 4
+ERROR 22:21:28,090 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 4
+ERROR 22:21:40,602 - 
+Sintaksna greska na liniji 4
+ERROR 22:21:40,602 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 4
+ERROR 22:22:18,733 - 
+Sintaksna greska na liniji 18
+ERROR 22:22:18,734 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 18
+INFO  22:22:30,187 - Program(
+  ProgramName(
+   Program
+  ) [ProgramName]
+  DeclarationList(
+    DeclarationList(
+      DeclarationList(
+        DeclarationList(
+          DeclarationList(
+            DeclarationList(
+              EmptyDecList(
+              ) [EmptyDecList]
+              AbstractClassDeclaration(
+                AbstractClassDecl(
+                  AbstractClassName(
+                    SimpleClassName(
+                     A
+                    ) [SimpleClassName]
+                  ) [AbstractClassName]
+                  ClassFlds(
+                    ClassVariableList(
+                      NoClassVariables(
+                      ) [NoClassVariables]
+                      VarDecl(
+                        Type(
+                         int
+                        ) [Type]
+                        MultipleVarList(
+                          SingleVarList(
+                            ArrayVariable(
+                             x
+                            ) [ArrayVariable]
+                          ) [SingleVarList]
+                          ArrayVariable(
+                           y
+                          ) [ArrayVariable]
+                        ) [MultipleVarList]
+                      ) [VarDecl]
+                    ) [ClassVariableList]
+                  ) [ClassFlds]
+                  AbstractMethodList(
+                    SingleAbstractMethod(
+                      AbstractMethodDecl(
+                        AbstractMethodNameDerived1(
+                          Abstract(
+                          ) [Abstract]
+                          TypeReturn(
+                            Type(
+                             int
+                            ) [Type]
+                          ) [TypeReturn]
+                          MethodName(
+                           getValue
+                          ) [MethodName]
+                        ) [AbstractMethodNameDerived1]
+                        FormalParsList(
+                          OneFormalPar(
+                            FormPar(
+                              Type(
+                               int
+                              ) [Type]
+                              SingleVariable(
+                               a
+                              ) [SingleVariable]
+                            ) [FormPar]
+                          ) [OneFormalPar]
+                        ) [FormalParsList]
+                      ) [AbstractMethodDecl]
+                    ) [SingleAbstractMethod]
+                  ) [AbstractMethodList]
+                ) [AbstractClassDecl]
+              ) [AbstractClassDeclaration]
+            ) [DeclarationList]
+            ConstDeclaration(
+              ConstDecl(
+                MultipleConstList(
+                  SingleConstList(
+                    Type(
+                     int
+                    ) [Type]
+                    Constant(
+                     pi
+                      NumConstant(
+                       3
+                      ) [NumConstant]
+                    ) [Constant]
+                  ) [SingleConstList]
+                  Constant(
+                   e
+                    NumConstant(
+                     2
+                    ) [NumConstant]
+                  ) [Constant]
+                ) [MultipleConstList]
+              ) [ConstDecl]
+            ) [ConstDeclaration]
+          ) [DeclarationList]
+          EnumDeclaration(
+            EnumDecl(
+              EnumName(
+               Broj
+              ) [EnumName]
+              MultipleEnumConst(
+                MultipleEnumConst(
+                  SingleEnumConst(
+                    SimpleEnum(
+                     NULA
+                    ) [SimpleEnum]
+                  ) [SingleEnumConst]
+                  AssignEnum(
+                   TRI
+                   3
+                  ) [AssignEnum]
+                ) [MultipleEnumConst]
+                AssignEnum(
+                 PET
+                 5
+                ) [AssignEnum]
+              ) [MultipleEnumConst]
+            ) [EnumDecl]
+          ) [EnumDeclaration]
+        ) [DeclarationList]
+        VarDeclaration(
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            MultipleVarList(
+              SingleVarList(
+                SingleVariable(
+                 a
+                ) [SingleVariable]
+              ) [SingleVarList]
+              SingleVariable(
+               b
+              ) [SingleVariable]
+            ) [MultipleVarList]
+          ) [VarDecl]
+        ) [VarDeclaration]
+      ) [DeclarationList]
+      ClassDeclaration(
+        ClassDecl(
+          DerivedClassName(
+           B
+            Type(
+             A
+            ) [Type]
+          ) [DerivedClassName]
+          ClassFlds(
+            ClassVariableList(
+              NoClassVariables(
+              ) [NoClassVariables]
+              VarDecl(
+                Type(
+                 int
+                ) [Type]
+                SingleVarList(
+                  SingleVariable(
+                   i
+                  ) [SingleVariable]
+                ) [SingleVarList]
+              ) [VarDecl]
+            ) [ClassVariableList]
+          ) [ClassFlds]
+          ClassMethodList(
+            MethodList(
+              MethodList(
+                EmptyMethodList(
+                ) [EmptyMethodList]
+                MethodDecl(
+                  TypeReturn(
+                    Type(
+                     int
+                    ) [Type]
+                  ) [TypeReturn]
+                  MethodName(
+                   getValue
+                  ) [MethodName]
+                  FormalParsList(
+                    OneFormalPar(
+                      FormPar(
+                        Type(
+                         int
+                        ) [Type]
+                        SingleVariable(
+                         a
+                        ) [SingleVariable]
+                      ) [FormPar]
+                    ) [OneFormalPar]
+                  ) [FormalParsList]
+                  ClassVariableList(
+                    ClassVariableList(
+                      NoClassVariables(
+                      ) [NoClassVariables]
+                      VarDecl(
+                        Type(
+                         int
+                        ) [Type]
+                        SingleVarList(
+                          SingleVariable(
+                           b
+                          ) [SingleVariable]
+                        ) [SingleVarList]
+                      ) [VarDecl]
+                    ) [ClassVariableList]
+                    VarDecl(
+                      Type(
+                       bool
+                      ) [Type]
+                      SingleVarList(
+                        SingleVariable(
+                         c
+                        ) [SingleVariable]
+                      ) [SingleVarList]
+                    ) [VarDecl]
+                  ) [ClassVariableList]
+                  MultipleStatementList(
+                    EmptyStatementList(
+                    ) [EmptyStatementList]
+                    ReturnStmt(
+                      ExprReturnStatement(
+                        NTExpr(
+                          NonternaryExpr(
+                            AddOperation(
+                              AddOperation(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      AccessDesignator(
+                                        IdentDesignator(
+                                         this
+                                        ) [IdentDesignator]
+                                       i
+                                      ) [AccessDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                                PlusOp(
+                                ) [PlusOp]
+                                SingleFactor(
+                                  DesignatorFact(
+                                    ArrayAccessDesignator(
+                                      AccessDesignator(
+                                        IdentDesignator(
+                                         this
+                                        ) [IdentDesignator]
+                                       x
+                                      ) [AccessDesignator]
+                                      NTExpr(
+                                        NonternaryExpr(
+                                          SingleTerm(
+                                            SingleFactor(
+                                              NumFactor(
+                                               0
+                                              ) [NumFactor]
+                                            ) [SingleFactor]
+                                          ) [SingleTerm]
+                                        ) [NonternaryExpr]
+                                      ) [NTExpr]
+                                    ) [ArrayAccessDesignator]
+                                  ) [DesignatorFact]
+                                ) [SingleFactor]
+                              ) [AddOperation]
+                              PlusOp(
+                              ) [PlusOp]
+                              SingleFactor(
+                                DesignatorFact(
+                                  IdentDesignator(
+                                   a
+                                  ) [IdentDesignator]
+                                ) [DesignatorFact]
+                              ) [SingleFactor]
+                            ) [AddOperation]
+                          ) [NonternaryExpr]
+                        ) [NTExpr]
+                      ) [ExprReturnStatement]
+                    ) [ReturnStmt]
+                  ) [MultipleStatementList]
+                ) [MethodDecl]
+              ) [MethodList]
+              MethodDecl(
+                VoidReturn(
+                ) [VoidReturn]
+                MethodName(
+                 m
+                ) [MethodName]
+                NoFormPars(
+                ) [NoFormPars]
+                ClassVariableList(
+                  NoClassVariables(
+                  ) [NoClassVariables]
+                  VarDecl(
+                    Type(
+                     int
+                    ) [Type]
+                    SingleVarList(
+                      SingleVariable(
+                       a
+                      ) [SingleVariable]
+                    ) [SingleVarList]
+                  ) [VarDecl]
+                ) [ClassVariableList]
+                EmptyStatementList(
+                ) [EmptyStatementList]
+              ) [MethodDecl]
+            ) [MethodList]
+          ) [ClassMethodList]
+        ) [ClassDecl]
+      ) [ClassDeclaration]
+    ) [DeclarationList]
+    ClassDeclaration(
+      ClassDecl(
+        DerivedClassName(
+         C
+          Type(
+           B
+          ) [Type]
+        ) [DerivedClassName]
+        ClassFlds(
+          ClassVariableList(
+            ClassVariableList(
+              NoClassVariables(
+              ) [NoClassVariables]
+              VarDecl(
+                Type(
+                 A
+                ) [Type]
+                SingleVarList(
+                  SingleVariable(
+                   theA
+                  ) [SingleVariable]
+                ) [SingleVarList]
+              ) [VarDecl]
+            ) [ClassVariableList]
+            VarDecl(
+              Type(
+               int
+              ) [Type]
+              SingleVarList(
+                SingleVariable(
+                 a
+                ) [SingleVariable]
+              ) [SingleVarList]
+            ) [VarDecl]
+          ) [ClassVariableList]
+        ) [ClassFlds]
+        NoClassMethods(
+        ) [NoClassMethods]
+      ) [ClassDecl]
+    ) [ClassDeclaration]
+  ) [DeclarationList]
+  MethodList(
+    EmptyMethodList(
+    ) [EmptyMethodList]
+    MethodDecl(
+      VoidReturn(
+      ) [VoidReturn]
+      MethodName(
+       main
+      ) [MethodName]
+      NoFormPars(
+      ) [NoFormPars]
+      ClassVariableList(
+        ClassVariableList(
+          ClassVariableList(
+            ClassVariableList(
+              ClassVariableList(
+                NoClassVariables(
+                ) [NoClassVariables]
+                VarDecl(
+                  Type(
+                   A
+                  ) [Type]
+                  SingleVarList(
+                    SingleVariable(
+                     a
+                    ) [SingleVariable]
+                  ) [SingleVarList]
+                ) [VarDecl]
+              ) [ClassVariableList]
+              VarDecl(
+                Type(
+                 C
+                ) [Type]
+                SingleVarList(
+                  SingleVariable(
+                   c
+                  ) [SingleVariable]
+                ) [SingleVarList]
+              ) [VarDecl]
+            ) [ClassVariableList]
+            VarDecl(
+              Type(
+               int
+              ) [Type]
+              SingleVarList(
+                SingleVariable(
+                 i
+                ) [SingleVariable]
+              ) [SingleVarList]
+            ) [VarDecl]
+          ) [ClassVariableList]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              ArrayVariable(
+               x
+              ) [ArrayVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        VarDecl(
+          Type(
+           char
+          ) [Type]
+          SingleVarList(
+            SingleVariable(
+             ch
+            ) [SingleVariable]
+          ) [SingleVarList]
+        ) [VarDecl]
+      ) [ClassVariableList]
+      MultipleStatementList(
+        MultipleStatementList(
+          MultipleStatementList(
+            MultipleStatementList(
+              MultipleStatementList(
+                MultipleStatementList(
+                  MultipleStatementList(
+                    MultipleStatementList(
+                      MultipleStatementList(
+                        MultipleStatementList(
+                          MultipleStatementList(
+                            MultipleStatementList(
+                              MultipleStatementList(
+                                EmptyStatementList(
+                                ) [EmptyStatementList]
+                                DesignatorStmt(
+                                  AssignAction(
+                                    IdentDesignator(
+                                     a
+                                    ) [IdentDesignator]
+                                    AssignOp(
+                                    ) [AssignOp]
+                                    NTExpr(
+                                      NonternaryExpr(
+                                        SingleTerm(
+                                          SingleFactor(
+                                            NewFactor(
+                                              Type(
+                                               A
+                                              ) [Type]
+                                              NewSimpleFactor(
+                                              ) [NewSimpleFactor]
+                                            ) [NewFactor]
+                                          ) [SingleFactor]
+                                        ) [SingleTerm]
+                                      ) [NonternaryExpr]
+                                    ) [NTExpr]
+                                  ) [AssignAction]
+                                ) [DesignatorStmt]
+                              ) [MultipleStatementList]
+                              DesignatorStmt(
+                                AssignAction(
+                                  AccessDesignator(
+                                    IdentDesignator(
+                                     a
+                                    ) [IdentDesignator]
+                                   x
+                                  ) [AccessDesignator]
+                                  AssignOp(
+                                  ) [AssignOp]
+                                  NTExpr(
+                                    NonternaryExpr(
+                                      SingleTerm(
+                                        SingleFactor(
+                                          NewFactor(
+                                            Type(
+                                             int
+                                            ) [Type]
+                                            NewArrayFactor(
+                                              NTExpr(
+                                                NonternaryExpr(
+                                                  SingleTerm(
+                                                    SingleFactor(
+                                                      NumFactor(
+                                                       5
+                                                      ) [NumFactor]
+                                                    ) [SingleFactor]
+                                                  ) [SingleTerm]
+                                                ) [NonternaryExpr]
+                                              ) [NTExpr]
+                                            ) [NewArrayFactor]
+                                          ) [NewFactor]
+                                        ) [SingleFactor]
+                                      ) [SingleTerm]
+                                    ) [NonternaryExpr]
+                                  ) [NTExpr]
+                                ) [AssignAction]
+                              ) [DesignatorStmt]
+                            ) [MultipleStatementList]
+                            DesignatorStmt(
+                              AssignAction(
+                                AccessDesignator(
+                                  IdentDesignator(
+                                   a
+                                  ) [IdentDesignator]
+                                 y
+                                ) [AccessDesignator]
+                                AssignOp(
+                                ) [AssignOp]
+                                NTExpr(
+                                  NonternaryExpr(
+                                    SingleTerm(
+                                      SingleFactor(
+                                        NewFactor(
+                                          Type(
+                                           int
+                                          ) [Type]
+                                          NewArrayFactor(
+                                            NTExpr(
+                                              NonternaryExpr(
+                                                SingleTerm(
+                                                  SingleFactor(
+                                                    NumFactor(
+                                                     5
+                                                    ) [NumFactor]
+                                                  ) [SingleFactor]
+                                                ) [SingleTerm]
+                                              ) [NonternaryExpr]
+                                            ) [NTExpr]
+                                          ) [NewArrayFactor]
+                                        ) [NewFactor]
+                                      ) [SingleFactor]
+                                    ) [SingleTerm]
+                                  ) [NonternaryExpr]
+                                ) [NTExpr]
+                              ) [AssignAction]
+                            ) [DesignatorStmt]
+                          ) [MultipleStatementList]
+                          DesignatorStmt(
+                            AssignAction(
+                              IdentDesignator(
+                               c
+                              ) [IdentDesignator]
+                              AssignOp(
+                              ) [AssignOp]
+                              NTExpr(
+                                NonternaryExpr(
+                                  SingleTerm(
+                                    SingleFactor(
+                                      NewFactor(
+                                        Type(
+                                         C
+                                        ) [Type]
+                                        NewSimpleFactor(
+                                        ) [NewSimpleFactor]
+                                      ) [NewFactor]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                ) [NonternaryExpr]
+                              ) [NTExpr]
+                            ) [AssignAction]
+                          ) [DesignatorStmt]
+                        ) [MultipleStatementList]
+                        DesignatorStmt(
+                          AssignAction(
+                            AccessDesignator(
+                              IdentDesignator(
+                               c
+                              ) [IdentDesignator]
+                             theA
+                            ) [AccessDesignator]
+                            AssignOp(
+                            ) [AssignOp]
+                            NTExpr(
+                              NonternaryExpr(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      IdentDesignator(
+                                       a
+                                      ) [IdentDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                              ) [NonternaryExpr]
+                            ) [NTExpr]
+                          ) [AssignAction]
+                        ) [DesignatorStmt]
+                      ) [MultipleStatementList]
+                      DesignatorStmt(
+                        AssignAction(
+                          AccessDesignator(
+                            IdentDesignator(
+                             c
+                            ) [IdentDesignator]
+                           x
+                          ) [AccessDesignator]
+                          AssignOp(
+                          ) [AssignOp]
+                          NTExpr(
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  NewFactor(
+                                    Type(
+                                     int
+                                    ) [Type]
+                                    NewArrayFactor(
+                                      NTExpr(
+                                        NonternaryExpr(
+                                          SingleTerm(
+                                            SingleFactor(
+                                              DesignatorFact(
+                                                AccessDesignator(
+                                                  IdentDesignator(
+                                                   Broj
+                                                  ) [IdentDesignator]
+                                                 PET
+                                                ) [AccessDesignator]
+                                              ) [DesignatorFact]
+                                            ) [SingleFactor]
+                                          ) [SingleTerm]
+                                        ) [NonternaryExpr]
+                                      ) [NTExpr]
+                                    ) [NewArrayFactor]
+                                  ) [NewFactor]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                          ) [NTExpr]
+                        ) [AssignAction]
+                      ) [DesignatorStmt]
+                    ) [MultipleStatementList]
+                    DesignatorStmt(
+                      AssignAction(
+                        IdentDesignator(
+                         x
+                        ) [IdentDesignator]
+                        AssignOp(
+                        ) [AssignOp]
+                        NTExpr(
+                          NonternaryExpr(
+                            SingleTerm(
+                              SingleFactor(
+                                NewFactor(
+                                  Type(
+                                   int
+                                  ) [Type]
+                                  NewArrayFactor(
+                                    NTExpr(
+                                      NonternaryExpr(
+                                        SingleTerm(
+                                          SingleFactor(
+                                            DesignatorFact(
+                                              AccessDesignator(
+                                                IdentDesignator(
+                                                 Broj
+                                                ) [IdentDesignator]
+                                               TRI
+                                              ) [AccessDesignator]
+                                            ) [DesignatorFact]
+                                          ) [SingleFactor]
+                                        ) [SingleTerm]
+                                      ) [NonternaryExpr]
+                                    ) [NTExpr]
+                                  ) [NewArrayFactor]
+                                ) [NewFactor]
+                              ) [SingleFactor]
+                            ) [SingleTerm]
+                          ) [NonternaryExpr]
+                        ) [NTExpr]
+                      ) [AssignAction]
+                    ) [DesignatorStmt]
+                  ) [MultipleStatementList]
+                  ReadStmt(
+                    ReadStatement(
+                      AccessDesignator(
+                        IdentDesignator(
+                         c
+                        ) [IdentDesignator]
+                       i
+                      ) [AccessDesignator]
+                    ) [ReadStatement]
+                  ) [ReadStmt]
+                ) [MultipleStatementList]
+                ForStmt(
+                  ForStatement(
+                    ForStart(
+                      ForInitializerStmt(
+                        AssignAction(
+                          IdentDesignator(
+                           i
+                          ) [IdentDesignator]
+                          AssignOp(
+                          ) [AssignOp]
+                          NTExpr(
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  NumFactor(
+                                   0
+                                  ) [NumFactor]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                          ) [NTExpr]
+                        ) [AssignAction]
+                      ) [ForInitializerStmt]
+                      ForCond(
+                        SingleCondition(
+                          SingleTermCondition(
+                            MultipleFactCondition(
+                              NonternaryExpr(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      IdentDesignator(
+                                       i
+                                      ) [IdentDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                              ) [NonternaryExpr]
+                              LessOp(
+                              ) [LessOp]
+                              NonternaryExpr(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      LengthDesignator(
+                                        IdentDesignator(
+                                         x
+                                        ) [IdentDesignator]
+                                      ) [LengthDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                              ) [NonternaryExpr]
+                            ) [MultipleFactCondition]
+                          ) [SingleTermCondition]
+                        ) [SingleCondition]
+                      ) [ForCond]
+                      ForActionStmt(
+                        IncrementAciton(
+                          IdentDesignator(
+                           i
+                          ) [IdentDesignator]
+                        ) [IncrementAciton]
+                      ) [ForActionStmt]
+                    ) [ForStart]
+                    MultipleStmt(
+                      MultipleStatementList(
+                        MultipleStatementList(
+                          EmptyStatementList(
+                          ) [EmptyStatementList]
+                          ReadStmt(
+                            ReadStatement(
+                              ArrayAccessDesignator(
+                                AccessDesignator(
+                                  IdentDesignator(
+                                   c
+                                  ) [IdentDesignator]
+                                 x
+                                ) [AccessDesignator]
+                                NTExpr(
+                                  NonternaryExpr(
+                                    SingleTerm(
+                                      SingleFactor(
+                                        DesignatorFact(
+                                          IdentDesignator(
+                                           i
+                                          ) [IdentDesignator]
+                                        ) [DesignatorFact]
+                                      ) [SingleFactor]
+                                    ) [SingleTerm]
+                                  ) [NonternaryExpr]
+                                ) [NTExpr]
+                              ) [ArrayAccessDesignator]
+                            ) [ReadStatement]
+                          ) [ReadStmt]
+                        ) [MultipleStatementList]
+                        ReadStmt(
+                          ReadStatement(
+                            ArrayAccessDesignator(
+                              AccessDesignator(
+                                AccessDesignator(
+                                  IdentDesignator(
+                                   c
+                                  ) [IdentDesignator]
+                                 theA
+                                ) [AccessDesignator]
+                               x
+                              ) [AccessDesignator]
+                              NTExpr(
+                                NonternaryExpr(
+                                  SingleTerm(
+                                    SingleFactor(
+                                      DesignatorFact(
+                                        IdentDesignator(
+                                         i
+                                        ) [IdentDesignator]
+                                      ) [DesignatorFact]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                ) [NonternaryExpr]
+                              ) [NTExpr]
+                            ) [ArrayAccessDesignator]
+                          ) [ReadStatement]
+                        ) [ReadStmt]
+                      ) [MultipleStatementList]
+                    ) [MultipleStmt]
+                  ) [ForStatement]
+                ) [ForStmt]
+              ) [MultipleStatementList]
+              ReadStmt(
+                ReadStatement(
+                  IdentDesignator(
+                   ch
+                  ) [IdentDesignator]
+                ) [ReadStatement]
+              ) [ReadStmt]
+            ) [MultipleStatementList]
+            PrintStmt(
+              PrintStatement(
+                SinglePrintArgument(
+                  TExpr(
+                    TernaryExpr(
+                      SingleCondition(
+                        SingleTermCondition(
+                          MultipleFactCondition(
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  DesignatorFact(
+                                    IdentDesignator(
+                                     ch
+                                    ) [IdentDesignator]
+                                  ) [DesignatorFact]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                            EqualOp(
+                            ) [EqualOp]
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  DesignatorFact(
+                                    IdentDesignator(
+                                     e
+                                    ) [IdentDesignator]
+                                  ) [DesignatorFact]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                          ) [MultipleFactCondition]
+                        ) [SingleTermCondition]
+                      ) [SingleCondition]
+                      NTExpr(
+                        NonternaryExpr(
+                          SingleTerm(
+                            SingleFactor(
+                              DesignatorFact(
+                                IdentDesignator(
+                                 e
+                                ) [IdentDesignator]
+                              ) [DesignatorFact]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                      NTExpr(
+                        NonternaryExpr(
+                          SingleTerm(
+                            SingleFactor(
+                              DesignatorFact(
+                                IdentDesignator(
+                                 pi
+                                ) [IdentDesignator]
+                              ) [DesignatorFact]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                    ) [TernaryExpr]
+                  ) [TExpr]
+                ) [SinglePrintArgument]
+              ) [PrintStatement]
+            ) [PrintStmt]
+          ) [MultipleStatementList]
+          PrintStmt(
+            PrintStatement(
+              SinglePrintArgument(
+                NTExpr(
+                  NonternaryExpr(
+                    SingleTerm(
+                      SingleFactor(
+                        FunctionFactor(
+                          AccessDesignator(
+                            IdentDesignator(
+                             c
+                            ) [IdentDesignator]
+                           getValue
+                          ) [AccessDesignator]
+                          ActualParams(
+                            OneActualPar(
+                              NTExpr(
+                                NonternaryExpr(
+                                  SingleTerm(
+                                    SingleFactor(
+                                      DesignatorFact(
+                                        ArrayAccessDesignator(
+                                          AccessDesignator(
+                                            AccessDesignator(
+                                              IdentDesignator(
+                                               c
+                                              ) [IdentDesignator]
+                                             theA
+                                            ) [AccessDesignator]
+                                           x
+                                          ) [AccessDesignator]
+                                          NTExpr(
+                                            NonternaryExpr(
+                                              SingleTerm(
+                                                SingleFactor(
+                                                  NumFactor(
+                                                   0
+                                                  ) [NumFactor]
+                                                ) [SingleFactor]
+                                              ) [SingleTerm]
+                                            ) [NonternaryExpr]
+                                          ) [NTExpr]
+                                        ) [ArrayAccessDesignator]
+                                      ) [DesignatorFact]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                ) [NonternaryExpr]
+                              ) [NTExpr]
+                            ) [OneActualPar]
+                          ) [ActualParams]
+                        ) [FunctionFactor]
+                      ) [SingleFactor]
+                    ) [SingleTerm]
+                  ) [NonternaryExpr]
+                ) [NTExpr]
+              ) [SinglePrintArgument]
+            ) [PrintStatement]
+          ) [PrintStmt]
+        ) [MultipleStatementList]
+        DesignatorStmt(
+          FunctionCallAction(
+            AccessDesignator(
+              IdentDesignator(
+               c
+              ) [IdentDesignator]
+             m
+            ) [AccessDesignator]
+            NoActualParams(
+            ) [NoActualParams]
+          ) [FunctionCallAction]
+        ) [DesignatorStmt]
+      ) [MultipleStatementList]
+    ) [MethodDecl]
+  ) [MethodList]
+) [Program]
+INFO  22:22:30,189 - ===================================
+INFO  22:22:30,194 - Prepoznato je koriscenje formalnog parametra this metode getValue na liniji 14
+INFO  22:22:30,194 - Prepoznato koriscenje polja i unutrasnje klase i na liniji 14
+INFO  22:22:30,194 - Prepoznato je koriscenje formalnog parametra this metode getValue na liniji 14
+INFO  22:22:30,194 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 14
+INFO  22:22:30,194 - Prepoznato je pristupanje elementu niza x na liniji 14
+INFO  22:22:30,194 - Prepoznato je koriscenje formalnog parametra a metode getValue na liniji 14
+INFO  22:22:30,194 - Prepoznato je koriscenje lokalne promenljive a na liniji 21
+ERROR 22:22:30,194 - Ne moze se napraviti instanca apstraktne klase
+ERROR 22:22:30,194 - Izrazi sa leve i desne strane moraju biti kompatibilni po dodeli na liniji 21
+INFO  22:22:30,194 - Prepoznato je koriscenje lokalne promenljive a na liniji 22
+INFO  22:22:30,194 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 22
+INFO  22:22:30,195 - Prepoznato je koriscenje lokalne promenljive a na liniji 22
+INFO  22:22:30,195 - Prepoznato koriscenje polja y unutrasnje klase y na liniji 22
+ERROR 22:22:30,195 - Izrazi sa leve i desne strane moraju biti kompatibilni po dodeli na liniji 22
+INFO  22:22:30,195 - Prepoznato je koriscenje lokalne promenljive c na liniji 23
+INFO  22:22:30,195 - Prepoznato je koriscenje lokalne promenljive c na liniji 24
+INFO  22:22:30,195 - Prepoznato koriscenje polja theA unutrasnje klase theA na liniji 24
+INFO  22:22:30,195 - Prepoznato je koriscenje lokalne promenljive a na liniji 24
+INFO  22:22:30,195 - Prepoznato je koriscenje lokalne promenljive c na liniji 24
+INFO  22:22:30,195 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 24
+INFO  22:22:30,195 - Prepoznato koriscenje konstante PET nabrajanja Broj na liniji 24
+INFO  22:22:30,195 - Prepoznato je koriscenje lokalne promenljive x na liniji 25
+INFO  22:22:30,195 - Prepoznato koriscenje konstante TRI nabrajanja Broj na liniji 25
+INFO  22:22:30,195 - Prepoznato je koriscenje lokalne promenljive c na liniji 26
+INFO  22:22:30,195 - Prepoznato koriscenje polja i unutrasnje klase i na liniji 26
+INFO  22:22:30,195 - Prepoznato je koriscenje lokalne promenljive i na liniji 27
+INFO  22:22:30,196 - Prepoznato je koriscenje lokalne promenljive i na liniji 27
+INFO  22:22:30,196 - Prepoznato je koriscenje lokalne promenljive x na liniji 27
+INFO  22:22:30,196 - Prepoznato je koriscenje lokalne promenljive i na liniji 27
+INFO  22:22:30,196 - Prepoznato je koriscenje lokalne promenljive c na liniji 27
+INFO  22:22:30,196 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 27
+INFO  22:22:30,196 - Prepoznato je koriscenje lokalne promenljive i na liniji 27
+INFO  22:22:30,196 - Prepoznato je pristupanje elementu niza i na liniji 27
+INFO  22:22:30,196 - Prepoznato je koriscenje lokalne promenljive c na liniji 27
+INFO  22:22:30,196 - Prepoznato koriscenje polja theA unutrasnje klase theA na liniji 27
+INFO  22:22:30,196 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 27
+INFO  22:22:30,196 - Prepoznato je koriscenje lokalne promenljive i na liniji 27
+INFO  22:22:30,196 - Prepoznato je pristupanje elementu niza i na liniji 27
+INFO  22:22:30,196 - Prepoznato je koriscenje lokalne promenljive ch na liniji 28
+INFO  22:22:30,196 - Prepoznato je koriscenje lokalne promenljive ch na liniji 29
+INFO  22:22:30,196 - Prepoznato je koriscenje simbolicke konstante e na liniji 29
+ERROR 22:22:30,197 - Tipovi koji se uporedjuju moraju biti kompatibilni na liniji 29
+INFO  22:22:30,197 - Prepoznato je koriscenje simbolicke konstante e na liniji 29
+INFO  22:22:30,197 - Prepoznato je koriscenje simbolicke konstante pi na liniji 29
+INFO  22:22:30,197 - Prepoznato je koriscenje lokalne promenljive c na liniji 30
+INFO  22:22:30,197 - Prepoznat je poziv metode getValue unutrasnje klase getValue na liniji 30
+INFO  22:22:30,197 - Prepoznato je koriscenje lokalne promenljive c na liniji 30
+INFO  22:22:30,197 - Prepoznato koriscenje polja theA unutrasnje klase theA na liniji 30
+INFO  22:22:30,197 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 30
+INFO  22:22:30,197 - Prepoznato je pristupanje elementu niza x na liniji 30
+INFO  22:22:30,197 - Prepoznato je koriscenje lokalne promenljive c na liniji 31
+INFO  22:22:30,197 - Prepoznat je poziv metode m unutrasnje klase m na liniji 31
+INFO  22:22:30,197 - ===================================
+INFO  22:24:44,011 - Program(
+  ProgramName(
+   Program
+  ) [ProgramName]
+  DeclarationList(
+    DeclarationList(
+      DeclarationList(
+        DeclarationList(
+          DeclarationList(
+            DeclarationList(
+              EmptyDecList(
+              ) [EmptyDecList]
+              AbstractClassDeclaration(
+                AbstractClassDecl(
+                  AbstractClassName(
+                    SimpleClassName(
+                     A
+                    ) [SimpleClassName]
+                  ) [AbstractClassName]
+                  ClassFlds(
+                    ClassVariableList(
+                      NoClassVariables(
+                      ) [NoClassVariables]
+                      VarDecl(
+                        Type(
+                         int
+                        ) [Type]
+                        MultipleVarList(
+                          SingleVarList(
+                            ArrayVariable(
+                             x
+                            ) [ArrayVariable]
+                          ) [SingleVarList]
+                          ArrayVariable(
+                           y
+                          ) [ArrayVariable]
+                        ) [MultipleVarList]
+                      ) [VarDecl]
+                    ) [ClassVariableList]
+                  ) [ClassFlds]
+                  AbstractMethodList(
+                    SingleAbstractMethod(
+                      AbstractMethodDecl(
+                        AbstractMethodNameDerived1(
+                          Abstract(
+                          ) [Abstract]
+                          TypeReturn(
+                            Type(
+                             int
+                            ) [Type]
+                          ) [TypeReturn]
+                          MethodName(
+                           getValue
+                          ) [MethodName]
+                        ) [AbstractMethodNameDerived1]
+                        FormalParsList(
+                          OneFormalPar(
+                            FormPar(
+                              Type(
+                               int
+                              ) [Type]
+                              SingleVariable(
+                               a
+                              ) [SingleVariable]
+                            ) [FormPar]
+                          ) [OneFormalPar]
+                        ) [FormalParsList]
+                      ) [AbstractMethodDecl]
+                    ) [SingleAbstractMethod]
+                  ) [AbstractMethodList]
+                ) [AbstractClassDecl]
+              ) [AbstractClassDeclaration]
+            ) [DeclarationList]
+            ConstDeclaration(
+              ConstDecl(
+                MultipleConstList(
+                  SingleConstList(
+                    Type(
+                     int
+                    ) [Type]
+                    Constant(
+                     pi
+                      NumConstant(
+                       3
+                      ) [NumConstant]
+                    ) [Constant]
+                  ) [SingleConstList]
+                  Constant(
+                   e
+                    NumConstant(
+                     2
+                    ) [NumConstant]
+                  ) [Constant]
+                ) [MultipleConstList]
+              ) [ConstDecl]
+            ) [ConstDeclaration]
+          ) [DeclarationList]
+          EnumDeclaration(
+            EnumDecl(
+              EnumName(
+               Broj
+              ) [EnumName]
+              MultipleEnumConst(
+                MultipleEnumConst(
+                  SingleEnumConst(
+                    SimpleEnum(
+                     NULA
+                    ) [SimpleEnum]
+                  ) [SingleEnumConst]
+                  AssignEnum(
+                   TRI
+                   3
+                  ) [AssignEnum]
+                ) [MultipleEnumConst]
+                AssignEnum(
+                 PET
+                 5
+                ) [AssignEnum]
+              ) [MultipleEnumConst]
+            ) [EnumDecl]
+          ) [EnumDeclaration]
+        ) [DeclarationList]
+        VarDeclaration(
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            MultipleVarList(
+              SingleVarList(
+                SingleVariable(
+                 a
+                ) [SingleVariable]
+              ) [SingleVarList]
+              SingleVariable(
+               b
+              ) [SingleVariable]
+            ) [MultipleVarList]
+          ) [VarDecl]
+        ) [VarDeclaration]
+      ) [DeclarationList]
+      ClassDeclaration(
+        ClassDecl(
+          DerivedClassName(
+           B
+            Type(
+             A
+            ) [Type]
+          ) [DerivedClassName]
+          ClassFlds(
+            ClassVariableList(
+              NoClassVariables(
+              ) [NoClassVariables]
+              VarDecl(
+                Type(
+                 int
+                ) [Type]
+                SingleVarList(
+                  SingleVariable(
+                   i
+                  ) [SingleVariable]
+                ) [SingleVarList]
+              ) [VarDecl]
+            ) [ClassVariableList]
+          ) [ClassFlds]
+          ClassMethodList(
+            MethodList(
+              MethodList(
+                EmptyMethodList(
+                ) [EmptyMethodList]
+                MethodDecl(
+                  TypeReturn(
+                    Type(
+                     int
+                    ) [Type]
+                  ) [TypeReturn]
+                  MethodName(
+                   getValue
+                  ) [MethodName]
+                  FormalParsList(
+                    OneFormalPar(
+                      FormPar(
+                        Type(
+                         int
+                        ) [Type]
+                        SingleVariable(
+                         a
+                        ) [SingleVariable]
+                      ) [FormPar]
+                    ) [OneFormalPar]
+                  ) [FormalParsList]
+                  ClassVariableList(
+                    ClassVariableList(
+                      NoClassVariables(
+                      ) [NoClassVariables]
+                      VarDecl(
+                        Type(
+                         int
+                        ) [Type]
+                        SingleVarList(
+                          SingleVariable(
+                           b
+                          ) [SingleVariable]
+                        ) [SingleVarList]
+                      ) [VarDecl]
+                    ) [ClassVariableList]
+                    VarDecl(
+                      Type(
+                       bool
+                      ) [Type]
+                      SingleVarList(
+                        SingleVariable(
+                         c
+                        ) [SingleVariable]
+                      ) [SingleVarList]
+                    ) [VarDecl]
+                  ) [ClassVariableList]
+                  MultipleStatementList(
+                    EmptyStatementList(
+                    ) [EmptyStatementList]
+                    ReturnStmt(
+                      ExprReturnStatement(
+                        NTExpr(
+                          NonternaryExpr(
+                            AddOperation(
+                              AddOperation(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      AccessDesignator(
+                                        IdentDesignator(
+                                         this
+                                        ) [IdentDesignator]
+                                       i
+                                      ) [AccessDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                                PlusOp(
+                                ) [PlusOp]
+                                SingleFactor(
+                                  DesignatorFact(
+                                    ArrayAccessDesignator(
+                                      AccessDesignator(
+                                        IdentDesignator(
+                                         this
+                                        ) [IdentDesignator]
+                                       x
+                                      ) [AccessDesignator]
+                                      NTExpr(
+                                        NonternaryExpr(
+                                          SingleTerm(
+                                            SingleFactor(
+                                              NumFactor(
+                                               0
+                                              ) [NumFactor]
+                                            ) [SingleFactor]
+                                          ) [SingleTerm]
+                                        ) [NonternaryExpr]
+                                      ) [NTExpr]
+                                    ) [ArrayAccessDesignator]
+                                  ) [DesignatorFact]
+                                ) [SingleFactor]
+                              ) [AddOperation]
+                              PlusOp(
+                              ) [PlusOp]
+                              SingleFactor(
+                                DesignatorFact(
+                                  IdentDesignator(
+                                   a
+                                  ) [IdentDesignator]
+                                ) [DesignatorFact]
+                              ) [SingleFactor]
+                            ) [AddOperation]
+                          ) [NonternaryExpr]
+                        ) [NTExpr]
+                      ) [ExprReturnStatement]
+                    ) [ReturnStmt]
+                  ) [MultipleStatementList]
+                ) [MethodDecl]
+              ) [MethodList]
+              MethodDecl(
+                VoidReturn(
+                ) [VoidReturn]
+                MethodName(
+                 m
+                ) [MethodName]
+                NoFormPars(
+                ) [NoFormPars]
+                ClassVariableList(
+                  NoClassVariables(
+                  ) [NoClassVariables]
+                  VarDecl(
+                    Type(
+                     int
+                    ) [Type]
+                    SingleVarList(
+                      SingleVariable(
+                       a
+                      ) [SingleVariable]
+                    ) [SingleVarList]
+                  ) [VarDecl]
+                ) [ClassVariableList]
+                EmptyStatementList(
+                ) [EmptyStatementList]
+              ) [MethodDecl]
+            ) [MethodList]
+          ) [ClassMethodList]
+        ) [ClassDecl]
+      ) [ClassDeclaration]
+    ) [DeclarationList]
+    ClassDeclaration(
+      ClassDecl(
+        DerivedClassName(
+         C
+          Type(
+           B
+          ) [Type]
+        ) [DerivedClassName]
+        ClassFlds(
+          ClassVariableList(
+            ClassVariableList(
+              NoClassVariables(
+              ) [NoClassVariables]
+              VarDecl(
+                Type(
+                 A
+                ) [Type]
+                SingleVarList(
+                  SingleVariable(
+                   theA
+                  ) [SingleVariable]
+                ) [SingleVarList]
+              ) [VarDecl]
+            ) [ClassVariableList]
+            VarDecl(
+              Type(
+               int
+              ) [Type]
+              SingleVarList(
+                SingleVariable(
+                 a
+                ) [SingleVariable]
+              ) [SingleVarList]
+            ) [VarDecl]
+          ) [ClassVariableList]
+        ) [ClassFlds]
+        NoClassMethods(
+        ) [NoClassMethods]
+      ) [ClassDecl]
+    ) [ClassDeclaration]
+  ) [DeclarationList]
+  MethodList(
+    EmptyMethodList(
+    ) [EmptyMethodList]
+    MethodDecl(
+      VoidReturn(
+      ) [VoidReturn]
+      MethodName(
+       main
+      ) [MethodName]
+      NoFormPars(
+      ) [NoFormPars]
+      ClassVariableList(
+        ClassVariableList(
+          ClassVariableList(
+            ClassVariableList(
+              ClassVariableList(
+                NoClassVariables(
+                ) [NoClassVariables]
+                VarDecl(
+                  Type(
+                   A
+                  ) [Type]
+                  SingleVarList(
+                    SingleVariable(
+                     a
+                    ) [SingleVariable]
+                  ) [SingleVarList]
+                ) [VarDecl]
+              ) [ClassVariableList]
+              VarDecl(
+                Type(
+                 C
+                ) [Type]
+                SingleVarList(
+                  SingleVariable(
+                   c
+                  ) [SingleVariable]
+                ) [SingleVarList]
+              ) [VarDecl]
+            ) [ClassVariableList]
+            VarDecl(
+              Type(
+               int
+              ) [Type]
+              SingleVarList(
+                SingleVariable(
+                 i
+                ) [SingleVariable]
+              ) [SingleVarList]
+            ) [VarDecl]
+          ) [ClassVariableList]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              ArrayVariable(
+               x
+              ) [ArrayVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        VarDecl(
+          Type(
+           char
+          ) [Type]
+          SingleVarList(
+            SingleVariable(
+             ch
+            ) [SingleVariable]
+          ) [SingleVarList]
+        ) [VarDecl]
+      ) [ClassVariableList]
+      MultipleStatementList(
+        MultipleStatementList(
+          MultipleStatementList(
+            MultipleStatementList(
+              MultipleStatementList(
+                MultipleStatementList(
+                  MultipleStatementList(
+                    MultipleStatementList(
+                      MultipleStatementList(
+                        MultipleStatementList(
+                          MultipleStatementList(
+                            MultipleStatementList(
+                              MultipleStatementList(
+                                EmptyStatementList(
+                                ) [EmptyStatementList]
+                                DesignatorStmt(
+                                  AssignAction(
+                                    IdentDesignator(
+                                     a
+                                    ) [IdentDesignator]
+                                    AssignOp(
+                                    ) [AssignOp]
+                                    NTExpr(
+                                      NonternaryExpr(
+                                        SingleTerm(
+                                          SingleFactor(
+                                            NewFactor(
+                                              Type(
+                                               A
+                                              ) [Type]
+                                              NewSimpleFactor(
+                                              ) [NewSimpleFactor]
+                                            ) [NewFactor]
+                                          ) [SingleFactor]
+                                        ) [SingleTerm]
+                                      ) [NonternaryExpr]
+                                    ) [NTExpr]
+                                  ) [AssignAction]
+                                ) [DesignatorStmt]
+                              ) [MultipleStatementList]
+                              DesignatorStmt(
+                                AssignAction(
+                                  AccessDesignator(
+                                    IdentDesignator(
+                                     a
+                                    ) [IdentDesignator]
+                                   x
+                                  ) [AccessDesignator]
+                                  AssignOp(
+                                  ) [AssignOp]
+                                  NTExpr(
+                                    NonternaryExpr(
+                                      SingleTerm(
+                                        SingleFactor(
+                                          NewFactor(
+                                            Type(
+                                             int
+                                            ) [Type]
+                                            NewArrayFactor(
+                                              NTExpr(
+                                                NonternaryExpr(
+                                                  SingleTerm(
+                                                    SingleFactor(
+                                                      NumFactor(
+                                                       5
+                                                      ) [NumFactor]
+                                                    ) [SingleFactor]
+                                                  ) [SingleTerm]
+                                                ) [NonternaryExpr]
+                                              ) [NTExpr]
+                                            ) [NewArrayFactor]
+                                          ) [NewFactor]
+                                        ) [SingleFactor]
+                                      ) [SingleTerm]
+                                    ) [NonternaryExpr]
+                                  ) [NTExpr]
+                                ) [AssignAction]
+                              ) [DesignatorStmt]
+                            ) [MultipleStatementList]
+                            DesignatorStmt(
+                              AssignAction(
+                                AccessDesignator(
+                                  IdentDesignator(
+                                   a
+                                  ) [IdentDesignator]
+                                 y
+                                ) [AccessDesignator]
+                                AssignOp(
+                                ) [AssignOp]
+                                NTExpr(
+                                  NonternaryExpr(
+                                    SingleTerm(
+                                      SingleFactor(
+                                        NewFactor(
+                                          Type(
+                                           int
+                                          ) [Type]
+                                          NewArrayFactor(
+                                            NTExpr(
+                                              NonternaryExpr(
+                                                SingleTerm(
+                                                  SingleFactor(
+                                                    NumFactor(
+                                                     5
+                                                    ) [NumFactor]
+                                                  ) [SingleFactor]
+                                                ) [SingleTerm]
+                                              ) [NonternaryExpr]
+                                            ) [NTExpr]
+                                          ) [NewArrayFactor]
+                                        ) [NewFactor]
+                                      ) [SingleFactor]
+                                    ) [SingleTerm]
+                                  ) [NonternaryExpr]
+                                ) [NTExpr]
+                              ) [AssignAction]
+                            ) [DesignatorStmt]
+                          ) [MultipleStatementList]
+                          DesignatorStmt(
+                            AssignAction(
+                              IdentDesignator(
+                               c
+                              ) [IdentDesignator]
+                              AssignOp(
+                              ) [AssignOp]
+                              NTExpr(
+                                NonternaryExpr(
+                                  SingleTerm(
+                                    SingleFactor(
+                                      NewFactor(
+                                        Type(
+                                         C
+                                        ) [Type]
+                                        NewSimpleFactor(
+                                        ) [NewSimpleFactor]
+                                      ) [NewFactor]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                ) [NonternaryExpr]
+                              ) [NTExpr]
+                            ) [AssignAction]
+                          ) [DesignatorStmt]
+                        ) [MultipleStatementList]
+                        DesignatorStmt(
+                          AssignAction(
+                            AccessDesignator(
+                              IdentDesignator(
+                               c
+                              ) [IdentDesignator]
+                             theA
+                            ) [AccessDesignator]
+                            AssignOp(
+                            ) [AssignOp]
+                            NTExpr(
+                              NonternaryExpr(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      IdentDesignator(
+                                       a
+                                      ) [IdentDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                              ) [NonternaryExpr]
+                            ) [NTExpr]
+                          ) [AssignAction]
+                        ) [DesignatorStmt]
+                      ) [MultipleStatementList]
+                      DesignatorStmt(
+                        AssignAction(
+                          AccessDesignator(
+                            IdentDesignator(
+                             c
+                            ) [IdentDesignator]
+                           x
+                          ) [AccessDesignator]
+                          AssignOp(
+                          ) [AssignOp]
+                          NTExpr(
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  NewFactor(
+                                    Type(
+                                     int
+                                    ) [Type]
+                                    NewArrayFactor(
+                                      NTExpr(
+                                        NonternaryExpr(
+                                          SingleTerm(
+                                            SingleFactor(
+                                              DesignatorFact(
+                                                AccessDesignator(
+                                                  IdentDesignator(
+                                                   Broj
+                                                  ) [IdentDesignator]
+                                                 PET
+                                                ) [AccessDesignator]
+                                              ) [DesignatorFact]
+                                            ) [SingleFactor]
+                                          ) [SingleTerm]
+                                        ) [NonternaryExpr]
+                                      ) [NTExpr]
+                                    ) [NewArrayFactor]
+                                  ) [NewFactor]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                          ) [NTExpr]
+                        ) [AssignAction]
+                      ) [DesignatorStmt]
+                    ) [MultipleStatementList]
+                    DesignatorStmt(
+                      AssignAction(
+                        IdentDesignator(
+                         x
+                        ) [IdentDesignator]
+                        AssignOp(
+                        ) [AssignOp]
+                        NTExpr(
+                          NonternaryExpr(
+                            SingleTerm(
+                              SingleFactor(
+                                NewFactor(
+                                  Type(
+                                   int
+                                  ) [Type]
+                                  NewArrayFactor(
+                                    NTExpr(
+                                      NonternaryExpr(
+                                        SingleTerm(
+                                          SingleFactor(
+                                            DesignatorFact(
+                                              AccessDesignator(
+                                                IdentDesignator(
+                                                 Broj
+                                                ) [IdentDesignator]
+                                               TRI
+                                              ) [AccessDesignator]
+                                            ) [DesignatorFact]
+                                          ) [SingleFactor]
+                                        ) [SingleTerm]
+                                      ) [NonternaryExpr]
+                                    ) [NTExpr]
+                                  ) [NewArrayFactor]
+                                ) [NewFactor]
+                              ) [SingleFactor]
+                            ) [SingleTerm]
+                          ) [NonternaryExpr]
+                        ) [NTExpr]
+                      ) [AssignAction]
+                    ) [DesignatorStmt]
+                  ) [MultipleStatementList]
+                  ReadStmt(
+                    ReadStatement(
+                      AccessDesignator(
+                        IdentDesignator(
+                         c
+                        ) [IdentDesignator]
+                       i
+                      ) [AccessDesignator]
+                    ) [ReadStatement]
+                  ) [ReadStmt]
+                ) [MultipleStatementList]
+                ForStmt(
+                  ForStatement(
+                    ForStart(
+                      ForInitializerStmt(
+                        AssignAction(
+                          IdentDesignator(
+                           i
+                          ) [IdentDesignator]
+                          AssignOp(
+                          ) [AssignOp]
+                          NTExpr(
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  NumFactor(
+                                   0
+                                  ) [NumFactor]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                          ) [NTExpr]
+                        ) [AssignAction]
+                      ) [ForInitializerStmt]
+                      ForCond(
+                        SingleCondition(
+                          SingleTermCondition(
+                            MultipleFactCondition(
+                              NonternaryExpr(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      IdentDesignator(
+                                       i
+                                      ) [IdentDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                              ) [NonternaryExpr]
+                              LessOp(
+                              ) [LessOp]
+                              NonternaryExpr(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      LengthDesignator(
+                                        IdentDesignator(
+                                         x
+                                        ) [IdentDesignator]
+                                      ) [LengthDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                              ) [NonternaryExpr]
+                            ) [MultipleFactCondition]
+                          ) [SingleTermCondition]
+                        ) [SingleCondition]
+                      ) [ForCond]
+                      ForActionStmt(
+                        IncrementAciton(
+                          IdentDesignator(
+                           i
+                          ) [IdentDesignator]
+                        ) [IncrementAciton]
+                      ) [ForActionStmt]
+                    ) [ForStart]
+                    MultipleStmt(
+                      MultipleStatementList(
+                        MultipleStatementList(
+                          EmptyStatementList(
+                          ) [EmptyStatementList]
+                          ReadStmt(
+                            ReadStatement(
+                              ArrayAccessDesignator(
+                                AccessDesignator(
+                                  IdentDesignator(
+                                   c
+                                  ) [IdentDesignator]
+                                 x
+                                ) [AccessDesignator]
+                                NTExpr(
+                                  NonternaryExpr(
+                                    SingleTerm(
+                                      SingleFactor(
+                                        DesignatorFact(
+                                          IdentDesignator(
+                                           i
+                                          ) [IdentDesignator]
+                                        ) [DesignatorFact]
+                                      ) [SingleFactor]
+                                    ) [SingleTerm]
+                                  ) [NonternaryExpr]
+                                ) [NTExpr]
+                              ) [ArrayAccessDesignator]
+                            ) [ReadStatement]
+                          ) [ReadStmt]
+                        ) [MultipleStatementList]
+                        ReadStmt(
+                          ReadStatement(
+                            ArrayAccessDesignator(
+                              AccessDesignator(
+                                AccessDesignator(
+                                  IdentDesignator(
+                                   c
+                                  ) [IdentDesignator]
+                                 theA
+                                ) [AccessDesignator]
+                               x
+                              ) [AccessDesignator]
+                              NTExpr(
+                                NonternaryExpr(
+                                  SingleTerm(
+                                    SingleFactor(
+                                      DesignatorFact(
+                                        IdentDesignator(
+                                         i
+                                        ) [IdentDesignator]
+                                      ) [DesignatorFact]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                ) [NonternaryExpr]
+                              ) [NTExpr]
+                            ) [ArrayAccessDesignator]
+                          ) [ReadStatement]
+                        ) [ReadStmt]
+                      ) [MultipleStatementList]
+                    ) [MultipleStmt]
+                  ) [ForStatement]
+                ) [ForStmt]
+              ) [MultipleStatementList]
+              ReadStmt(
+                ReadStatement(
+                  IdentDesignator(
+                   ch
+                  ) [IdentDesignator]
+                ) [ReadStatement]
+              ) [ReadStmt]
+            ) [MultipleStatementList]
+            PrintStmt(
+              PrintStatement(
+                SinglePrintArgument(
+                  TExpr(
+                    TernaryExpr(
+                      SingleCondition(
+                        SingleTermCondition(
+                          MultipleFactCondition(
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  DesignatorFact(
+                                    IdentDesignator(
+                                     ch
+                                    ) [IdentDesignator]
+                                  ) [DesignatorFact]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                            EqualOp(
+                            ) [EqualOp]
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  DesignatorFact(
+                                    IdentDesignator(
+                                     e
+                                    ) [IdentDesignator]
+                                  ) [DesignatorFact]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                          ) [MultipleFactCondition]
+                        ) [SingleTermCondition]
+                      ) [SingleCondition]
+                      NTExpr(
+                        NonternaryExpr(
+                          SingleTerm(
+                            SingleFactor(
+                              DesignatorFact(
+                                IdentDesignator(
+                                 e
+                                ) [IdentDesignator]
+                              ) [DesignatorFact]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                      NTExpr(
+                        NonternaryExpr(
+                          SingleTerm(
+                            SingleFactor(
+                              DesignatorFact(
+                                IdentDesignator(
+                                 pi
+                                ) [IdentDesignator]
+                              ) [DesignatorFact]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                    ) [TernaryExpr]
+                  ) [TExpr]
+                ) [SinglePrintArgument]
+              ) [PrintStatement]
+            ) [PrintStmt]
+          ) [MultipleStatementList]
+          PrintStmt(
+            PrintStatement(
+              SinglePrintArgument(
+                NTExpr(
+                  NonternaryExpr(
+                    SingleTerm(
+                      SingleFactor(
+                        FunctionFactor(
+                          AccessDesignator(
+                            IdentDesignator(
+                             c
+                            ) [IdentDesignator]
+                           getValue
+                          ) [AccessDesignator]
+                          ActualParams(
+                            OneActualPar(
+                              NTExpr(
+                                NonternaryExpr(
+                                  SingleTerm(
+                                    SingleFactor(
+                                      DesignatorFact(
+                                        ArrayAccessDesignator(
+                                          AccessDesignator(
+                                            AccessDesignator(
+                                              IdentDesignator(
+                                               c
+                                              ) [IdentDesignator]
+                                             theA
+                                            ) [AccessDesignator]
+                                           x
+                                          ) [AccessDesignator]
+                                          NTExpr(
+                                            NonternaryExpr(
+                                              SingleTerm(
+                                                SingleFactor(
+                                                  NumFactor(
+                                                   0
+                                                  ) [NumFactor]
+                                                ) [SingleFactor]
+                                              ) [SingleTerm]
+                                            ) [NonternaryExpr]
+                                          ) [NTExpr]
+                                        ) [ArrayAccessDesignator]
+                                      ) [DesignatorFact]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                ) [NonternaryExpr]
+                              ) [NTExpr]
+                            ) [OneActualPar]
+                          ) [ActualParams]
+                        ) [FunctionFactor]
+                      ) [SingleFactor]
+                    ) [SingleTerm]
+                  ) [NonternaryExpr]
+                ) [NTExpr]
+              ) [SinglePrintArgument]
+            ) [PrintStatement]
+          ) [PrintStmt]
+        ) [MultipleStatementList]
+        DesignatorStmt(
+          FunctionCallAction(
+            AccessDesignator(
+              IdentDesignator(
+               c
+              ) [IdentDesignator]
+             m
+            ) [AccessDesignator]
+            NoActualParams(
+            ) [NoActualParams]
+          ) [FunctionCallAction]
+        ) [DesignatorStmt]
+      ) [MultipleStatementList]
+    ) [MethodDecl]
+  ) [MethodList]
+) [Program]
+INFO  22:24:44,014 - ===================================
+INFO  22:24:44,018 - Prepoznato je koriscenje formalnog parametra this metode getValue na liniji 14
+INFO  22:24:44,018 - Prepoznato koriscenje polja i unutrasnje klase i na liniji 14
+INFO  22:24:44,018 - Prepoznato je koriscenje formalnog parametra this metode getValue na liniji 14
+INFO  22:24:44,018 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 14
+INFO  22:24:44,019 - Prepoznato je pristupanje elementu niza x na liniji 14
+INFO  22:24:44,019 - Prepoznato je koriscenje formalnog parametra a metode getValue na liniji 14
+INFO  22:24:44,019 - Prepoznato je koriscenje lokalne promenljive a na liniji 21
+ERROR 22:24:44,019 - Ne moze se napraviti instanca apstraktne klase
+ERROR 22:24:44,019 - Izrazi sa leve i desne strane moraju biti kompatibilni po dodeli na liniji 21
+INFO  22:24:44,019 - Prepoznato je koriscenje lokalne promenljive a na liniji 22
+INFO  22:24:44,019 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 22
+INFO  22:24:44,019 - Prepoznato je koriscenje lokalne promenljive a na liniji 23
+INFO  22:24:44,019 - Prepoznato koriscenje polja y unutrasnje klase y na liniji 23
+ERROR 22:24:44,019 - Izrazi sa leve i desne strane moraju biti kompatibilni po dodeli na liniji 23
+INFO  22:24:44,019 - Prepoznato je koriscenje lokalne promenljive c na liniji 24
+INFO  22:24:44,019 - Prepoznato je koriscenje lokalne promenljive c na liniji 25
+INFO  22:24:44,019 - Prepoznato koriscenje polja theA unutrasnje klase theA na liniji 25
+INFO  22:24:44,020 - Prepoznato je koriscenje lokalne promenljive a na liniji 25
+INFO  22:24:44,020 - Prepoznato je koriscenje lokalne promenljive c na liniji 25
+INFO  22:24:44,020 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 25
+INFO  22:24:44,020 - Prepoznato koriscenje konstante PET nabrajanja Broj na liniji 25
+INFO  22:24:44,020 - Prepoznato je koriscenje lokalne promenljive x na liniji 26
+INFO  22:24:44,020 - Prepoznato koriscenje konstante TRI nabrajanja Broj na liniji 26
+INFO  22:24:44,020 - Prepoznato je koriscenje lokalne promenljive c na liniji 27
+INFO  22:24:44,020 - Prepoznato koriscenje polja i unutrasnje klase i na liniji 27
+INFO  22:24:44,020 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:24:44,021 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:24:44,021 - Prepoznato je koriscenje lokalne promenljive x na liniji 28
+INFO  22:24:44,021 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:24:44,021 - Prepoznato je koriscenje lokalne promenljive c na liniji 28
+INFO  22:24:44,021 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 28
+INFO  22:24:44,021 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:24:44,021 - Prepoznato je pristupanje elementu niza i na liniji 28
+INFO  22:24:44,021 - Prepoznato je koriscenje lokalne promenljive c na liniji 28
+INFO  22:24:44,021 - Prepoznato koriscenje polja theA unutrasnje klase theA na liniji 28
+INFO  22:24:44,021 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 28
+INFO  22:24:44,021 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:24:44,021 - Prepoznato je pristupanje elementu niza i na liniji 28
+INFO  22:24:44,021 - Prepoznato je koriscenje lokalne promenljive ch na liniji 29
+INFO  22:24:44,021 - Prepoznato je koriscenje lokalne promenljive ch na liniji 30
+INFO  22:24:44,021 - Prepoznato je koriscenje simbolicke konstante e na liniji 30
+ERROR 22:24:44,021 - Tipovi koji se uporedjuju moraju biti kompatibilni na liniji 30
+INFO  22:24:44,021 - Prepoznato je koriscenje simbolicke konstante e na liniji 30
+INFO  22:24:44,021 - Prepoznato je koriscenje simbolicke konstante pi na liniji 30
+INFO  22:24:44,021 - Prepoznato je koriscenje lokalne promenljive c na liniji 31
+INFO  22:24:44,022 - Prepoznat je poziv metode getValue unutrasnje klase getValue na liniji 31
+INFO  22:24:44,022 - Prepoznato je koriscenje lokalne promenljive c na liniji 31
+INFO  22:24:44,022 - Prepoznato koriscenje polja theA unutrasnje klase theA na liniji 31
+INFO  22:24:44,022 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 31
+INFO  22:24:44,022 - Prepoznato je pristupanje elementu niza x na liniji 31
+INFO  22:24:44,022 - Prepoznato je koriscenje lokalne promenljive c na liniji 32
+INFO  22:24:44,022 - Prepoznat je poziv metode m unutrasnje klase m na liniji 32
+INFO  22:24:44,022 - ===================================
+INFO  22:26:50,103 - Program(
+  ProgramName(
+   Program
+  ) [ProgramName]
+  DeclarationList(
+    DeclarationList(
+      DeclarationList(
+        DeclarationList(
+          DeclarationList(
+            DeclarationList(
+              EmptyDecList(
+              ) [EmptyDecList]
+              AbstractClassDeclaration(
+                AbstractClassDecl(
+                  AbstractClassName(
+                    SimpleClassName(
+                     A
+                    ) [SimpleClassName]
+                  ) [AbstractClassName]
+                  ClassFlds(
+                    ClassVariableList(
+                      NoClassVariables(
+                      ) [NoClassVariables]
+                      VarDecl(
+                        Type(
+                         int
+                        ) [Type]
+                        MultipleVarList(
+                          SingleVarList(
+                            ArrayVariable(
+                             x
+                            ) [ArrayVariable]
+                          ) [SingleVarList]
+                          ArrayVariable(
+                           y
+                          ) [ArrayVariable]
+                        ) [MultipleVarList]
+                      ) [VarDecl]
+                    ) [ClassVariableList]
+                  ) [ClassFlds]
+                  AbstractMethodList(
+                    SingleAbstractMethod(
+                      AbstractMethodDecl(
+                        AbstractMethodNameDerived1(
+                          Abstract(
+                          ) [Abstract]
+                          TypeReturn(
+                            Type(
+                             int
+                            ) [Type]
+                          ) [TypeReturn]
+                          MethodName(
+                           getValue
+                          ) [MethodName]
+                        ) [AbstractMethodNameDerived1]
+                        FormalParsList(
+                          OneFormalPar(
+                            FormPar(
+                              Type(
+                               int
+                              ) [Type]
+                              SingleVariable(
+                               a
+                              ) [SingleVariable]
+                            ) [FormPar]
+                          ) [OneFormalPar]
+                        ) [FormalParsList]
+                      ) [AbstractMethodDecl]
+                    ) [SingleAbstractMethod]
+                  ) [AbstractMethodList]
+                ) [AbstractClassDecl]
+              ) [AbstractClassDeclaration]
+            ) [DeclarationList]
+            ConstDeclaration(
+              ConstDecl(
+                MultipleConstList(
+                  SingleConstList(
+                    Type(
+                     int
+                    ) [Type]
+                    Constant(
+                     pi
+                      NumConstant(
+                       3
+                      ) [NumConstant]
+                    ) [Constant]
+                  ) [SingleConstList]
+                  Constant(
+                   e
+                    NumConstant(
+                     2
+                    ) [NumConstant]
+                  ) [Constant]
+                ) [MultipleConstList]
+              ) [ConstDecl]
+            ) [ConstDeclaration]
+          ) [DeclarationList]
+          EnumDeclaration(
+            EnumDecl(
+              EnumName(
+               Broj
+              ) [EnumName]
+              MultipleEnumConst(
+                MultipleEnumConst(
+                  SingleEnumConst(
+                    SimpleEnum(
+                     NULA
+                    ) [SimpleEnum]
+                  ) [SingleEnumConst]
+                  AssignEnum(
+                   TRI
+                   3
+                  ) [AssignEnum]
+                ) [MultipleEnumConst]
+                AssignEnum(
+                 PET
+                 5
+                ) [AssignEnum]
+              ) [MultipleEnumConst]
+            ) [EnumDecl]
+          ) [EnumDeclaration]
+        ) [DeclarationList]
+        VarDeclaration(
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            MultipleVarList(
+              SingleVarList(
+                SingleVariable(
+                 a
+                ) [SingleVariable]
+              ) [SingleVarList]
+              SingleVariable(
+               b
+              ) [SingleVariable]
+            ) [MultipleVarList]
+          ) [VarDecl]
+        ) [VarDeclaration]
+      ) [DeclarationList]
+      ClassDeclaration(
+        ClassDecl(
+          DerivedClassName(
+           B
+            Type(
+             A
+            ) [Type]
+          ) [DerivedClassName]
+          ClassFlds(
+            ClassVariableList(
+              NoClassVariables(
+              ) [NoClassVariables]
+              VarDecl(
+                Type(
+                 int
+                ) [Type]
+                SingleVarList(
+                  SingleVariable(
+                   i
+                  ) [SingleVariable]
+                ) [SingleVarList]
+              ) [VarDecl]
+            ) [ClassVariableList]
+          ) [ClassFlds]
+          ClassMethodList(
+            MethodList(
+              MethodList(
+                EmptyMethodList(
+                ) [EmptyMethodList]
+                MethodDecl(
+                  TypeReturn(
+                    Type(
+                     int
+                    ) [Type]
+                  ) [TypeReturn]
+                  MethodName(
+                   getValue
+                  ) [MethodName]
+                  FormalParsList(
+                    OneFormalPar(
+                      FormPar(
+                        Type(
+                         int
+                        ) [Type]
+                        SingleVariable(
+                         a
+                        ) [SingleVariable]
+                      ) [FormPar]
+                    ) [OneFormalPar]
+                  ) [FormalParsList]
+                  ClassVariableList(
+                    ClassVariableList(
+                      NoClassVariables(
+                      ) [NoClassVariables]
+                      VarDecl(
+                        Type(
+                         int
+                        ) [Type]
+                        SingleVarList(
+                          SingleVariable(
+                           b
+                          ) [SingleVariable]
+                        ) [SingleVarList]
+                      ) [VarDecl]
+                    ) [ClassVariableList]
+                    VarDecl(
+                      Type(
+                       bool
+                      ) [Type]
+                      SingleVarList(
+                        SingleVariable(
+                         c
+                        ) [SingleVariable]
+                      ) [SingleVarList]
+                    ) [VarDecl]
+                  ) [ClassVariableList]
+                  MultipleStatementList(
+                    EmptyStatementList(
+                    ) [EmptyStatementList]
+                    ReturnStmt(
+                      ExprReturnStatement(
+                        NTExpr(
+                          NonternaryExpr(
+                            AddOperation(
+                              AddOperation(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      AccessDesignator(
+                                        IdentDesignator(
+                                         this
+                                        ) [IdentDesignator]
+                                       i
+                                      ) [AccessDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                                PlusOp(
+                                ) [PlusOp]
+                                SingleFactor(
+                                  DesignatorFact(
+                                    ArrayAccessDesignator(
+                                      AccessDesignator(
+                                        IdentDesignator(
+                                         this
+                                        ) [IdentDesignator]
+                                       x
+                                      ) [AccessDesignator]
+                                      NTExpr(
+                                        NonternaryExpr(
+                                          SingleTerm(
+                                            SingleFactor(
+                                              NumFactor(
+                                               0
+                                              ) [NumFactor]
+                                            ) [SingleFactor]
+                                          ) [SingleTerm]
+                                        ) [NonternaryExpr]
+                                      ) [NTExpr]
+                                    ) [ArrayAccessDesignator]
+                                  ) [DesignatorFact]
+                                ) [SingleFactor]
+                              ) [AddOperation]
+                              PlusOp(
+                              ) [PlusOp]
+                              SingleFactor(
+                                DesignatorFact(
+                                  IdentDesignator(
+                                   a
+                                  ) [IdentDesignator]
+                                ) [DesignatorFact]
+                              ) [SingleFactor]
+                            ) [AddOperation]
+                          ) [NonternaryExpr]
+                        ) [NTExpr]
+                      ) [ExprReturnStatement]
+                    ) [ReturnStmt]
+                  ) [MultipleStatementList]
+                ) [MethodDecl]
+              ) [MethodList]
+              MethodDecl(
+                VoidReturn(
+                ) [VoidReturn]
+                MethodName(
+                 m
+                ) [MethodName]
+                NoFormPars(
+                ) [NoFormPars]
+                ClassVariableList(
+                  NoClassVariables(
+                  ) [NoClassVariables]
+                  VarDecl(
+                    Type(
+                     int
+                    ) [Type]
+                    SingleVarList(
+                      SingleVariable(
+                       a
+                      ) [SingleVariable]
+                    ) [SingleVarList]
+                  ) [VarDecl]
+                ) [ClassVariableList]
+                EmptyStatementList(
+                ) [EmptyStatementList]
+              ) [MethodDecl]
+            ) [MethodList]
+          ) [ClassMethodList]
+        ) [ClassDecl]
+      ) [ClassDeclaration]
+    ) [DeclarationList]
+    ClassDeclaration(
+      ClassDecl(
+        DerivedClassName(
+         C
+          Type(
+           B
+          ) [Type]
+        ) [DerivedClassName]
+        ClassFlds(
+          ClassVariableList(
+            ClassVariableList(
+              NoClassVariables(
+              ) [NoClassVariables]
+              VarDecl(
+                Type(
+                 A
+                ) [Type]
+                SingleVarList(
+                  SingleVariable(
+                   theA
+                  ) [SingleVariable]
+                ) [SingleVarList]
+              ) [VarDecl]
+            ) [ClassVariableList]
+            VarDecl(
+              Type(
+               int
+              ) [Type]
+              SingleVarList(
+                SingleVariable(
+                 a
+                ) [SingleVariable]
+              ) [SingleVarList]
+            ) [VarDecl]
+          ) [ClassVariableList]
+        ) [ClassFlds]
+        NoClassMethods(
+        ) [NoClassMethods]
+      ) [ClassDecl]
+    ) [ClassDeclaration]
+  ) [DeclarationList]
+  MethodList(
+    EmptyMethodList(
+    ) [EmptyMethodList]
+    MethodDecl(
+      VoidReturn(
+      ) [VoidReturn]
+      MethodName(
+       main
+      ) [MethodName]
+      NoFormPars(
+      ) [NoFormPars]
+      ClassVariableList(
+        ClassVariableList(
+          ClassVariableList(
+            ClassVariableList(
+              ClassVariableList(
+                NoClassVariables(
+                ) [NoClassVariables]
+                VarDecl(
+                  Type(
+                   A
+                  ) [Type]
+                  SingleVarList(
+                    SingleVariable(
+                     a
+                    ) [SingleVariable]
+                  ) [SingleVarList]
+                ) [VarDecl]
+              ) [ClassVariableList]
+              VarDecl(
+                Type(
+                 C
+                ) [Type]
+                SingleVarList(
+                  SingleVariable(
+                   c
+                  ) [SingleVariable]
+                ) [SingleVarList]
+              ) [VarDecl]
+            ) [ClassVariableList]
+            VarDecl(
+              Type(
+               int
+              ) [Type]
+              SingleVarList(
+                SingleVariable(
+                 i
+                ) [SingleVariable]
+              ) [SingleVarList]
+            ) [VarDecl]
+          ) [ClassVariableList]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              ArrayVariable(
+               x
+              ) [ArrayVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        VarDecl(
+          Type(
+           char
+          ) [Type]
+          SingleVarList(
+            SingleVariable(
+             ch
+            ) [SingleVariable]
+          ) [SingleVarList]
+        ) [VarDecl]
+      ) [ClassVariableList]
+      MultipleStatementList(
+        MultipleStatementList(
+          MultipleStatementList(
+            MultipleStatementList(
+              MultipleStatementList(
+                MultipleStatementList(
+                  MultipleStatementList(
+                    MultipleStatementList(
+                      MultipleStatementList(
+                        MultipleStatementList(
+                          MultipleStatementList(
+                            MultipleStatementList(
+                              MultipleStatementList(
+                                EmptyStatementList(
+                                ) [EmptyStatementList]
+                                DesignatorStmt(
+                                  AssignAction(
+                                    IdentDesignator(
+                                     a
+                                    ) [IdentDesignator]
+                                    AssignOp(
+                                    ) [AssignOp]
+                                    NTExpr(
+                                      NonternaryExpr(
+                                        SingleTerm(
+                                          SingleFactor(
+                                            NewFactor(
+                                              Type(
+                                               A
+                                              ) [Type]
+                                              NewSimpleFactor(
+                                              ) [NewSimpleFactor]
+                                            ) [NewFactor]
+                                          ) [SingleFactor]
+                                        ) [SingleTerm]
+                                      ) [NonternaryExpr]
+                                    ) [NTExpr]
+                                  ) [AssignAction]
+                                ) [DesignatorStmt]
+                              ) [MultipleStatementList]
+                              DesignatorStmt(
+                                AssignAction(
+                                  AccessDesignator(
+                                    IdentDesignator(
+                                     a
+                                    ) [IdentDesignator]
+                                   x
+                                  ) [AccessDesignator]
+                                  AssignOp(
+                                  ) [AssignOp]
+                                  NTExpr(
+                                    NonternaryExpr(
+                                      SingleTerm(
+                                        SingleFactor(
+                                          NewFactor(
+                                            Type(
+                                             int
+                                            ) [Type]
+                                            NewArrayFactor(
+                                              NTExpr(
+                                                NonternaryExpr(
+                                                  SingleTerm(
+                                                    SingleFactor(
+                                                      NumFactor(
+                                                       5
+                                                      ) [NumFactor]
+                                                    ) [SingleFactor]
+                                                  ) [SingleTerm]
+                                                ) [NonternaryExpr]
+                                              ) [NTExpr]
+                                            ) [NewArrayFactor]
+                                          ) [NewFactor]
+                                        ) [SingleFactor]
+                                      ) [SingleTerm]
+                                    ) [NonternaryExpr]
+                                  ) [NTExpr]
+                                ) [AssignAction]
+                              ) [DesignatorStmt]
+                            ) [MultipleStatementList]
+                            DesignatorStmt(
+                              AssignAction(
+                                AccessDesignator(
+                                  IdentDesignator(
+                                   a
+                                  ) [IdentDesignator]
+                                 y
+                                ) [AccessDesignator]
+                                AssignOp(
+                                ) [AssignOp]
+                                NTExpr(
+                                  NonternaryExpr(
+                                    SingleTerm(
+                                      SingleFactor(
+                                        NewFactor(
+                                          Type(
+                                           int
+                                          ) [Type]
+                                          NewArrayFactor(
+                                            NTExpr(
+                                              NonternaryExpr(
+                                                SingleTerm(
+                                                  SingleFactor(
+                                                    NumFactor(
+                                                     5
+                                                    ) [NumFactor]
+                                                  ) [SingleFactor]
+                                                ) [SingleTerm]
+                                              ) [NonternaryExpr]
+                                            ) [NTExpr]
+                                          ) [NewArrayFactor]
+                                        ) [NewFactor]
+                                      ) [SingleFactor]
+                                    ) [SingleTerm]
+                                  ) [NonternaryExpr]
+                                ) [NTExpr]
+                              ) [AssignAction]
+                            ) [DesignatorStmt]
+                          ) [MultipleStatementList]
+                          DesignatorStmt(
+                            AssignAction(
+                              IdentDesignator(
+                               c
+                              ) [IdentDesignator]
+                              AssignOp(
+                              ) [AssignOp]
+                              NTExpr(
+                                NonternaryExpr(
+                                  SingleTerm(
+                                    SingleFactor(
+                                      NewFactor(
+                                        Type(
+                                         C
+                                        ) [Type]
+                                        NewSimpleFactor(
+                                        ) [NewSimpleFactor]
+                                      ) [NewFactor]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                ) [NonternaryExpr]
+                              ) [NTExpr]
+                            ) [AssignAction]
+                          ) [DesignatorStmt]
+                        ) [MultipleStatementList]
+                        DesignatorStmt(
+                          AssignAction(
+                            AccessDesignator(
+                              IdentDesignator(
+                               c
+                              ) [IdentDesignator]
+                             theA
+                            ) [AccessDesignator]
+                            AssignOp(
+                            ) [AssignOp]
+                            NTExpr(
+                              NonternaryExpr(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      IdentDesignator(
+                                       a
+                                      ) [IdentDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                              ) [NonternaryExpr]
+                            ) [NTExpr]
+                          ) [AssignAction]
+                        ) [DesignatorStmt]
+                      ) [MultipleStatementList]
+                      DesignatorStmt(
+                        AssignAction(
+                          AccessDesignator(
+                            IdentDesignator(
+                             c
+                            ) [IdentDesignator]
+                           x
+                          ) [AccessDesignator]
+                          AssignOp(
+                          ) [AssignOp]
+                          NTExpr(
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  NewFactor(
+                                    Type(
+                                     int
+                                    ) [Type]
+                                    NewArrayFactor(
+                                      NTExpr(
+                                        NonternaryExpr(
+                                          SingleTerm(
+                                            SingleFactor(
+                                              DesignatorFact(
+                                                AccessDesignator(
+                                                  IdentDesignator(
+                                                   Broj
+                                                  ) [IdentDesignator]
+                                                 PET
+                                                ) [AccessDesignator]
+                                              ) [DesignatorFact]
+                                            ) [SingleFactor]
+                                          ) [SingleTerm]
+                                        ) [NonternaryExpr]
+                                      ) [NTExpr]
+                                    ) [NewArrayFactor]
+                                  ) [NewFactor]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                          ) [NTExpr]
+                        ) [AssignAction]
+                      ) [DesignatorStmt]
+                    ) [MultipleStatementList]
+                    DesignatorStmt(
+                      AssignAction(
+                        IdentDesignator(
+                         x
+                        ) [IdentDesignator]
+                        AssignOp(
+                        ) [AssignOp]
+                        NTExpr(
+                          NonternaryExpr(
+                            SingleTerm(
+                              SingleFactor(
+                                NewFactor(
+                                  Type(
+                                   int
+                                  ) [Type]
+                                  NewArrayFactor(
+                                    NTExpr(
+                                      NonternaryExpr(
+                                        SingleTerm(
+                                          SingleFactor(
+                                            DesignatorFact(
+                                              AccessDesignator(
+                                                IdentDesignator(
+                                                 Broj
+                                                ) [IdentDesignator]
+                                               TRI
+                                              ) [AccessDesignator]
+                                            ) [DesignatorFact]
+                                          ) [SingleFactor]
+                                        ) [SingleTerm]
+                                      ) [NonternaryExpr]
+                                    ) [NTExpr]
+                                  ) [NewArrayFactor]
+                                ) [NewFactor]
+                              ) [SingleFactor]
+                            ) [SingleTerm]
+                          ) [NonternaryExpr]
+                        ) [NTExpr]
+                      ) [AssignAction]
+                    ) [DesignatorStmt]
+                  ) [MultipleStatementList]
+                  ReadStmt(
+                    ReadStatement(
+                      AccessDesignator(
+                        IdentDesignator(
+                         c
+                        ) [IdentDesignator]
+                       i
+                      ) [AccessDesignator]
+                    ) [ReadStatement]
+                  ) [ReadStmt]
+                ) [MultipleStatementList]
+                ForStmt(
+                  ForStatement(
+                    ForStart(
+                      ForInitializerStmt(
+                        AssignAction(
+                          IdentDesignator(
+                           i
+                          ) [IdentDesignator]
+                          AssignOp(
+                          ) [AssignOp]
+                          NTExpr(
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  NumFactor(
+                                   0
+                                  ) [NumFactor]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                          ) [NTExpr]
+                        ) [AssignAction]
+                      ) [ForInitializerStmt]
+                      ForCond(
+                        SingleCondition(
+                          SingleTermCondition(
+                            MultipleFactCondition(
+                              NonternaryExpr(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      IdentDesignator(
+                                       i
+                                      ) [IdentDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                              ) [NonternaryExpr]
+                              LessOp(
+                              ) [LessOp]
+                              NonternaryExpr(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      LengthDesignator(
+                                        IdentDesignator(
+                                         x
+                                        ) [IdentDesignator]
+                                      ) [LengthDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                              ) [NonternaryExpr]
+                            ) [MultipleFactCondition]
+                          ) [SingleTermCondition]
+                        ) [SingleCondition]
+                      ) [ForCond]
+                      ForActionStmt(
+                        IncrementAciton(
+                          IdentDesignator(
+                           i
+                          ) [IdentDesignator]
+                        ) [IncrementAciton]
+                      ) [ForActionStmt]
+                    ) [ForStart]
+                    MultipleStmt(
+                      MultipleStatementList(
+                        MultipleStatementList(
+                          EmptyStatementList(
+                          ) [EmptyStatementList]
+                          ReadStmt(
+                            ReadStatement(
+                              ArrayAccessDesignator(
+                                AccessDesignator(
+                                  IdentDesignator(
+                                   c
+                                  ) [IdentDesignator]
+                                 x
+                                ) [AccessDesignator]
+                                NTExpr(
+                                  NonternaryExpr(
+                                    SingleTerm(
+                                      SingleFactor(
+                                        DesignatorFact(
+                                          IdentDesignator(
+                                           i
+                                          ) [IdentDesignator]
+                                        ) [DesignatorFact]
+                                      ) [SingleFactor]
+                                    ) [SingleTerm]
+                                  ) [NonternaryExpr]
+                                ) [NTExpr]
+                              ) [ArrayAccessDesignator]
+                            ) [ReadStatement]
+                          ) [ReadStmt]
+                        ) [MultipleStatementList]
+                        ReadStmt(
+                          ReadStatement(
+                            ArrayAccessDesignator(
+                              AccessDesignator(
+                                AccessDesignator(
+                                  IdentDesignator(
+                                   c
+                                  ) [IdentDesignator]
+                                 theA
+                                ) [AccessDesignator]
+                               x
+                              ) [AccessDesignator]
+                              NTExpr(
+                                NonternaryExpr(
+                                  SingleTerm(
+                                    SingleFactor(
+                                      DesignatorFact(
+                                        IdentDesignator(
+                                         i
+                                        ) [IdentDesignator]
+                                      ) [DesignatorFact]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                ) [NonternaryExpr]
+                              ) [NTExpr]
+                            ) [ArrayAccessDesignator]
+                          ) [ReadStatement]
+                        ) [ReadStmt]
+                      ) [MultipleStatementList]
+                    ) [MultipleStmt]
+                  ) [ForStatement]
+                ) [ForStmt]
+              ) [MultipleStatementList]
+              ReadStmt(
+                ReadStatement(
+                  IdentDesignator(
+                   ch
+                  ) [IdentDesignator]
+                ) [ReadStatement]
+              ) [ReadStmt]
+            ) [MultipleStatementList]
+            PrintStmt(
+              PrintStatement(
+                SinglePrintArgument(
+                  TExpr(
+                    TernaryExpr(
+                      SingleCondition(
+                        SingleTermCondition(
+                          MultipleFactCondition(
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  DesignatorFact(
+                                    IdentDesignator(
+                                     ch
+                                    ) [IdentDesignator]
+                                  ) [DesignatorFact]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                            EqualOp(
+                            ) [EqualOp]
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  DesignatorFact(
+                                    IdentDesignator(
+                                     e
+                                    ) [IdentDesignator]
+                                  ) [DesignatorFact]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                          ) [MultipleFactCondition]
+                        ) [SingleTermCondition]
+                      ) [SingleCondition]
+                      NTExpr(
+                        NonternaryExpr(
+                          SingleTerm(
+                            SingleFactor(
+                              DesignatorFact(
+                                IdentDesignator(
+                                 e
+                                ) [IdentDesignator]
+                              ) [DesignatorFact]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                      NTExpr(
+                        NonternaryExpr(
+                          SingleTerm(
+                            SingleFactor(
+                              DesignatorFact(
+                                IdentDesignator(
+                                 pi
+                                ) [IdentDesignator]
+                              ) [DesignatorFact]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                    ) [TernaryExpr]
+                  ) [TExpr]
+                ) [SinglePrintArgument]
+              ) [PrintStatement]
+            ) [PrintStmt]
+          ) [MultipleStatementList]
+          PrintStmt(
+            PrintStatement(
+              SinglePrintArgument(
+                NTExpr(
+                  NonternaryExpr(
+                    SingleTerm(
+                      SingleFactor(
+                        FunctionFactor(
+                          AccessDesignator(
+                            IdentDesignator(
+                             c
+                            ) [IdentDesignator]
+                           getValue
+                          ) [AccessDesignator]
+                          ActualParams(
+                            OneActualPar(
+                              NTExpr(
+                                NonternaryExpr(
+                                  SingleTerm(
+                                    SingleFactor(
+                                      DesignatorFact(
+                                        ArrayAccessDesignator(
+                                          AccessDesignator(
+                                            AccessDesignator(
+                                              IdentDesignator(
+                                               c
+                                              ) [IdentDesignator]
+                                             theA
+                                            ) [AccessDesignator]
+                                           x
+                                          ) [AccessDesignator]
+                                          NTExpr(
+                                            NonternaryExpr(
+                                              SingleTerm(
+                                                SingleFactor(
+                                                  NumFactor(
+                                                   0
+                                                  ) [NumFactor]
+                                                ) [SingleFactor]
+                                              ) [SingleTerm]
+                                            ) [NonternaryExpr]
+                                          ) [NTExpr]
+                                        ) [ArrayAccessDesignator]
+                                      ) [DesignatorFact]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                ) [NonternaryExpr]
+                              ) [NTExpr]
+                            ) [OneActualPar]
+                          ) [ActualParams]
+                        ) [FunctionFactor]
+                      ) [SingleFactor]
+                    ) [SingleTerm]
+                  ) [NonternaryExpr]
+                ) [NTExpr]
+              ) [SinglePrintArgument]
+            ) [PrintStatement]
+          ) [PrintStmt]
+        ) [MultipleStatementList]
+        DesignatorStmt(
+          FunctionCallAction(
+            AccessDesignator(
+              IdentDesignator(
+               c
+              ) [IdentDesignator]
+             m
+            ) [AccessDesignator]
+            NoActualParams(
+            ) [NoActualParams]
+          ) [FunctionCallAction]
+        ) [DesignatorStmt]
+      ) [MultipleStatementList]
+    ) [MethodDecl]
+  ) [MethodList]
+) [Program]
+INFO  22:26:50,105 - ===================================
+INFO  22:26:50,109 - Prepoznato je koriscenje formalnog parametra this metode getValue na liniji 14
+INFO  22:26:50,109 - Prepoznato koriscenje polja i unutrasnje klase i na liniji 14
+INFO  22:26:50,110 - Prepoznato je koriscenje formalnog parametra this metode getValue na liniji 14
+INFO  22:26:50,110 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 14
+INFO  22:26:50,110 - Prepoznato je pristupanje elementu niza x na liniji 14
+INFO  22:26:50,110 - Prepoznato je koriscenje formalnog parametra a metode getValue na liniji 14
+INFO  22:26:50,110 - Prepoznato je koriscenje lokalne promenljive a na liniji 21
+ERROR 22:26:50,110 - Ne moze se napraviti instanca apstraktne klase
+ERROR 22:26:50,110 - Izrazi sa leve i desne strane moraju biti kompatibilni po dodeli na liniji 21
+INFO  22:26:50,110 - Prepoznato je koriscenje lokalne promenljive a na liniji 22
+INFO  22:26:50,110 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 22
+INFO  22:26:50,110 - Prepoznato je koriscenje lokalne promenljive a na liniji 23
+INFO  22:26:50,110 - Prepoznato koriscenje polja y unutrasnje klase y na liniji 23
+ERROR 22:26:50,110 - Izrazi sa leve i desne strane moraju biti kompatibilni po dodeli na liniji 23
+INFO  22:26:50,110 - Prepoznato je koriscenje lokalne promenljive c na liniji 24
+INFO  22:26:50,110 - Prepoznato je koriscenje lokalne promenljive c na liniji 25
+INFO  22:26:50,111 - Prepoznato koriscenje polja theA unutrasnje klase theA na liniji 25
+INFO  22:26:50,111 - Prepoznato je koriscenje lokalne promenljive a na liniji 25
+INFO  22:26:50,111 - Prepoznato je koriscenje lokalne promenljive c na liniji 25
+INFO  22:26:50,111 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 25
+INFO  22:26:50,111 - Prepoznato koriscenje konstante PET nabrajanja Broj na liniji 25
+INFO  22:26:50,111 - Prepoznato je koriscenje lokalne promenljive x na liniji 26
+INFO  22:26:50,111 - Prepoznato koriscenje konstante TRI nabrajanja Broj na liniji 26
+INFO  22:26:50,111 - Prepoznato je koriscenje lokalne promenljive c na liniji 27
+INFO  22:26:50,111 - Prepoznato koriscenje polja i unutrasnje klase i na liniji 27
+INFO  22:26:50,111 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:26:50,111 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:26:50,111 - Prepoznato je koriscenje lokalne promenljive x na liniji 28
+INFO  22:26:50,111 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:26:50,111 - Prepoznato je koriscenje lokalne promenljive c na liniji 28
+INFO  22:26:50,112 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 28
+INFO  22:26:50,112 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:26:50,112 - Prepoznato je pristupanje elementu niza i na liniji 28
+INFO  22:26:50,112 - Prepoznato je koriscenje lokalne promenljive c na liniji 28
+INFO  22:26:50,112 - Prepoznato koriscenje polja theA unutrasnje klase theA na liniji 28
+INFO  22:26:50,112 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 28
+INFO  22:26:50,112 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:26:50,112 - Prepoznato je pristupanje elementu niza i na liniji 28
+INFO  22:26:50,112 - Prepoznato je koriscenje lokalne promenljive ch na liniji 29
+INFO  22:26:50,112 - Prepoznato je koriscenje lokalne promenljive ch na liniji 30
+INFO  22:26:50,112 - Prepoznato je koriscenje simbolicke konstante e na liniji 30
+ERROR 22:26:50,112 - Tipovi koji se uporedjuju moraju biti kompatibilni na liniji 30
+INFO  22:26:50,112 - Prepoznato je koriscenje simbolicke konstante e na liniji 30
+INFO  22:26:50,112 - Prepoznato je koriscenje simbolicke konstante pi na liniji 30
+INFO  22:26:50,112 - Prepoznato je koriscenje lokalne promenljive c na liniji 31
+INFO  22:26:50,112 - Prepoznat je poziv metode getValue unutrasnje klase getValue na liniji 31
+INFO  22:26:50,112 - Prepoznato je koriscenje lokalne promenljive c na liniji 31
+INFO  22:26:50,112 - Prepoznato koriscenje polja theA unutrasnje klase theA na liniji 31
+INFO  22:26:50,112 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 31
+INFO  22:26:50,112 - Prepoznato je pristupanje elementu niza x na liniji 31
+INFO  22:26:50,112 - Prepoznato je koriscenje lokalne promenljive c na liniji 32
+INFO  22:26:50,112 - Prepoznat je poziv metode m unutrasnje klase m na liniji 32
+INFO  22:26:50,112 - ===================================
+INFO  22:27:14,751 - Program(
+  ProgramName(
+   Program
+  ) [ProgramName]
+  DeclarationList(
+    DeclarationList(
+      DeclarationList(
+        DeclarationList(
+          DeclarationList(
+            DeclarationList(
+              EmptyDecList(
+              ) [EmptyDecList]
+              AbstractClassDeclaration(
+                AbstractClassDecl(
+                  AbstractClassName(
+                    SimpleClassName(
+                     A
+                    ) [SimpleClassName]
+                  ) [AbstractClassName]
+                  ClassFlds(
+                    ClassVariableList(
+                      NoClassVariables(
+                      ) [NoClassVariables]
+                      VarDecl(
+                        Type(
+                         int
+                        ) [Type]
+                        MultipleVarList(
+                          SingleVarList(
+                            ArrayVariable(
+                             x
+                            ) [ArrayVariable]
+                          ) [SingleVarList]
+                          ArrayVariable(
+                           y
+                          ) [ArrayVariable]
+                        ) [MultipleVarList]
+                      ) [VarDecl]
+                    ) [ClassVariableList]
+                  ) [ClassFlds]
+                  AbstractMethodList(
+                    SingleAbstractMethod(
+                      AbstractMethodDecl(
+                        AbstractMethodNameDerived1(
+                          Abstract(
+                          ) [Abstract]
+                          TypeReturn(
+                            Type(
+                             int
+                            ) [Type]
+                          ) [TypeReturn]
+                          MethodName(
+                           getValue
+                          ) [MethodName]
+                        ) [AbstractMethodNameDerived1]
+                        FormalParsList(
+                          OneFormalPar(
+                            FormPar(
+                              Type(
+                               int
+                              ) [Type]
+                              SingleVariable(
+                               a
+                              ) [SingleVariable]
+                            ) [FormPar]
+                          ) [OneFormalPar]
+                        ) [FormalParsList]
+                      ) [AbstractMethodDecl]
+                    ) [SingleAbstractMethod]
+                  ) [AbstractMethodList]
+                ) [AbstractClassDecl]
+              ) [AbstractClassDeclaration]
+            ) [DeclarationList]
+            ConstDeclaration(
+              ConstDecl(
+                MultipleConstList(
+                  SingleConstList(
+                    Type(
+                     int
+                    ) [Type]
+                    Constant(
+                     pi
+                      NumConstant(
+                       3
+                      ) [NumConstant]
+                    ) [Constant]
+                  ) [SingleConstList]
+                  Constant(
+                   e
+                    NumConstant(
+                     2
+                    ) [NumConstant]
+                  ) [Constant]
+                ) [MultipleConstList]
+              ) [ConstDecl]
+            ) [ConstDeclaration]
+          ) [DeclarationList]
+          EnumDeclaration(
+            EnumDecl(
+              EnumName(
+               Broj
+              ) [EnumName]
+              MultipleEnumConst(
+                MultipleEnumConst(
+                  SingleEnumConst(
+                    SimpleEnum(
+                     NULA
+                    ) [SimpleEnum]
+                  ) [SingleEnumConst]
+                  AssignEnum(
+                   TRI
+                   3
+                  ) [AssignEnum]
+                ) [MultipleEnumConst]
+                AssignEnum(
+                 PET
+                 5
+                ) [AssignEnum]
+              ) [MultipleEnumConst]
+            ) [EnumDecl]
+          ) [EnumDeclaration]
+        ) [DeclarationList]
+        VarDeclaration(
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            MultipleVarList(
+              SingleVarList(
+                SingleVariable(
+                 a
+                ) [SingleVariable]
+              ) [SingleVarList]
+              SingleVariable(
+               b
+              ) [SingleVariable]
+            ) [MultipleVarList]
+          ) [VarDecl]
+        ) [VarDeclaration]
+      ) [DeclarationList]
+      ClassDeclaration(
+        ClassDecl(
+          DerivedClassName(
+           B
+            Type(
+             A
+            ) [Type]
+          ) [DerivedClassName]
+          ClassFlds(
+            ClassVariableList(
+              NoClassVariables(
+              ) [NoClassVariables]
+              VarDecl(
+                Type(
+                 int
+                ) [Type]
+                SingleVarList(
+                  SingleVariable(
+                   i
+                  ) [SingleVariable]
+                ) [SingleVarList]
+              ) [VarDecl]
+            ) [ClassVariableList]
+          ) [ClassFlds]
+          ClassMethodList(
+            MethodList(
+              MethodList(
+                EmptyMethodList(
+                ) [EmptyMethodList]
+                MethodDecl(
+                  TypeReturn(
+                    Type(
+                     int
+                    ) [Type]
+                  ) [TypeReturn]
+                  MethodName(
+                   getValue
+                  ) [MethodName]
+                  FormalParsList(
+                    OneFormalPar(
+                      FormPar(
+                        Type(
+                         int
+                        ) [Type]
+                        SingleVariable(
+                         a
+                        ) [SingleVariable]
+                      ) [FormPar]
+                    ) [OneFormalPar]
+                  ) [FormalParsList]
+                  ClassVariableList(
+                    ClassVariableList(
+                      NoClassVariables(
+                      ) [NoClassVariables]
+                      VarDecl(
+                        Type(
+                         int
+                        ) [Type]
+                        SingleVarList(
+                          SingleVariable(
+                           b
+                          ) [SingleVariable]
+                        ) [SingleVarList]
+                      ) [VarDecl]
+                    ) [ClassVariableList]
+                    VarDecl(
+                      Type(
+                       bool
+                      ) [Type]
+                      SingleVarList(
+                        SingleVariable(
+                         c
+                        ) [SingleVariable]
+                      ) [SingleVarList]
+                    ) [VarDecl]
+                  ) [ClassVariableList]
+                  MultipleStatementList(
+                    EmptyStatementList(
+                    ) [EmptyStatementList]
+                    ReturnStmt(
+                      ExprReturnStatement(
+                        NTExpr(
+                          NonternaryExpr(
+                            AddOperation(
+                              AddOperation(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      AccessDesignator(
+                                        IdentDesignator(
+                                         this
+                                        ) [IdentDesignator]
+                                       i
+                                      ) [AccessDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                                PlusOp(
+                                ) [PlusOp]
+                                SingleFactor(
+                                  DesignatorFact(
+                                    ArrayAccessDesignator(
+                                      AccessDesignator(
+                                        IdentDesignator(
+                                         this
+                                        ) [IdentDesignator]
+                                       x
+                                      ) [AccessDesignator]
+                                      NTExpr(
+                                        NonternaryExpr(
+                                          SingleTerm(
+                                            SingleFactor(
+                                              NumFactor(
+                                               0
+                                              ) [NumFactor]
+                                            ) [SingleFactor]
+                                          ) [SingleTerm]
+                                        ) [NonternaryExpr]
+                                      ) [NTExpr]
+                                    ) [ArrayAccessDesignator]
+                                  ) [DesignatorFact]
+                                ) [SingleFactor]
+                              ) [AddOperation]
+                              PlusOp(
+                              ) [PlusOp]
+                              SingleFactor(
+                                DesignatorFact(
+                                  IdentDesignator(
+                                   a
+                                  ) [IdentDesignator]
+                                ) [DesignatorFact]
+                              ) [SingleFactor]
+                            ) [AddOperation]
+                          ) [NonternaryExpr]
+                        ) [NTExpr]
+                      ) [ExprReturnStatement]
+                    ) [ReturnStmt]
+                  ) [MultipleStatementList]
+                ) [MethodDecl]
+              ) [MethodList]
+              MethodDecl(
+                VoidReturn(
+                ) [VoidReturn]
+                MethodName(
+                 m
+                ) [MethodName]
+                NoFormPars(
+                ) [NoFormPars]
+                ClassVariableList(
+                  NoClassVariables(
+                  ) [NoClassVariables]
+                  VarDecl(
+                    Type(
+                     int
+                    ) [Type]
+                    SingleVarList(
+                      SingleVariable(
+                       a
+                      ) [SingleVariable]
+                    ) [SingleVarList]
+                  ) [VarDecl]
+                ) [ClassVariableList]
+                EmptyStatementList(
+                ) [EmptyStatementList]
+              ) [MethodDecl]
+            ) [MethodList]
+          ) [ClassMethodList]
+        ) [ClassDecl]
+      ) [ClassDeclaration]
+    ) [DeclarationList]
+    ClassDeclaration(
+      ClassDecl(
+        DerivedClassName(
+         C
+          Type(
+           B
+          ) [Type]
+        ) [DerivedClassName]
+        ClassFlds(
+          ClassVariableList(
+            ClassVariableList(
+              NoClassVariables(
+              ) [NoClassVariables]
+              VarDecl(
+                Type(
+                 A
+                ) [Type]
+                SingleVarList(
+                  SingleVariable(
+                   theA
+                  ) [SingleVariable]
+                ) [SingleVarList]
+              ) [VarDecl]
+            ) [ClassVariableList]
+            VarDecl(
+              Type(
+               int
+              ) [Type]
+              SingleVarList(
+                SingleVariable(
+                 a
+                ) [SingleVariable]
+              ) [SingleVarList]
+            ) [VarDecl]
+          ) [ClassVariableList]
+        ) [ClassFlds]
+        NoClassMethods(
+        ) [NoClassMethods]
+      ) [ClassDecl]
+    ) [ClassDeclaration]
+  ) [DeclarationList]
+  MethodList(
+    EmptyMethodList(
+    ) [EmptyMethodList]
+    MethodDecl(
+      VoidReturn(
+      ) [VoidReturn]
+      MethodName(
+       main
+      ) [MethodName]
+      NoFormPars(
+      ) [NoFormPars]
+      ClassVariableList(
+        ClassVariableList(
+          ClassVariableList(
+            ClassVariableList(
+              ClassVariableList(
+                NoClassVariables(
+                ) [NoClassVariables]
+                VarDecl(
+                  Type(
+                   A
+                  ) [Type]
+                  SingleVarList(
+                    SingleVariable(
+                     a
+                    ) [SingleVariable]
+                  ) [SingleVarList]
+                ) [VarDecl]
+              ) [ClassVariableList]
+              VarDecl(
+                Type(
+                 C
+                ) [Type]
+                SingleVarList(
+                  SingleVariable(
+                   c
+                  ) [SingleVariable]
+                ) [SingleVarList]
+              ) [VarDecl]
+            ) [ClassVariableList]
+            VarDecl(
+              Type(
+               int
+              ) [Type]
+              SingleVarList(
+                SingleVariable(
+                 i
+                ) [SingleVariable]
+              ) [SingleVarList]
+            ) [VarDecl]
+          ) [ClassVariableList]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              ArrayVariable(
+               x
+              ) [ArrayVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        VarDecl(
+          Type(
+           char
+          ) [Type]
+          SingleVarList(
+            SingleVariable(
+             ch
+            ) [SingleVariable]
+          ) [SingleVarList]
+        ) [VarDecl]
+      ) [ClassVariableList]
+      MultipleStatementList(
+        MultipleStatementList(
+          MultipleStatementList(
+            MultipleStatementList(
+              MultipleStatementList(
+                MultipleStatementList(
+                  MultipleStatementList(
+                    MultipleStatementList(
+                      MultipleStatementList(
+                        MultipleStatementList(
+                          MultipleStatementList(
+                            MultipleStatementList(
+                              MultipleStatementList(
+                                EmptyStatementList(
+                                ) [EmptyStatementList]
+                                DesignatorStmt(
+                                  AssignAction(
+                                    IdentDesignator(
+                                     a
+                                    ) [IdentDesignator]
+                                    AssignOp(
+                                    ) [AssignOp]
+                                    NTExpr(
+                                      NonternaryExpr(
+                                        SingleTerm(
+                                          SingleFactor(
+                                            NewFactor(
+                                              Type(
+                                               A
+                                              ) [Type]
+                                              NewSimpleFactor(
+                                              ) [NewSimpleFactor]
+                                            ) [NewFactor]
+                                          ) [SingleFactor]
+                                        ) [SingleTerm]
+                                      ) [NonternaryExpr]
+                                    ) [NTExpr]
+                                  ) [AssignAction]
+                                ) [DesignatorStmt]
+                              ) [MultipleStatementList]
+                              DesignatorStmt(
+                                AssignAction(
+                                  AccessDesignator(
+                                    IdentDesignator(
+                                     a
+                                    ) [IdentDesignator]
+                                   x
+                                  ) [AccessDesignator]
+                                  AssignOp(
+                                  ) [AssignOp]
+                                  NTExpr(
+                                    NonternaryExpr(
+                                      SingleTerm(
+                                        SingleFactor(
+                                          NewFactor(
+                                            Type(
+                                             int
+                                            ) [Type]
+                                            NewArrayFactor(
+                                              NTExpr(
+                                                NonternaryExpr(
+                                                  SingleTerm(
+                                                    SingleFactor(
+                                                      NumFactor(
+                                                       5
+                                                      ) [NumFactor]
+                                                    ) [SingleFactor]
+                                                  ) [SingleTerm]
+                                                ) [NonternaryExpr]
+                                              ) [NTExpr]
+                                            ) [NewArrayFactor]
+                                          ) [NewFactor]
+                                        ) [SingleFactor]
+                                      ) [SingleTerm]
+                                    ) [NonternaryExpr]
+                                  ) [NTExpr]
+                                ) [AssignAction]
+                              ) [DesignatorStmt]
+                            ) [MultipleStatementList]
+                            DesignatorStmt(
+                              AssignAction(
+                                AccessDesignator(
+                                  IdentDesignator(
+                                   a
+                                  ) [IdentDesignator]
+                                 y
+                                ) [AccessDesignator]
+                                AssignOp(
+                                ) [AssignOp]
+                                NTExpr(
+                                  NonternaryExpr(
+                                    SingleTerm(
+                                      SingleFactor(
+                                        NewFactor(
+                                          Type(
+                                           int
+                                          ) [Type]
+                                          NewArrayFactor(
+                                            NTExpr(
+                                              NonternaryExpr(
+                                                SingleTerm(
+                                                  SingleFactor(
+                                                    NumFactor(
+                                                     5
+                                                    ) [NumFactor]
+                                                  ) [SingleFactor]
+                                                ) [SingleTerm]
+                                              ) [NonternaryExpr]
+                                            ) [NTExpr]
+                                          ) [NewArrayFactor]
+                                        ) [NewFactor]
+                                      ) [SingleFactor]
+                                    ) [SingleTerm]
+                                  ) [NonternaryExpr]
+                                ) [NTExpr]
+                              ) [AssignAction]
+                            ) [DesignatorStmt]
+                          ) [MultipleStatementList]
+                          DesignatorStmt(
+                            AssignAction(
+                              IdentDesignator(
+                               c
+                              ) [IdentDesignator]
+                              AssignOp(
+                              ) [AssignOp]
+                              NTExpr(
+                                NonternaryExpr(
+                                  SingleTerm(
+                                    SingleFactor(
+                                      NewFactor(
+                                        Type(
+                                         C
+                                        ) [Type]
+                                        NewSimpleFactor(
+                                        ) [NewSimpleFactor]
+                                      ) [NewFactor]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                ) [NonternaryExpr]
+                              ) [NTExpr]
+                            ) [AssignAction]
+                          ) [DesignatorStmt]
+                        ) [MultipleStatementList]
+                        DesignatorStmt(
+                          AssignAction(
+                            AccessDesignator(
+                              IdentDesignator(
+                               c
+                              ) [IdentDesignator]
+                             theA
+                            ) [AccessDesignator]
+                            AssignOp(
+                            ) [AssignOp]
+                            NTExpr(
+                              NonternaryExpr(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      IdentDesignator(
+                                       a
+                                      ) [IdentDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                              ) [NonternaryExpr]
+                            ) [NTExpr]
+                          ) [AssignAction]
+                        ) [DesignatorStmt]
+                      ) [MultipleStatementList]
+                      DesignatorStmt(
+                        AssignAction(
+                          AccessDesignator(
+                            IdentDesignator(
+                             c
+                            ) [IdentDesignator]
+                           x
+                          ) [AccessDesignator]
+                          AssignOp(
+                          ) [AssignOp]
+                          NTExpr(
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  NewFactor(
+                                    Type(
+                                     int
+                                    ) [Type]
+                                    NewArrayFactor(
+                                      NTExpr(
+                                        NonternaryExpr(
+                                          SingleTerm(
+                                            SingleFactor(
+                                              DesignatorFact(
+                                                AccessDesignator(
+                                                  IdentDesignator(
+                                                   Broj
+                                                  ) [IdentDesignator]
+                                                 PET
+                                                ) [AccessDesignator]
+                                              ) [DesignatorFact]
+                                            ) [SingleFactor]
+                                          ) [SingleTerm]
+                                        ) [NonternaryExpr]
+                                      ) [NTExpr]
+                                    ) [NewArrayFactor]
+                                  ) [NewFactor]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                          ) [NTExpr]
+                        ) [AssignAction]
+                      ) [DesignatorStmt]
+                    ) [MultipleStatementList]
+                    DesignatorStmt(
+                      AssignAction(
+                        IdentDesignator(
+                         x
+                        ) [IdentDesignator]
+                        AssignOp(
+                        ) [AssignOp]
+                        NTExpr(
+                          NonternaryExpr(
+                            SingleTerm(
+                              SingleFactor(
+                                NewFactor(
+                                  Type(
+                                   int
+                                  ) [Type]
+                                  NewArrayFactor(
+                                    NTExpr(
+                                      NonternaryExpr(
+                                        SingleTerm(
+                                          SingleFactor(
+                                            DesignatorFact(
+                                              AccessDesignator(
+                                                IdentDesignator(
+                                                 Broj
+                                                ) [IdentDesignator]
+                                               TRI
+                                              ) [AccessDesignator]
+                                            ) [DesignatorFact]
+                                          ) [SingleFactor]
+                                        ) [SingleTerm]
+                                      ) [NonternaryExpr]
+                                    ) [NTExpr]
+                                  ) [NewArrayFactor]
+                                ) [NewFactor]
+                              ) [SingleFactor]
+                            ) [SingleTerm]
+                          ) [NonternaryExpr]
+                        ) [NTExpr]
+                      ) [AssignAction]
+                    ) [DesignatorStmt]
+                  ) [MultipleStatementList]
+                  ReadStmt(
+                    ReadStatement(
+                      AccessDesignator(
+                        IdentDesignator(
+                         c
+                        ) [IdentDesignator]
+                       i
+                      ) [AccessDesignator]
+                    ) [ReadStatement]
+                  ) [ReadStmt]
+                ) [MultipleStatementList]
+                ForStmt(
+                  ForStatement(
+                    ForStart(
+                      ForInitializerStmt(
+                        AssignAction(
+                          IdentDesignator(
+                           i
+                          ) [IdentDesignator]
+                          AssignOp(
+                          ) [AssignOp]
+                          NTExpr(
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  NumFactor(
+                                   0
+                                  ) [NumFactor]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                          ) [NTExpr]
+                        ) [AssignAction]
+                      ) [ForInitializerStmt]
+                      ForCond(
+                        SingleCondition(
+                          SingleTermCondition(
+                            MultipleFactCondition(
+                              NonternaryExpr(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      IdentDesignator(
+                                       i
+                                      ) [IdentDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                              ) [NonternaryExpr]
+                              LessOp(
+                              ) [LessOp]
+                              NonternaryExpr(
+                                SingleTerm(
+                                  SingleFactor(
+                                    DesignatorFact(
+                                      LengthDesignator(
+                                        IdentDesignator(
+                                         x
+                                        ) [IdentDesignator]
+                                      ) [LengthDesignator]
+                                    ) [DesignatorFact]
+                                  ) [SingleFactor]
+                                ) [SingleTerm]
+                              ) [NonternaryExpr]
+                            ) [MultipleFactCondition]
+                          ) [SingleTermCondition]
+                        ) [SingleCondition]
+                      ) [ForCond]
+                      ForActionStmt(
+                        IncrementAciton(
+                          IdentDesignator(
+                           i
+                          ) [IdentDesignator]
+                        ) [IncrementAciton]
+                      ) [ForActionStmt]
+                    ) [ForStart]
+                    MultipleStmt(
+                      MultipleStatementList(
+                        MultipleStatementList(
+                          EmptyStatementList(
+                          ) [EmptyStatementList]
+                          ReadStmt(
+                            ReadStatement(
+                              ArrayAccessDesignator(
+                                AccessDesignator(
+                                  IdentDesignator(
+                                   c
+                                  ) [IdentDesignator]
+                                 x
+                                ) [AccessDesignator]
+                                NTExpr(
+                                  NonternaryExpr(
+                                    SingleTerm(
+                                      SingleFactor(
+                                        DesignatorFact(
+                                          IdentDesignator(
+                                           i
+                                          ) [IdentDesignator]
+                                        ) [DesignatorFact]
+                                      ) [SingleFactor]
+                                    ) [SingleTerm]
+                                  ) [NonternaryExpr]
+                                ) [NTExpr]
+                              ) [ArrayAccessDesignator]
+                            ) [ReadStatement]
+                          ) [ReadStmt]
+                        ) [MultipleStatementList]
+                        ReadStmt(
+                          ReadStatement(
+                            ArrayAccessDesignator(
+                              AccessDesignator(
+                                AccessDesignator(
+                                  IdentDesignator(
+                                   c
+                                  ) [IdentDesignator]
+                                 theA
+                                ) [AccessDesignator]
+                               x
+                              ) [AccessDesignator]
+                              NTExpr(
+                                NonternaryExpr(
+                                  SingleTerm(
+                                    SingleFactor(
+                                      DesignatorFact(
+                                        IdentDesignator(
+                                         i
+                                        ) [IdentDesignator]
+                                      ) [DesignatorFact]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                ) [NonternaryExpr]
+                              ) [NTExpr]
+                            ) [ArrayAccessDesignator]
+                          ) [ReadStatement]
+                        ) [ReadStmt]
+                      ) [MultipleStatementList]
+                    ) [MultipleStmt]
+                  ) [ForStatement]
+                ) [ForStmt]
+              ) [MultipleStatementList]
+              ReadStmt(
+                ReadStatement(
+                  IdentDesignator(
+                   ch
+                  ) [IdentDesignator]
+                ) [ReadStatement]
+              ) [ReadStmt]
+            ) [MultipleStatementList]
+            PrintStmt(
+              PrintStatement(
+                SinglePrintArgument(
+                  TExpr(
+                    TernaryExpr(
+                      SingleCondition(
+                        SingleTermCondition(
+                          MultipleFactCondition(
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  DesignatorFact(
+                                    IdentDesignator(
+                                     ch
+                                    ) [IdentDesignator]
+                                  ) [DesignatorFact]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                            EqualOp(
+                            ) [EqualOp]
+                            NonternaryExpr(
+                              SingleTerm(
+                                SingleFactor(
+                                  CharFactor(
+                                   e
+                                  ) [CharFactor]
+                                ) [SingleFactor]
+                              ) [SingleTerm]
+                            ) [NonternaryExpr]
+                          ) [MultipleFactCondition]
+                        ) [SingleTermCondition]
+                      ) [SingleCondition]
+                      NTExpr(
+                        NonternaryExpr(
+                          SingleTerm(
+                            SingleFactor(
+                              DesignatorFact(
+                                IdentDesignator(
+                                 e
+                                ) [IdentDesignator]
+                              ) [DesignatorFact]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                      NTExpr(
+                        NonternaryExpr(
+                          SingleTerm(
+                            SingleFactor(
+                              DesignatorFact(
+                                IdentDesignator(
+                                 pi
+                                ) [IdentDesignator]
+                              ) [DesignatorFact]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                    ) [TernaryExpr]
+                  ) [TExpr]
+                ) [SinglePrintArgument]
+              ) [PrintStatement]
+            ) [PrintStmt]
+          ) [MultipleStatementList]
+          PrintStmt(
+            PrintStatement(
+              SinglePrintArgument(
+                NTExpr(
+                  NonternaryExpr(
+                    SingleTerm(
+                      SingleFactor(
+                        FunctionFactor(
+                          AccessDesignator(
+                            IdentDesignator(
+                             c
+                            ) [IdentDesignator]
+                           getValue
+                          ) [AccessDesignator]
+                          ActualParams(
+                            OneActualPar(
+                              NTExpr(
+                                NonternaryExpr(
+                                  SingleTerm(
+                                    SingleFactor(
+                                      DesignatorFact(
+                                        ArrayAccessDesignator(
+                                          AccessDesignator(
+                                            AccessDesignator(
+                                              IdentDesignator(
+                                               c
+                                              ) [IdentDesignator]
+                                             theA
+                                            ) [AccessDesignator]
+                                           x
+                                          ) [AccessDesignator]
+                                          NTExpr(
+                                            NonternaryExpr(
+                                              SingleTerm(
+                                                SingleFactor(
+                                                  NumFactor(
+                                                   0
+                                                  ) [NumFactor]
+                                                ) [SingleFactor]
+                                              ) [SingleTerm]
+                                            ) [NonternaryExpr]
+                                          ) [NTExpr]
+                                        ) [ArrayAccessDesignator]
+                                      ) [DesignatorFact]
+                                    ) [SingleFactor]
+                                  ) [SingleTerm]
+                                ) [NonternaryExpr]
+                              ) [NTExpr]
+                            ) [OneActualPar]
+                          ) [ActualParams]
+                        ) [FunctionFactor]
+                      ) [SingleFactor]
+                    ) [SingleTerm]
+                  ) [NonternaryExpr]
+                ) [NTExpr]
+              ) [SinglePrintArgument]
+            ) [PrintStatement]
+          ) [PrintStmt]
+        ) [MultipleStatementList]
+        DesignatorStmt(
+          FunctionCallAction(
+            AccessDesignator(
+              IdentDesignator(
+               c
+              ) [IdentDesignator]
+             m
+            ) [AccessDesignator]
+            NoActualParams(
+            ) [NoActualParams]
+          ) [FunctionCallAction]
+        ) [DesignatorStmt]
+      ) [MultipleStatementList]
+    ) [MethodDecl]
+  ) [MethodList]
+) [Program]
+INFO  22:27:14,754 - ===================================
+INFO  22:27:14,758 - Prepoznato je koriscenje formalnog parametra this metode getValue na liniji 14
+INFO  22:27:14,758 - Prepoznato koriscenje polja i unutrasnje klase i na liniji 14
+INFO  22:27:14,758 - Prepoznato je koriscenje formalnog parametra this metode getValue na liniji 14
+INFO  22:27:14,758 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 14
+INFO  22:27:14,759 - Prepoznato je pristupanje elementu niza x na liniji 14
+INFO  22:27:14,759 - Prepoznato je koriscenje formalnog parametra a metode getValue na liniji 14
+INFO  22:27:14,759 - Prepoznato je koriscenje lokalne promenljive a na liniji 21
+ERROR 22:27:14,759 - Ne moze se napraviti instanca apstraktne klase
+ERROR 22:27:14,759 - Izrazi sa leve i desne strane moraju biti kompatibilni po dodeli na liniji 21
+INFO  22:27:14,759 - Prepoznato je koriscenje lokalne promenljive a na liniji 22
+INFO  22:27:14,759 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 22
+INFO  22:27:14,759 - Prepoznato je koriscenje lokalne promenljive a na liniji 23
+INFO  22:27:14,759 - Prepoznato koriscenje polja y unutrasnje klase y na liniji 23
+ERROR 22:27:14,759 - Izrazi sa leve i desne strane moraju biti kompatibilni po dodeli na liniji 23
+INFO  22:27:14,759 - Prepoznato je koriscenje lokalne promenljive c na liniji 24
+INFO  22:27:14,759 - Prepoznato je koriscenje lokalne promenljive c na liniji 25
+INFO  22:27:14,759 - Prepoznato koriscenje polja theA unutrasnje klase theA na liniji 25
+INFO  22:27:14,760 - Prepoznato je koriscenje lokalne promenljive a na liniji 25
+INFO  22:27:14,760 - Prepoznato je koriscenje lokalne promenljive c na liniji 25
+INFO  22:27:14,760 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 25
+INFO  22:27:14,760 - Prepoznato koriscenje konstante PET nabrajanja Broj na liniji 25
+INFO  22:27:14,760 - Prepoznato je koriscenje lokalne promenljive x na liniji 26
+INFO  22:27:14,760 - Prepoznato koriscenje konstante TRI nabrajanja Broj na liniji 26
+INFO  22:27:14,760 - Prepoznato je koriscenje lokalne promenljive c na liniji 27
+INFO  22:27:14,760 - Prepoznato koriscenje polja i unutrasnje klase i na liniji 27
+INFO  22:27:14,760 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:27:14,760 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:27:14,760 - Prepoznato je koriscenje lokalne promenljive x na liniji 28
+INFO  22:27:14,760 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:27:14,761 - Prepoznato je koriscenje lokalne promenljive c na liniji 28
+INFO  22:27:14,761 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 28
+INFO  22:27:14,761 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:27:14,761 - Prepoznato je pristupanje elementu niza i na liniji 28
+INFO  22:27:14,761 - Prepoznato je koriscenje lokalne promenljive c na liniji 28
+INFO  22:27:14,761 - Prepoznato koriscenje polja theA unutrasnje klase theA na liniji 28
+INFO  22:27:14,761 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 28
+INFO  22:27:14,761 - Prepoznato je koriscenje lokalne promenljive i na liniji 28
+INFO  22:27:14,761 - Prepoznato je pristupanje elementu niza i na liniji 28
+INFO  22:27:14,761 - Prepoznato je koriscenje lokalne promenljive ch na liniji 29
+INFO  22:27:14,761 - Prepoznato je koriscenje lokalne promenljive ch na liniji 30
+INFO  22:27:14,761 - Prepoznato je koriscenje simbolicke konstante e na liniji 30
+INFO  22:27:14,761 - Prepoznato je koriscenje simbolicke konstante pi na liniji 30
+INFO  22:27:14,761 - Prepoznato je koriscenje lokalne promenljive c na liniji 31
+INFO  22:27:14,761 - Prepoznat je poziv metode getValue unutrasnje klase getValue na liniji 31
+INFO  22:27:14,761 - Prepoznato je koriscenje lokalne promenljive c na liniji 31
+INFO  22:27:14,761 - Prepoznato koriscenje polja theA unutrasnje klase theA na liniji 31
+INFO  22:27:14,761 - Prepoznato koriscenje polja x unutrasnje klase x na liniji 31
+INFO  22:27:14,761 - Prepoznato je pristupanje elementu niza x na liniji 31
+INFO  22:27:14,761 - Prepoznato je koriscenje lokalne promenljive c na liniji 32
+INFO  22:27:14,762 - Prepoznat je poziv metode m unutrasnje klase m na liniji 32
+INFO  22:27:14,762 - ===================================

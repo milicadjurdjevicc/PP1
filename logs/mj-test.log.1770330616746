@@ -1,0 +1,56 @@
+INFO  23:29:21,065 - Compiling source file: C:\Users\milica\Desktop\ETF\PP1\projekat\workspace\MJCompiler\test\program.mj
+INFO  23:29:21,078 - #2 program
+INFO  23:29:21,078 - #15 MJProgram
+INFO  23:29:21,078 - #15 int
+INFO  23:29:21,078 - #15 x
+INFO  23:29:21,079 - #6 ;
+INFO  23:29:21,079 - #15 int
+INFO  23:29:21,080 - #15 y
+INFO  23:29:21,080 - #6 ;
+INFO  23:29:21,080 - #4 {
+INFO  23:29:21,080 - #15 int
+INFO  23:29:21,081 - #15 main
+INFO  23:29:21,081 - #7 (
+INFO  23:29:21,081 - #8 )
+INFO  23:29:21,081 - #4 {
+INFO  23:29:21,081 - #5 }
+INFO  23:29:21,082 - #5 }
+INFO  23:29:21,083 - Program(
+ MJProgram
+  VarDeclarations(
+    VarDeclarations(
+      NoVarDeclaration(
+      ) [NoVarDeclaration]
+      VarDecl(
+        Type(
+         int
+        ) [Type]
+       x
+      ) [VarDecl]
+    ) [VarDeclarations]
+    VarDecl(
+      Type(
+       int
+      ) [Type]
+     y
+    ) [VarDecl]
+  ) [VarDeclarations]
+  MethodDeclarations(
+    NoMethodDeclaration(
+    ) [NoMethodDeclaration]
+    MethodDecl(
+      Type(
+       int
+      ) [Type]
+     main
+      NoFormParams(
+      ) [NoFormParams]
+      NoVarDeclaration(
+      ) [NoVarDeclaration]
+      NoStat(
+      ) [NoStat]
+    ) [MethodDecl]
+  ) [MethodDeclarations]
+) [Program]
+INFO  23:29:21,083 - ===================================
+INFO  23:29:21,084 -  Print count calls = 0

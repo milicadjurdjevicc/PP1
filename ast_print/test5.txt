@@ -1,0 +1,1825 @@
+ERROR 20:00:56,308 - 
+Sintaksna greska na liniji 1
+ERROR 20:00:56,308 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 1
+INFO  20:01:07,906 - Program(
+  ProgramName(
+   test_5
+  ) [ProgramName]
+  DeclarationList(
+    DeclarationList(
+      EmptyDecList(
+      ) [EmptyDecList]
+      ConstDeclaration(
+        ConstDecl(
+          SingleConstList(
+            Type(
+             int
+            ) [Type]
+            Constant(
+             konstanta
+              NumConstant(
+               8
+              ) [NumConstant]
+            ) [Constant]
+          ) [SingleConstList]
+        ) [ConstDecl]
+      ) [ConstDeclaration]
+    ) [DeclarationList]
+    VarDeclaration(
+      VarDecl(
+        Type(
+         int
+        ) [Type]
+        SingleVarList(
+          SingleVariable(
+           promenljiva
+          ) [SingleVariable]
+        ) [SingleVarList]
+      ) [VarDecl]
+    ) [VarDeclaration]
+  ) [DeclarationList]
+  MethodList(
+    MethodList(
+      EmptyMethodList(
+      ) [EmptyMethodList]
+      MethodDecl(
+        VoidReturn(
+        ) [VoidReturn]
+        MethodName(
+         funkcija
+        ) [MethodName]
+        FormalParsList(
+          OneFormalPar(
+            FormPar(
+              Type(
+               int
+              ) [Type]
+              SingleVariable(
+               parametar
+              ) [SingleVariable]
+            ) [FormPar]
+          ) [OneFormalPar]
+        ) [FormalParsList]
+        ClassVariableList(
+          NoClassVariables(
+          ) [NoClassVariables]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              SingleVariable(
+               promenljivaFunkcije
+              ) [SingleVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        MultipleStatementList(
+          MultipleStatementList(
+            EmptyStatementList(
+            ) [EmptyStatementList]
+            DesignatorStmt(
+              DesignatorStatement(
+                IdentDesignator(
+                 parametar
+                ) [IdentDesignator]
+                AssignAction(
+                  AssignOp(
+                  ) [AssignOp]
+                  NTExpr(
+                    NonternaryExpr(
+                      SingleTerm(
+                        NoSign(
+                        ) [NoSign]
+                        SingleFactor(
+                          NumFactor(
+                           1
+                          ) [NumFactor]
+                        ) [SingleFactor]
+                      ) [SingleTerm]
+                    ) [NonternaryExpr]
+                  ) [NTExpr]
+                ) [AssignAction]
+              ) [DesignatorStatement]
+            ) [DesignatorStmt]
+          ) [MultipleStatementList]
+          DesignatorStmt(
+            DesignatorStatement(
+              IdentDesignator(
+               promenljivaFunkcije
+              ) [IdentDesignator]
+              AssignAction(
+                AssignOp(
+                ) [AssignOp]
+                NTExpr(
+                  NonternaryExpr(
+                    SingleTerm(
+                      NoSign(
+                      ) [NoSign]
+                      SingleFactor(
+                        NumFactor(
+                         2
+                        ) [NumFactor]
+                      ) [SingleFactor]
+                    ) [SingleTerm]
+                  ) [NonternaryExpr]
+                ) [NTExpr]
+              ) [AssignAction]
+            ) [DesignatorStatement]
+          ) [DesignatorStmt]
+        ) [MultipleStatementList]
+      ) [MethodDecl]
+    ) [MethodList]
+    MethodDecl(
+      VoidReturn(
+      ) [VoidReturn]
+      MethodName(
+       main
+      ) [MethodName]
+      NoFormPars(
+      ) [NoFormPars]
+      NoClassVariables(
+      ) [NoClassVariables]
+      MultipleStatementList(
+        EmptyStatementList(
+        ) [EmptyStatementList]
+        DesignatorStmt(
+          DesignatorStatement(
+            IdentDesignator(
+             promenljiva
+            ) [IdentDesignator]
+            AssignAction(
+              AssignOp(
+              ) [AssignOp]
+              NTExpr(
+                NonternaryExpr(
+                  SingleTerm(
+                    NoSign(
+                    ) [NoSign]
+                    SingleFactor(
+                      DesignatorFact(
+                        IdentDesignator(
+                         konstanta
+                        ) [IdentDesignator]
+                        DesignatorFactor(
+                        ) [DesignatorFactor]
+                      ) [DesignatorFact]
+                    ) [SingleFactor]
+                  ) [SingleTerm]
+                ) [NonternaryExpr]
+              ) [NTExpr]
+            ) [AssignAction]
+          ) [DesignatorStatement]
+        ) [DesignatorStmt]
+      ) [MultipleStatementList]
+    ) [MethodDecl]
+  ) [MethodList]
+) [Program]
+INFO  20:01:07,907 - ===================================
+INFO  20:01:07,910 - Prepoznato je koriscenje lokalne promenljive parametar na liniji 10
+INFO  20:01:07,910 - Prepoznato je koriscenje lokalne promenljive promenljivaFunkcije na liniji 11
+INFO  20:01:07,910 - Prepoznato je koriscenje globalne promenljive promenljiva na liniji 14
+INFO  20:01:07,910 - Prepoznato je koriscenje simbolicke konstante konstanta na liniji 14
+INFO  20:01:07,910 - ===================================
+INFO  20:02:11,486 - Program(
+  ProgramName(
+   test_5
+  ) [ProgramName]
+  DeclarationList(
+    DeclarationList(
+      EmptyDecList(
+      ) [EmptyDecList]
+      ConstDeclaration(
+        ConstDecl(
+          SingleConstList(
+            Type(
+             int
+            ) [Type]
+            Constant(
+             konstanta
+              NumConstant(
+               8
+              ) [NumConstant]
+            ) [Constant]
+          ) [SingleConstList]
+        ) [ConstDecl]
+      ) [ConstDeclaration]
+    ) [DeclarationList]
+    VarDeclaration(
+      VarDecl(
+        Type(
+         int
+        ) [Type]
+        SingleVarList(
+          SingleVariable(
+           promenljiva
+          ) [SingleVariable]
+        ) [SingleVarList]
+      ) [VarDecl]
+    ) [VarDeclaration]
+  ) [DeclarationList]
+  MethodList(
+    MethodList(
+      EmptyMethodList(
+      ) [EmptyMethodList]
+      MethodDecl(
+        VoidReturn(
+        ) [VoidReturn]
+        MethodName(
+         funkcija
+        ) [MethodName]
+        FormalParsList(
+          FormParsList(
+            FormalParsList(
+              OneFormalPar(
+                FormPar(
+                  Type(
+                   int
+                  ) [Type]
+                  SingleVariable(
+                   parametar
+                  ) [SingleVariable]
+                ) [FormPar]
+              ) [OneFormalPar]
+            ) [FormalParsList]
+            FormPar(
+              Type(
+               int
+              ) [Type]
+              SingleVariable(
+               a
+              ) [SingleVariable]
+            ) [FormPar]
+          ) [FormParsList]
+        ) [FormalParsList]
+        ClassVariableList(
+          NoClassVariables(
+          ) [NoClassVariables]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              SingleVariable(
+               promenljivaFunkcije
+              ) [SingleVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        MultipleStatementList(
+          MultipleStatementList(
+            MultipleStatementList(
+              EmptyStatementList(
+              ) [EmptyStatementList]
+              DesignatorStmt(
+                DesignatorStatement(
+                  IdentDesignator(
+                   parametar
+                  ) [IdentDesignator]
+                  AssignAction(
+                    AssignOp(
+                    ) [AssignOp]
+                    NTExpr(
+                      NonternaryExpr(
+                        SingleTerm(
+                          NoSign(
+                          ) [NoSign]
+                          SingleFactor(
+                            NumFactor(
+                             1
+                            ) [NumFactor]
+                          ) [SingleFactor]
+                        ) [SingleTerm]
+                      ) [NonternaryExpr]
+                    ) [NTExpr]
+                  ) [AssignAction]
+                ) [DesignatorStatement]
+              ) [DesignatorStmt]
+            ) [MultipleStatementList]
+            DesignatorStmt(
+              DesignatorStatement(
+                IdentDesignator(
+                 promenljivaFunkcije
+                ) [IdentDesignator]
+                AssignAction(
+                  AssignOp(
+                  ) [AssignOp]
+                  NTExpr(
+                    NonternaryExpr(
+                      SingleTerm(
+                        NoSign(
+                        ) [NoSign]
+                        SingleFactor(
+                          NumFactor(
+                           2
+                          ) [NumFactor]
+                        ) [SingleFactor]
+                      ) [SingleTerm]
+                    ) [NonternaryExpr]
+                  ) [NTExpr]
+                ) [AssignAction]
+              ) [DesignatorStatement]
+            ) [DesignatorStmt]
+          ) [MultipleStatementList]
+          DesignatorStmt(
+            DesignatorStatement(
+              IdentDesignator(
+               a
+              ) [IdentDesignator]
+              AssignAction(
+                AssignOp(
+                ) [AssignOp]
+                NTExpr(
+                  NonternaryExpr(
+                    SingleTerm(
+                      NoSign(
+                      ) [NoSign]
+                      SingleFactor(
+                        NumFactor(
+                         3
+                        ) [NumFactor]
+                      ) [SingleFactor]
+                    ) [SingleTerm]
+                  ) [NonternaryExpr]
+                ) [NTExpr]
+              ) [AssignAction]
+            ) [DesignatorStatement]
+          ) [DesignatorStmt]
+        ) [MultipleStatementList]
+      ) [MethodDecl]
+    ) [MethodList]
+    MethodDecl(
+      VoidReturn(
+      ) [VoidReturn]
+      MethodName(
+       main
+      ) [MethodName]
+      NoFormPars(
+      ) [NoFormPars]
+      NoClassVariables(
+      ) [NoClassVariables]
+      MultipleStatementList(
+        EmptyStatementList(
+        ) [EmptyStatementList]
+        DesignatorStmt(
+          DesignatorStatement(
+            IdentDesignator(
+             promenljiva
+            ) [IdentDesignator]
+            AssignAction(
+              AssignOp(
+              ) [AssignOp]
+              NTExpr(
+                NonternaryExpr(
+                  SingleTerm(
+                    NoSign(
+                    ) [NoSign]
+                    SingleFactor(
+                      DesignatorFact(
+                        IdentDesignator(
+                         konstanta
+                        ) [IdentDesignator]
+                        DesignatorFactor(
+                        ) [DesignatorFactor]
+                      ) [DesignatorFact]
+                    ) [SingleFactor]
+                  ) [SingleTerm]
+                ) [NonternaryExpr]
+              ) [NTExpr]
+            ) [AssignAction]
+          ) [DesignatorStatement]
+        ) [DesignatorStmt]
+      ) [MultipleStatementList]
+    ) [MethodDecl]
+  ) [MethodList]
+) [Program]
+INFO  20:02:11,487 - ===================================
+INFO  20:02:11,490 - Prepoznato je koriscenje lokalne promenljive parametar na liniji 10
+INFO  20:02:11,490 - Prepoznato je koriscenje lokalne promenljive promenljivaFunkcije na liniji 11
+INFO  20:02:11,490 - Preponzato je koriscenje formalnog parametra a metode funkcija na liniji 12
+INFO  20:02:11,490 - Prepoznato je koriscenje globalne promenljive promenljiva na liniji 15
+INFO  20:02:11,490 - Prepoznato je koriscenje simbolicke konstante konstanta na liniji 15
+INFO  20:02:11,490 - ===================================
+INFO  20:05:12,435 - Program(
+  ProgramName(
+   test_5
+  ) [ProgramName]
+  DeclarationList(
+    DeclarationList(
+      EmptyDecList(
+      ) [EmptyDecList]
+      ConstDeclaration(
+        ConstDecl(
+          SingleConstList(
+            Type(
+             int
+            ) [Type]
+            Constant(
+             konstanta
+              NumConstant(
+               8
+              ) [NumConstant]
+            ) [Constant]
+          ) [SingleConstList]
+        ) [ConstDecl]
+      ) [ConstDeclaration]
+    ) [DeclarationList]
+    VarDeclaration(
+      VarDecl(
+        Type(
+         int
+        ) [Type]
+        SingleVarList(
+          SingleVariable(
+           promenljiva
+          ) [SingleVariable]
+        ) [SingleVarList]
+      ) [VarDecl]
+    ) [VarDeclaration]
+  ) [DeclarationList]
+  MethodList(
+    MethodList(
+      EmptyMethodList(
+      ) [EmptyMethodList]
+      MethodDecl(
+        VoidReturn(
+        ) [VoidReturn]
+        MethodName(
+         funkcija
+        ) [MethodName]
+        FormalParsList(
+          FormParsList(
+            FormalParsList(
+              OneFormalPar(
+                FormPar(
+                  Type(
+                   int
+                  ) [Type]
+                  SingleVariable(
+                   parametar
+                  ) [SingleVariable]
+                ) [FormPar]
+              ) [OneFormalPar]
+            ) [FormalParsList]
+            FormPar(
+              Type(
+               int
+              ) [Type]
+              SingleVariable(
+               a
+              ) [SingleVariable]
+            ) [FormPar]
+          ) [FormParsList]
+        ) [FormalParsList]
+        ClassVariableList(
+          NoClassVariables(
+          ) [NoClassVariables]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              SingleVariable(
+               promenljivaFunkcije
+              ) [SingleVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        MultipleStatementList(
+          MultipleStatementList(
+            MultipleStatementList(
+              EmptyStatementList(
+              ) [EmptyStatementList]
+              DesignatorStmt(
+                DesignatorStatement(
+                  IdentDesignator(
+                   parametar
+                  ) [IdentDesignator]
+                  AssignAction(
+                    AssignOp(
+                    ) [AssignOp]
+                    NTExpr(
+                      NonternaryExpr(
+                        SingleTerm(
+                          NoSign(
+                          ) [NoSign]
+                          SingleFactor(
+                            NumFactor(
+                             1
+                            ) [NumFactor]
+                          ) [SingleFactor]
+                        ) [SingleTerm]
+                      ) [NonternaryExpr]
+                    ) [NTExpr]
+                  ) [AssignAction]
+                ) [DesignatorStatement]
+              ) [DesignatorStmt]
+            ) [MultipleStatementList]
+            DesignatorStmt(
+              DesignatorStatement(
+                IdentDesignator(
+                 promenljivaFunkcije
+                ) [IdentDesignator]
+                AssignAction(
+                  AssignOp(
+                  ) [AssignOp]
+                  NTExpr(
+                    NonternaryExpr(
+                      SingleTerm(
+                        NoSign(
+                        ) [NoSign]
+                        SingleFactor(
+                          NumFactor(
+                           2
+                          ) [NumFactor]
+                        ) [SingleFactor]
+                      ) [SingleTerm]
+                    ) [NonternaryExpr]
+                  ) [NTExpr]
+                ) [AssignAction]
+              ) [DesignatorStatement]
+            ) [DesignatorStmt]
+          ) [MultipleStatementList]
+          DesignatorStmt(
+            DesignatorStatement(
+              IdentDesignator(
+               a
+              ) [IdentDesignator]
+              AssignAction(
+                AssignOp(
+                ) [AssignOp]
+                NTExpr(
+                  NonternaryExpr(
+                    SingleTerm(
+                      NoSign(
+                      ) [NoSign]
+                      SingleFactor(
+                        NumFactor(
+                         3
+                        ) [NumFactor]
+                      ) [SingleFactor]
+                    ) [SingleTerm]
+                  ) [NonternaryExpr]
+                ) [NTExpr]
+              ) [AssignAction]
+            ) [DesignatorStatement]
+          ) [DesignatorStmt]
+        ) [MultipleStatementList]
+      ) [MethodDecl]
+    ) [MethodList]
+    MethodDecl(
+      VoidReturn(
+      ) [VoidReturn]
+      MethodName(
+       main
+      ) [MethodName]
+      NoFormPars(
+      ) [NoFormPars]
+      NoClassVariables(
+      ) [NoClassVariables]
+      MultipleStatementList(
+        EmptyStatementList(
+        ) [EmptyStatementList]
+        DesignatorStmt(
+          DesignatorStatement(
+            IdentDesignator(
+             promenljiva
+            ) [IdentDesignator]
+            AssignAction(
+              AssignOp(
+              ) [AssignOp]
+              NTExpr(
+                NonternaryExpr(
+                  SingleTerm(
+                    NoSign(
+                    ) [NoSign]
+                    SingleFactor(
+                      DesignatorFact(
+                        IdentDesignator(
+                         konstanta
+                        ) [IdentDesignator]
+                        DesignatorFactor(
+                        ) [DesignatorFactor]
+                      ) [DesignatorFact]
+                    ) [SingleFactor]
+                  ) [SingleTerm]
+                ) [NonternaryExpr]
+              ) [NTExpr]
+            ) [AssignAction]
+          ) [DesignatorStatement]
+        ) [DesignatorStmt]
+      ) [MultipleStatementList]
+    ) [MethodDecl]
+  ) [MethodList]
+) [Program]
+INFO  20:05:12,435 - ===================================
+INFO  20:05:12,438 - Preponzato je koriscenje formalnog parametra parametar metode funkcija na liniji 10
+INFO  20:05:12,438 - Prepoznato je koriscenje lokalne promenljive promenljivaFunkcije na liniji 11
+INFO  20:05:12,438 - Preponzato je koriscenje formalnog parametra a metode funkcija na liniji 12
+INFO  20:05:12,438 - Prepoznato je koriscenje globalne promenljive promenljiva na liniji 15
+INFO  20:05:12,438 - Prepoznato je koriscenje simbolicke konstante konstanta na liniji 15
+INFO  20:05:12,438 - ===================================
+INFO  20:27:58,880 - Program(
+  ProgramName(
+   test_5
+  ) [ProgramName]
+  DeclarationList(
+    DeclarationList(
+      DeclarationList(
+        EmptyDecList(
+        ) [EmptyDecList]
+        ConstDeclaration(
+          ConstDecl(
+            SingleConstList(
+              Type(
+               int
+              ) [Type]
+              Constant(
+               konstanta
+                NumConstant(
+                 8
+                ) [NumConstant]
+              ) [Constant]
+            ) [SingleConstList]
+          ) [ConstDecl]
+        ) [ConstDeclaration]
+      ) [DeclarationList]
+      VarDeclaration(
+        VarDecl(
+          Type(
+           int
+          ) [Type]
+          SingleVarList(
+            SingleVariable(
+             promenljiva
+            ) [SingleVariable]
+          ) [SingleVarList]
+        ) [VarDecl]
+      ) [VarDeclaration]
+    ) [DeclarationList]
+    ClassDeclaration(
+      ClassDecl(
+        SimpleClassName(
+         A
+        ) [SimpleClassName]
+        ClassVariableList(
+          NoClassVariables(
+          ) [NoClassVariables]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              SingleVariable(
+               a
+              ) [SingleVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        ClassMethodList(
+          MethodList(
+            EmptyMethodList(
+            ) [EmptyMethodList]
+            MethodDecl(
+              VoidReturn(
+              ) [VoidReturn]
+              MethodName(
+               f
+              ) [MethodName]
+              NoFormPars(
+              ) [NoFormPars]
+              NoClassVariables(
+              ) [NoClassVariables]
+              MultipleStatementList(
+                EmptyStatementList(
+                ) [EmptyStatementList]
+                DesignatorStmt(
+                  DesignatorStatement(
+                    IdentDesignator(
+                     a
+                    ) [IdentDesignator]
+                    AssignAction(
+                      AssignOp(
+                      ) [AssignOp]
+                      NTExpr(
+                        NonternaryExpr(
+                          SingleTerm(
+                            NoSign(
+                            ) [NoSign]
+                            SingleFactor(
+                              NumFactor(
+                               1
+                              ) [NumFactor]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                    ) [AssignAction]
+                  ) [DesignatorStatement]
+                ) [DesignatorStmt]
+              ) [MultipleStatementList]
+            ) [MethodDecl]
+          ) [MethodList]
+        ) [ClassMethodList]
+      ) [ClassDecl]
+    ) [ClassDeclaration]
+  ) [DeclarationList]
+  MethodList(
+    MethodList(
+      EmptyMethodList(
+      ) [EmptyMethodList]
+      MethodDecl(
+        VoidReturn(
+        ) [VoidReturn]
+        MethodName(
+         funkcija
+        ) [MethodName]
+        FormalParsList(
+          FormParsList(
+            FormalParsList(
+              OneFormalPar(
+                FormPar(
+                  Type(
+                   int
+                  ) [Type]
+                  SingleVariable(
+                   parametar
+                  ) [SingleVariable]
+                ) [FormPar]
+              ) [OneFormalPar]
+            ) [FormalParsList]
+            FormPar(
+              Type(
+               int
+              ) [Type]
+              SingleVariable(
+               a
+              ) [SingleVariable]
+            ) [FormPar]
+          ) [FormParsList]
+        ) [FormalParsList]
+        ClassVariableList(
+          NoClassVariables(
+          ) [NoClassVariables]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              SingleVariable(
+               promenljivaFunkcije
+              ) [SingleVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        MultipleStatementList(
+          MultipleStatementList(
+            MultipleStatementList(
+              EmptyStatementList(
+              ) [EmptyStatementList]
+              DesignatorStmt(
+                DesignatorStatement(
+                  IdentDesignator(
+                   parametar
+                  ) [IdentDesignator]
+                  AssignAction(
+                    AssignOp(
+                    ) [AssignOp]
+                    NTExpr(
+                      NonternaryExpr(
+                        SingleTerm(
+                          NoSign(
+                          ) [NoSign]
+                          SingleFactor(
+                            NumFactor(
+                             1
+                            ) [NumFactor]
+                          ) [SingleFactor]
+                        ) [SingleTerm]
+                      ) [NonternaryExpr]
+                    ) [NTExpr]
+                  ) [AssignAction]
+                ) [DesignatorStatement]
+              ) [DesignatorStmt]
+            ) [MultipleStatementList]
+            DesignatorStmt(
+              DesignatorStatement(
+                IdentDesignator(
+                 promenljivaFunkcije
+                ) [IdentDesignator]
+                AssignAction(
+                  AssignOp(
+                  ) [AssignOp]
+                  NTExpr(
+                    NonternaryExpr(
+                      SingleTerm(
+                        NoSign(
+                        ) [NoSign]
+                        SingleFactor(
+                          NumFactor(
+                           2
+                          ) [NumFactor]
+                        ) [SingleFactor]
+                      ) [SingleTerm]
+                    ) [NonternaryExpr]
+                  ) [NTExpr]
+                ) [AssignAction]
+              ) [DesignatorStatement]
+            ) [DesignatorStmt]
+          ) [MultipleStatementList]
+          DesignatorStmt(
+            DesignatorStatement(
+              IdentDesignator(
+               a
+              ) [IdentDesignator]
+              AssignAction(
+                AssignOp(
+                ) [AssignOp]
+                NTExpr(
+                  NonternaryExpr(
+                    SingleTerm(
+                      NoSign(
+                      ) [NoSign]
+                      SingleFactor(
+                        NumFactor(
+                         3
+                        ) [NumFactor]
+                      ) [SingleFactor]
+                    ) [SingleTerm]
+                  ) [NonternaryExpr]
+                ) [NTExpr]
+              ) [AssignAction]
+            ) [DesignatorStatement]
+          ) [DesignatorStmt]
+        ) [MultipleStatementList]
+      ) [MethodDecl]
+    ) [MethodList]
+    MethodDecl(
+      VoidReturn(
+      ) [VoidReturn]
+      MethodName(
+       main
+      ) [MethodName]
+      NoFormPars(
+      ) [NoFormPars]
+      NoClassVariables(
+      ) [NoClassVariables]
+      MultipleStatementList(
+        EmptyStatementList(
+        ) [EmptyStatementList]
+        DesignatorStmt(
+          DesignatorStatement(
+            IdentDesignator(
+             promenljiva
+            ) [IdentDesignator]
+            AssignAction(
+              AssignOp(
+              ) [AssignOp]
+              NTExpr(
+                NonternaryExpr(
+                  SingleTerm(
+                    NoSign(
+                    ) [NoSign]
+                    SingleFactor(
+                      DesignatorFact(
+                        IdentDesignator(
+                         konstanta
+                        ) [IdentDesignator]
+                        DesignatorFactor(
+                        ) [DesignatorFactor]
+                      ) [DesignatorFact]
+                    ) [SingleFactor]
+                  ) [SingleTerm]
+                ) [NonternaryExpr]
+              ) [NTExpr]
+            ) [AssignAction]
+          ) [DesignatorStatement]
+        ) [DesignatorStmt]
+      ) [MultipleStatementList]
+    ) [MethodDecl]
+  ) [MethodList]
+) [Program]
+INFO  20:27:58,880 - ===================================
+INFO  20:27:58,883 - Prepoznato je koriscenje polja a unutrasnje klase A na liniji 11
+INFO  20:27:58,883 - Preponzato je koriscenje formalnog parametra parametar metode funkcija na liniji 21
+INFO  20:27:58,883 - Prepoznato je koriscenje lokalne promenljive promenljivaFunkcije na liniji 22
+INFO  20:27:58,883 - Preponzato je koriscenje formalnog parametra a metode funkcija na liniji 23
+INFO  20:27:58,883 - Prepoznato je koriscenje globalne promenljive promenljiva na liniji 26
+INFO  20:27:58,883 - Prepoznato je koriscenje simbolicke konstante konstanta na liniji 26
+INFO  20:27:58,883 - ===================================
+INFO  20:28:16,080 - Program(
+  ProgramName(
+   test_5
+  ) [ProgramName]
+  DeclarationList(
+    DeclarationList(
+      DeclarationList(
+        EmptyDecList(
+        ) [EmptyDecList]
+        ConstDeclaration(
+          ConstDecl(
+            SingleConstList(
+              Type(
+               int
+              ) [Type]
+              Constant(
+               konstanta
+                NumConstant(
+                 8
+                ) [NumConstant]
+              ) [Constant]
+            ) [SingleConstList]
+          ) [ConstDecl]
+        ) [ConstDeclaration]
+      ) [DeclarationList]
+      VarDeclaration(
+        VarDecl(
+          Type(
+           int
+          ) [Type]
+          SingleVarList(
+            SingleVariable(
+             promenljiva
+            ) [SingleVariable]
+          ) [SingleVarList]
+        ) [VarDecl]
+      ) [VarDeclaration]
+    ) [DeclarationList]
+    ClassDeclaration(
+      ClassDecl(
+        SimpleClassName(
+         A
+        ) [SimpleClassName]
+        ClassVariableList(
+          NoClassVariables(
+          ) [NoClassVariables]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              SingleVariable(
+               a
+              ) [SingleVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        ClassMethodList(
+          MethodList(
+            EmptyMethodList(
+            ) [EmptyMethodList]
+            MethodDecl(
+              VoidReturn(
+              ) [VoidReturn]
+              MethodName(
+               f
+              ) [MethodName]
+              NoFormPars(
+              ) [NoFormPars]
+              NoClassVariables(
+              ) [NoClassVariables]
+              MultipleStatementList(
+                EmptyStatementList(
+                ) [EmptyStatementList]
+                DesignatorStmt(
+                  DesignatorStatement(
+                    AccessDesignator(
+                      IdentDesignator(
+                       this
+                      ) [IdentDesignator]
+                     a
+                    ) [AccessDesignator]
+                    AssignAction(
+                      AssignOp(
+                      ) [AssignOp]
+                      NTExpr(
+                        NonternaryExpr(
+                          SingleTerm(
+                            NoSign(
+                            ) [NoSign]
+                            SingleFactor(
+                              NumFactor(
+                               1
+                              ) [NumFactor]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                    ) [AssignAction]
+                  ) [DesignatorStatement]
+                ) [DesignatorStmt]
+              ) [MultipleStatementList]
+            ) [MethodDecl]
+          ) [MethodList]
+        ) [ClassMethodList]
+      ) [ClassDecl]
+    ) [ClassDeclaration]
+  ) [DeclarationList]
+  MethodList(
+    MethodList(
+      EmptyMethodList(
+      ) [EmptyMethodList]
+      MethodDecl(
+        VoidReturn(
+        ) [VoidReturn]
+        MethodName(
+         funkcija
+        ) [MethodName]
+        FormalParsList(
+          FormParsList(
+            FormalParsList(
+              OneFormalPar(
+                FormPar(
+                  Type(
+                   int
+                  ) [Type]
+                  SingleVariable(
+                   parametar
+                  ) [SingleVariable]
+                ) [FormPar]
+              ) [OneFormalPar]
+            ) [FormalParsList]
+            FormPar(
+              Type(
+               int
+              ) [Type]
+              SingleVariable(
+               a
+              ) [SingleVariable]
+            ) [FormPar]
+          ) [FormParsList]
+        ) [FormalParsList]
+        ClassVariableList(
+          NoClassVariables(
+          ) [NoClassVariables]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              SingleVariable(
+               promenljivaFunkcije
+              ) [SingleVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        MultipleStatementList(
+          MultipleStatementList(
+            MultipleStatementList(
+              EmptyStatementList(
+              ) [EmptyStatementList]
+              DesignatorStmt(
+                DesignatorStatement(
+                  IdentDesignator(
+                   parametar
+                  ) [IdentDesignator]
+                  AssignAction(
+                    AssignOp(
+                    ) [AssignOp]
+                    NTExpr(
+                      NonternaryExpr(
+                        SingleTerm(
+                          NoSign(
+                          ) [NoSign]
+                          SingleFactor(
+                            NumFactor(
+                             1
+                            ) [NumFactor]
+                          ) [SingleFactor]
+                        ) [SingleTerm]
+                      ) [NonternaryExpr]
+                    ) [NTExpr]
+                  ) [AssignAction]
+                ) [DesignatorStatement]
+              ) [DesignatorStmt]
+            ) [MultipleStatementList]
+            DesignatorStmt(
+              DesignatorStatement(
+                IdentDesignator(
+                 promenljivaFunkcije
+                ) [IdentDesignator]
+                AssignAction(
+                  AssignOp(
+                  ) [AssignOp]
+                  NTExpr(
+                    NonternaryExpr(
+                      SingleTerm(
+                        NoSign(
+                        ) [NoSign]
+                        SingleFactor(
+                          NumFactor(
+                           2
+                          ) [NumFactor]
+                        ) [SingleFactor]
+                      ) [SingleTerm]
+                    ) [NonternaryExpr]
+                  ) [NTExpr]
+                ) [AssignAction]
+              ) [DesignatorStatement]
+            ) [DesignatorStmt]
+          ) [MultipleStatementList]
+          DesignatorStmt(
+            DesignatorStatement(
+              IdentDesignator(
+               a
+              ) [IdentDesignator]
+              AssignAction(
+                AssignOp(
+                ) [AssignOp]
+                NTExpr(
+                  NonternaryExpr(
+                    SingleTerm(
+                      NoSign(
+                      ) [NoSign]
+                      SingleFactor(
+                        NumFactor(
+                         3
+                        ) [NumFactor]
+                      ) [SingleFactor]
+                    ) [SingleTerm]
+                  ) [NonternaryExpr]
+                ) [NTExpr]
+              ) [AssignAction]
+            ) [DesignatorStatement]
+          ) [DesignatorStmt]
+        ) [MultipleStatementList]
+      ) [MethodDecl]
+    ) [MethodList]
+    MethodDecl(
+      VoidReturn(
+      ) [VoidReturn]
+      MethodName(
+       main
+      ) [MethodName]
+      NoFormPars(
+      ) [NoFormPars]
+      NoClassVariables(
+      ) [NoClassVariables]
+      MultipleStatementList(
+        EmptyStatementList(
+        ) [EmptyStatementList]
+        DesignatorStmt(
+          DesignatorStatement(
+            IdentDesignator(
+             promenljiva
+            ) [IdentDesignator]
+            AssignAction(
+              AssignOp(
+              ) [AssignOp]
+              NTExpr(
+                NonternaryExpr(
+                  SingleTerm(
+                    NoSign(
+                    ) [NoSign]
+                    SingleFactor(
+                      DesignatorFact(
+                        IdentDesignator(
+                         konstanta
+                        ) [IdentDesignator]
+                        DesignatorFactor(
+                        ) [DesignatorFactor]
+                      ) [DesignatorFact]
+                    ) [SingleFactor]
+                  ) [SingleTerm]
+                ) [NonternaryExpr]
+              ) [NTExpr]
+            ) [AssignAction]
+          ) [DesignatorStatement]
+        ) [DesignatorStmt]
+      ) [MultipleStatementList]
+    ) [MethodDecl]
+  ) [MethodList]
+) [Program]
+INFO  20:28:16,080 - ===================================
+INFO  20:28:16,083 - Preponzato je koriscenje formalnog parametra this metode f na liniji 11
+INFO  20:28:16,083 - Preponzato je koriscenje formalnog parametra parametar metode funkcija na liniji 21
+INFO  20:28:16,083 - Prepoznato je koriscenje lokalne promenljive promenljivaFunkcije na liniji 22
+INFO  20:28:16,083 - Preponzato je koriscenje formalnog parametra a metode funkcija na liniji 23
+INFO  20:28:16,083 - Prepoznato je koriscenje globalne promenljive promenljiva na liniji 26
+INFO  20:28:16,083 - Prepoznato je koriscenje simbolicke konstante konstanta na liniji 26
+INFO  20:28:16,083 - ===================================
+INFO  20:29:14,260 - Program(
+  ProgramName(
+   test_5
+  ) [ProgramName]
+  DeclarationList(
+    DeclarationList(
+      DeclarationList(
+        EmptyDecList(
+        ) [EmptyDecList]
+        ConstDeclaration(
+          ConstDecl(
+            SingleConstList(
+              Type(
+               int
+              ) [Type]
+              Constant(
+               konstanta
+                NumConstant(
+                 8
+                ) [NumConstant]
+              ) [Constant]
+            ) [SingleConstList]
+          ) [ConstDecl]
+        ) [ConstDeclaration]
+      ) [DeclarationList]
+      VarDeclaration(
+        VarDecl(
+          Type(
+           int
+          ) [Type]
+          SingleVarList(
+            SingleVariable(
+             promenljiva
+            ) [SingleVariable]
+          ) [SingleVarList]
+        ) [VarDecl]
+      ) [VarDeclaration]
+    ) [DeclarationList]
+    ClassDeclaration(
+      ClassDecl(
+        SimpleClassName(
+         A
+        ) [SimpleClassName]
+        ClassVariableList(
+          NoClassVariables(
+          ) [NoClassVariables]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              SingleVariable(
+               a
+              ) [SingleVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        ClassMethodList(
+          MethodList(
+            EmptyMethodList(
+            ) [EmptyMethodList]
+            MethodDecl(
+              VoidReturn(
+              ) [VoidReturn]
+              MethodName(
+               f
+              ) [MethodName]
+              NoFormPars(
+              ) [NoFormPars]
+              NoClassVariables(
+              ) [NoClassVariables]
+              MultipleStatementList(
+                MultipleStatementList(
+                  EmptyStatementList(
+                  ) [EmptyStatementList]
+                  DesignatorStmt(
+                    DesignatorStatement(
+                      AccessDesignator(
+                        IdentDesignator(
+                         this
+                        ) [IdentDesignator]
+                       a
+                      ) [AccessDesignator]
+                      AssignAction(
+                        AssignOp(
+                        ) [AssignOp]
+                        NTExpr(
+                          NonternaryExpr(
+                            SingleTerm(
+                              NoSign(
+                              ) [NoSign]
+                              SingleFactor(
+                                NumFactor(
+                                 1
+                                ) [NumFactor]
+                              ) [SingleFactor]
+                            ) [SingleTerm]
+                          ) [NonternaryExpr]
+                        ) [NTExpr]
+                      ) [AssignAction]
+                    ) [DesignatorStatement]
+                  ) [DesignatorStmt]
+                ) [MultipleStatementList]
+                DesignatorStmt(
+                  DesignatorStatement(
+                    IdentDesignator(
+                     a
+                    ) [IdentDesignator]
+                    AssignAction(
+                      AssignOp(
+                      ) [AssignOp]
+                      NTExpr(
+                        NonternaryExpr(
+                          SingleTerm(
+                            NoSign(
+                            ) [NoSign]
+                            SingleFactor(
+                              NumFactor(
+                               2
+                              ) [NumFactor]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                    ) [AssignAction]
+                  ) [DesignatorStatement]
+                ) [DesignatorStmt]
+              ) [MultipleStatementList]
+            ) [MethodDecl]
+          ) [MethodList]
+        ) [ClassMethodList]
+      ) [ClassDecl]
+    ) [ClassDeclaration]
+  ) [DeclarationList]
+  MethodList(
+    MethodList(
+      EmptyMethodList(
+      ) [EmptyMethodList]
+      MethodDecl(
+        VoidReturn(
+        ) [VoidReturn]
+        MethodName(
+         funkcija
+        ) [MethodName]
+        FormalParsList(
+          FormParsList(
+            FormalParsList(
+              OneFormalPar(
+                FormPar(
+                  Type(
+                   int
+                  ) [Type]
+                  SingleVariable(
+                   parametar
+                  ) [SingleVariable]
+                ) [FormPar]
+              ) [OneFormalPar]
+            ) [FormalParsList]
+            FormPar(
+              Type(
+               int
+              ) [Type]
+              SingleVariable(
+               a
+              ) [SingleVariable]
+            ) [FormPar]
+          ) [FormParsList]
+        ) [FormalParsList]
+        ClassVariableList(
+          NoClassVariables(
+          ) [NoClassVariables]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              SingleVariable(
+               promenljivaFunkcije
+              ) [SingleVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        MultipleStatementList(
+          MultipleStatementList(
+            MultipleStatementList(
+              EmptyStatementList(
+              ) [EmptyStatementList]
+              DesignatorStmt(
+                DesignatorStatement(
+                  IdentDesignator(
+                   parametar
+                  ) [IdentDesignator]
+                  AssignAction(
+                    AssignOp(
+                    ) [AssignOp]
+                    NTExpr(
+                      NonternaryExpr(
+                        SingleTerm(
+                          NoSign(
+                          ) [NoSign]
+                          SingleFactor(
+                            NumFactor(
+                             1
+                            ) [NumFactor]
+                          ) [SingleFactor]
+                        ) [SingleTerm]
+                      ) [NonternaryExpr]
+                    ) [NTExpr]
+                  ) [AssignAction]
+                ) [DesignatorStatement]
+              ) [DesignatorStmt]
+            ) [MultipleStatementList]
+            DesignatorStmt(
+              DesignatorStatement(
+                IdentDesignator(
+                 promenljivaFunkcije
+                ) [IdentDesignator]
+                AssignAction(
+                  AssignOp(
+                  ) [AssignOp]
+                  NTExpr(
+                    NonternaryExpr(
+                      SingleTerm(
+                        NoSign(
+                        ) [NoSign]
+                        SingleFactor(
+                          NumFactor(
+                           2
+                          ) [NumFactor]
+                        ) [SingleFactor]
+                      ) [SingleTerm]
+                    ) [NonternaryExpr]
+                  ) [NTExpr]
+                ) [AssignAction]
+              ) [DesignatorStatement]
+            ) [DesignatorStmt]
+          ) [MultipleStatementList]
+          DesignatorStmt(
+            DesignatorStatement(
+              IdentDesignator(
+               a
+              ) [IdentDesignator]
+              AssignAction(
+                AssignOp(
+                ) [AssignOp]
+                NTExpr(
+                  NonternaryExpr(
+                    SingleTerm(
+                      NoSign(
+                      ) [NoSign]
+                      SingleFactor(
+                        NumFactor(
+                         3
+                        ) [NumFactor]
+                      ) [SingleFactor]
+                    ) [SingleTerm]
+                  ) [NonternaryExpr]
+                ) [NTExpr]
+              ) [AssignAction]
+            ) [DesignatorStatement]
+          ) [DesignatorStmt]
+        ) [MultipleStatementList]
+      ) [MethodDecl]
+    ) [MethodList]
+    MethodDecl(
+      VoidReturn(
+      ) [VoidReturn]
+      MethodName(
+       main
+      ) [MethodName]
+      NoFormPars(
+      ) [NoFormPars]
+      NoClassVariables(
+      ) [NoClassVariables]
+      MultipleStatementList(
+        EmptyStatementList(
+        ) [EmptyStatementList]
+        DesignatorStmt(
+          DesignatorStatement(
+            IdentDesignator(
+             promenljiva
+            ) [IdentDesignator]
+            AssignAction(
+              AssignOp(
+              ) [AssignOp]
+              NTExpr(
+                NonternaryExpr(
+                  SingleTerm(
+                    NoSign(
+                    ) [NoSign]
+                    SingleFactor(
+                      DesignatorFact(
+                        IdentDesignator(
+                         konstanta
+                        ) [IdentDesignator]
+                        DesignatorFactor(
+                        ) [DesignatorFactor]
+                      ) [DesignatorFact]
+                    ) [SingleFactor]
+                  ) [SingleTerm]
+                ) [NonternaryExpr]
+              ) [NTExpr]
+            ) [AssignAction]
+          ) [DesignatorStatement]
+        ) [DesignatorStmt]
+      ) [MultipleStatementList]
+    ) [MethodDecl]
+  ) [MethodList]
+) [Program]
+INFO  20:29:14,261 - ===================================
+INFO  20:29:14,263 - Preponzato je koriscenje formalnog parametra this metode f na liniji 11
+INFO  20:29:14,263 - Prepoznato je koriscenje polja a unutrasnje klase A na liniji 12
+INFO  20:29:14,263 - Preponzato je koriscenje formalnog parametra parametar metode funkcija na liniji 22
+INFO  20:29:14,264 - Prepoznato je koriscenje lokalne promenljive promenljivaFunkcije na liniji 23
+INFO  20:29:14,264 - Preponzato je koriscenje formalnog parametra a metode funkcija na liniji 24
+INFO  20:29:14,264 - Prepoznato je koriscenje globalne promenljive promenljiva na liniji 27
+INFO  20:29:14,264 - Prepoznato je koriscenje simbolicke konstante konstanta na liniji 27
+INFO  20:29:14,264 - ===================================
+INFO  01:38:59,424 - Program(
+  ProgramName(
+   test_5
+  ) [ProgramName]
+  DeclarationList(
+    DeclarationList(
+      DeclarationList(
+        EmptyDecList(
+        ) [EmptyDecList]
+        ConstDeclaration(
+          ConstDecl(
+            SingleConstList(
+              Type(
+               int
+              ) [Type]
+              Constant(
+               konstanta
+                NumConstant(
+                 8
+                ) [NumConstant]
+              ) [Constant]
+            ) [SingleConstList]
+          ) [ConstDecl]
+        ) [ConstDeclaration]
+      ) [DeclarationList]
+      VarDeclaration(
+        VarDecl(
+          Type(
+           int
+          ) [Type]
+          SingleVarList(
+            SingleVariable(
+             promenljiva
+            ) [SingleVariable]
+          ) [SingleVarList]
+        ) [VarDecl]
+      ) [VarDeclaration]
+    ) [DeclarationList]
+    ClassDeclaration(
+      ClassDecl(
+        SimpleClassName(
+         A
+        ) [SimpleClassName]
+        ClassVariableList(
+          NoClassVariables(
+          ) [NoClassVariables]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              SingleVariable(
+               a
+              ) [SingleVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        ClassMethodList(
+          MethodList(
+            EmptyMethodList(
+            ) [EmptyMethodList]
+            MethodDecl(
+              VoidReturn(
+              ) [VoidReturn]
+              MethodName(
+               f
+              ) [MethodName]
+              NoFormPars(
+              ) [NoFormPars]
+              NoClassVariables(
+              ) [NoClassVariables]
+              MultipleStatementList(
+                MultipleStatementList(
+                  EmptyStatementList(
+                  ) [EmptyStatementList]
+                  DesignatorStmt(
+                    DesignatorStatement(
+                      AccessDesignator(
+                        IdentDesignator(
+                         this
+                        ) [IdentDesignator]
+                       a
+                      ) [AccessDesignator]
+                      AssignAction(
+                        AssignOp(
+                        ) [AssignOp]
+                        NTExpr(
+                          NonternaryExpr(
+                            SingleTerm(
+                              SingleFactor(
+                                NumFactor(
+                                 1
+                                ) [NumFactor]
+                              ) [SingleFactor]
+                            ) [SingleTerm]
+                          ) [NonternaryExpr]
+                        ) [NTExpr]
+                      ) [AssignAction]
+                    ) [DesignatorStatement]
+                  ) [DesignatorStmt]
+                ) [MultipleStatementList]
+                DesignatorStmt(
+                  DesignatorStatement(
+                    IdentDesignator(
+                     a
+                    ) [IdentDesignator]
+                    AssignAction(
+                      AssignOp(
+                      ) [AssignOp]
+                      NTExpr(
+                        NonternaryExpr(
+                          SingleTerm(
+                            SingleFactor(
+                              NumFactor(
+                               2
+                              ) [NumFactor]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [NTExpr]
+                    ) [AssignAction]
+                  ) [DesignatorStatement]
+                ) [DesignatorStmt]
+              ) [MultipleStatementList]
+            ) [MethodDecl]
+          ) [MethodList]
+        ) [ClassMethodList]
+      ) [ClassDecl]
+    ) [ClassDeclaration]
+  ) [DeclarationList]
+  MethodList(
+    MethodList(
+      EmptyMethodList(
+      ) [EmptyMethodList]
+      MethodDecl(
+        VoidReturn(
+        ) [VoidReturn]
+        MethodName(
+         funkcija
+        ) [MethodName]
+        FormalParsList(
+          FormParsList(
+            FormalParsList(
+              OneFormalPar(
+                FormPar(
+                  Type(
+                   int
+                  ) [Type]
+                  SingleVariable(
+                   parametar
+                  ) [SingleVariable]
+                ) [FormPar]
+              ) [OneFormalPar]
+            ) [FormalParsList]
+            FormPar(
+              Type(
+               int
+              ) [Type]
+              SingleVariable(
+               a
+              ) [SingleVariable]
+            ) [FormPar]
+          ) [FormParsList]
+        ) [FormalParsList]
+        ClassVariableList(
+          NoClassVariables(
+          ) [NoClassVariables]
+          VarDecl(
+            Type(
+             int
+            ) [Type]
+            SingleVarList(
+              SingleVariable(
+               promenljivaFunkcije
+              ) [SingleVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        MultipleStatementList(
+          MultipleStatementList(
+            MultipleStatementList(
+              EmptyStatementList(
+              ) [EmptyStatementList]
+              DesignatorStmt(
+                DesignatorStatement(
+                  IdentDesignator(
+                   parametar
+                  ) [IdentDesignator]
+                  AssignAction(
+                    AssignOp(
+                    ) [AssignOp]
+                    NTExpr(
+                      NonternaryExpr(
+                        SingleTerm(
+                          SingleFactor(
+                            NumFactor(
+                             1
+                            ) [NumFactor]
+                          ) [SingleFactor]
+                        ) [SingleTerm]
+                      ) [NonternaryExpr]
+                    ) [NTExpr]
+                  ) [AssignAction]
+                ) [DesignatorStatement]
+              ) [DesignatorStmt]
+            ) [MultipleStatementList]
+            DesignatorStmt(
+              DesignatorStatement(
+                IdentDesignator(
+                 promenljivaFunkcije
+                ) [IdentDesignator]
+                AssignAction(
+                  AssignOp(
+                  ) [AssignOp]
+                  NTExpr(
+                    NonternaryExpr(
+                      SingleTerm(
+                        SingleFactor(
+                          NumFactor(
+                           2
+                          ) [NumFactor]
+                        ) [SingleFactor]
+                      ) [SingleTerm]
+                    ) [NonternaryExpr]
+                  ) [NTExpr]
+                ) [AssignAction]
+              ) [DesignatorStatement]
+            ) [DesignatorStmt]
+          ) [MultipleStatementList]
+          DesignatorStmt(
+            DesignatorStatement(
+              IdentDesignator(
+               a
+              ) [IdentDesignator]
+              AssignAction(
+                AssignOp(
+                ) [AssignOp]
+                NTExpr(
+                  NonternaryExpr(
+                    SingleTerm(
+                      SingleFactor(
+                        NumFactor(
+                         3
+                        ) [NumFactor]
+                      ) [SingleFactor]
+                    ) [SingleTerm]
+                  ) [NonternaryExpr]
+                ) [NTExpr]
+              ) [AssignAction]
+            ) [DesignatorStatement]
+          ) [DesignatorStmt]
+        ) [MultipleStatementList]
+      ) [MethodDecl]
+    ) [MethodList]
+    MethodDecl(
+      VoidReturn(
+      ) [VoidReturn]
+      MethodName(
+       main
+      ) [MethodName]
+      NoFormPars(
+      ) [NoFormPars]
+      NoClassVariables(
+      ) [NoClassVariables]
+      MultipleStatementList(
+        EmptyStatementList(
+        ) [EmptyStatementList]
+        DesignatorStmt(
+          DesignatorStatement(
+            IdentDesignator(
+             promenljiva
+            ) [IdentDesignator]
+            AssignAction(
+              AssignOp(
+              ) [AssignOp]
+              NTExpr(
+                NonternaryExpr(
+                  SingleTerm(
+                    SingleFactor(
+                      DesignatorFact(
+                        IdentDesignator(
+                         konstanta
+                        ) [IdentDesignator]
+                        DesignatorFactor(
+                        ) [DesignatorFactor]
+                      ) [DesignatorFact]
+                    ) [SingleFactor]
+                  ) [SingleTerm]
+                ) [NonternaryExpr]
+              ) [NTExpr]
+            ) [AssignAction]
+          ) [DesignatorStatement]
+        ) [DesignatorStmt]
+      ) [MultipleStatementList]
+    ) [MethodDecl]
+  ) [MethodList]
+) [Program]
+INFO  01:38:59,425 - ===================================
+INFO  01:38:59,428 - Preponzato je koriscenje formalnog parametra this metode f na liniji 11
+ERROR 01:38:59,428 - Ne postoji ime this.a na liniji 11
+INFO  01:38:59,428 - Prepoznato je koriscenje polja a unutrasnje klase A na liniji 12
+INFO  01:38:59,428 - Preponzato je koriscenje formalnog parametra parametar metode funkcija na liniji 22
+INFO  01:38:59,429 - Prepoznato je koriscenje lokalne promenljive promenljivaFunkcije na liniji 23
+INFO  01:38:59,429 - Preponzato je koriscenje formalnog parametra a metode funkcija na liniji 24
+INFO  01:38:59,429 - Prepoznato je koriscenje globalne promenljive promenljiva na liniji 27
+INFO  01:38:59,429 - Prepoznato je koriscenje simbolicke konstante konstanta na liniji 27
+INFO  01:38:59,429 - ===================================

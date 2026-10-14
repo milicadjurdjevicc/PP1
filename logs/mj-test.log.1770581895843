@@ -1,0 +1,10 @@
+INFO  21:17:46,784 - Compiling source file: C:\Users\milica\Desktop\ETF\PP1\projekat\workspace\MJCompiler\test\program.mj
+INFO  21:17:46,825 - #2 program
+INFO  21:17:46,825 - #48 MJProgram
+INFO  21:17:46,825 - #48 int
+INFO  21:17:46,825 - #48 x
+INFO  21:17:46,826 - #31 ;
+INFO  21:17:46,826 - #48 int
+ERROR 21:17:46,826 - 
+Sintaksna greska na liniji 2
+ERROR 21:17:46,826 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 2

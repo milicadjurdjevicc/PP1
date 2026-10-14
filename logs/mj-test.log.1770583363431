@@ -1,0 +1,4 @@
+INFO  21:37:43,248 - Compiling source file: C:\Users\milica\Desktop\ETF\PP1\projekat\workspace\MJCompiler\test\test301.mj
+ERROR 21:37:43,298 - 
+Sintaksna greska na liniji 34
+ERROR 21:37:43,298 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 34

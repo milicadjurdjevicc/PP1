@@ -1,0 +1,286 @@
+INFO  23:20:09,825 - Program(
+  ProgramName(
+   ternary_test
+  ) [ProgramName]
+  DeclarationList(
+    EmptyDecList(
+    ) [EmptyDecList]
+    ConstDeclaration(
+      ConstDecl(
+        SingleConstList(
+          Type(
+           bool
+          ) [Type]
+          Constant(
+           tr
+            BoolConstant(
+             true
+            ) [BoolConstant]
+          ) [Constant]
+        ) [SingleConstList]
+      ) [ConstDecl]
+    ) [ConstDeclaration]
+  ) [DeclarationList]
+  MethodList(
+    EmptyMethodList(
+    ) [EmptyMethodList]
+    MethodDecl(
+      VoidReturn(
+      ) [VoidReturn]
+      MethodName(
+       main
+      ) [MethodName]
+      NoFormPars(
+      ) [NoFormPars]
+      ClassVariableList(
+        ClassVariableList(
+          NoClassVariables(
+          ) [NoClassVariables]
+          VarDecl(
+            Type(
+             bool
+            ) [Type]
+            SingleVarList(
+              SingleVariable(
+               cond
+              ) [SingleVariable]
+            ) [SingleVarList]
+          ) [VarDecl]
+        ) [ClassVariableList]
+        VarDecl(
+          Type(
+           int
+          ) [Type]
+          SingleVarList(
+            SingleVariable(
+             x
+            ) [SingleVariable]
+          ) [SingleVarList]
+        ) [VarDecl]
+      ) [ClassVariableList]
+      MultipleStatementList(
+        MultipleStatementList(
+          MultipleStatementList(
+            EmptyStatementList(
+            ) [EmptyStatementList]
+            DesignatorStmt(
+              AssignAction(
+                LDesignator(
+                  IdentDesignator(
+                   cond
+                  ) [IdentDesignator]
+                ) [LDesignator]
+                AssignOp(
+                ) [AssignOp]
+                NTExpr(
+                  NonternaryExpr(
+                    SingleTerm(
+                      SingleFactor(
+                        BoolFactor(
+                         true
+                        ) [BoolFactor]
+                      ) [SingleFactor]
+                    ) [SingleTerm]
+                  ) [NonternaryExpr]
+                ) [NTExpr]
+              ) [AssignAction]
+            ) [DesignatorStmt]
+          ) [MultipleStatementList]
+          DesignatorStmt(
+            AssignAction(
+              LDesignator(
+                IdentDesignator(
+                 x
+                ) [IdentDesignator]
+              ) [LDesignator]
+              AssignOp(
+              ) [AssignOp]
+              TExpr(
+                TernaryExpr(
+                  SingleCondition(
+                    MultipleTermCondition(
+                      SingleTermCondition(
+                        MultipleFactCondition(
+                          NonternaryExpr(
+                            SingleTerm(
+                              SingleFactor(
+                                DesignatorFact(
+                                  DDesignator(
+                                    IdentDesignator(
+                                     x
+                                    ) [IdentDesignator]
+                                  ) [DDesignator]
+                                ) [DesignatorFact]
+                              ) [SingleFactor]
+                            ) [SingleTerm]
+                          ) [NonternaryExpr]
+                          EqualOp(
+                          ) [EqualOp]
+                          NonternaryExpr(
+                            SingleTerm(
+                              SingleFactor(
+                                NumFactor(
+                                 10
+                                ) [NumFactor]
+                              ) [SingleFactor]
+                            ) [SingleTerm]
+                          ) [NonternaryExpr]
+                        ) [MultipleFactCondition]
+                      ) [SingleTermCondition]
+                      SimpleFactCondition(
+                        NonternaryExpr(
+                          SingleTerm(
+                            SingleFactor(
+                              ExprFactor(
+                                Lparen(
+                                ) [Lparen]
+                                TExpr(
+                                  TernaryExpr(
+                                    SingleCondition(
+                                      MultipleTermCondition(
+                                        SingleTermCondition(
+                                          MultipleFactCondition(
+                                            NonternaryExpr(
+                                              SingleTerm(
+                                                SingleFactor(
+                                                  DesignatorFact(
+                                                    DDesignator(
+                                                      IdentDesignator(
+                                                       x
+                                                      ) [IdentDesignator]
+                                                    ) [DDesignator]
+                                                  ) [DesignatorFact]
+                                                ) [SingleFactor]
+                                              ) [SingleTerm]
+                                            ) [NonternaryExpr]
+                                            EqualOp(
+                                            ) [EqualOp]
+                                            NonternaryExpr(
+                                              SingleTerm(
+                                                SingleFactor(
+                                                  NumFactor(
+                                                   10
+                                                  ) [NumFactor]
+                                                ) [SingleFactor]
+                                              ) [SingleTerm]
+                                            ) [NonternaryExpr]
+                                          ) [MultipleFactCondition]
+                                        ) [SingleTermCondition]
+                                        SimpleFactCondition(
+                                          NonternaryExpr(
+                                            SingleTerm(
+                                              SingleFactor(
+                                                DesignatorFact(
+                                                  DDesignator(
+                                                    IdentDesignator(
+                                                     cond
+                                                    ) [IdentDesignator]
+                                                  ) [DDesignator]
+                                                ) [DesignatorFact]
+                                              ) [SingleFactor]
+                                            ) [SingleTerm]
+                                          ) [NonternaryExpr]
+                                        ) [SimpleFactCondition]
+                                      ) [MultipleTermCondition]
+                                    ) [SingleCondition]
+                                    Question(
+                                    ) [Question]
+                                    NTExpr(
+                                      NonternaryExpr(
+                                        SingleTerm(
+                                          SingleFactor(
+                                            BoolFactor(
+                                             false
+                                            ) [BoolFactor]
+                                          ) [SingleFactor]
+                                        ) [SingleTerm]
+                                      ) [NonternaryExpr]
+                                    ) [NTExpr]
+                                    Colon(
+                                    ) [Colon]
+                                    NTExpr(
+                                      NonternaryExpr(
+                                        SingleTerm(
+                                          SingleFactor(
+                                            BoolFactor(
+                                             true
+                                            ) [BoolFactor]
+                                          ) [SingleFactor]
+                                        ) [SingleTerm]
+                                      ) [NonternaryExpr]
+                                    ) [NTExpr]
+                                  ) [TernaryExpr]
+                                ) [TExpr]
+                                Rparen(
+                                ) [Rparen]
+                              ) [ExprFactor]
+                            ) [SingleFactor]
+                          ) [SingleTerm]
+                        ) [NonternaryExpr]
+                      ) [SimpleFactCondition]
+                    ) [MultipleTermCondition]
+                  ) [SingleCondition]
+                  Question(
+                  ) [Question]
+                  NTExpr(
+                    NonternaryExpr(
+                      SingleTerm(
+                        SingleFactor(
+                          NumFactor(
+                           55
+                          ) [NumFactor]
+                        ) [SingleFactor]
+                      ) [SingleTerm]
+                    ) [NonternaryExpr]
+                  ) [NTExpr]
+                  Colon(
+                  ) [Colon]
+                  NTExpr(
+                    NonternaryExpr(
+                      SingleTerm(
+                        SingleFactor(
+                          NumFactor(
+                           44
+                          ) [NumFactor]
+                        ) [SingleFactor]
+                      ) [SingleTerm]
+                    ) [NonternaryExpr]
+                  ) [NTExpr]
+                ) [TernaryExpr]
+              ) [TExpr]
+            ) [AssignAction]
+          ) [DesignatorStmt]
+        ) [MultipleStatementList]
+        PrintStmt(
+          PrintStatement(
+            SinglePrintArgument(
+              NTExpr(
+                NonternaryExpr(
+                  SingleTerm(
+                    SingleFactor(
+                      DesignatorFact(
+                        DDesignator(
+                          IdentDesignator(
+                           x
+                          ) [IdentDesignator]
+                        ) [DDesignator]
+                      ) [DesignatorFact]
+                    ) [SingleFactor]
+                  ) [SingleTerm]
+                ) [NonternaryExpr]
+              ) [NTExpr]
+            ) [SinglePrintArgument]
+          ) [PrintStatement]
+        ) [PrintStmt]
+      ) [MultipleStatementList]
+    ) [MethodDecl]
+  ) [MethodList]
+) [Program]
+INFO  23:20:09,826 - ===================================
+INFO  23:20:09,829 - Prepoznato je koriscenje lokalne promenljive cond na liniji 9
+INFO  23:20:09,829 - Prepoznato je koriscenje lokalne promenljive x na liniji 10
+INFO  23:20:09,829 - Prepoznato je koriscenje lokalne promenljive x na liniji 10
+INFO  23:20:09,829 - Prepoznato je koriscenje lokalne promenljive x na liniji 10
+INFO  23:20:09,829 - Prepoznato je koriscenje lokalne promenljive cond na liniji 10
+INFO  23:20:09,829 - Prepoznato je koriscenje lokalne promenljive x na liniji 11
+INFO  23:20:09,829 - ===================================

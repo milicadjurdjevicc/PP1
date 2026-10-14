@@ -1,0 +1,28 @@
+INFO  22:42:38,648 - Compiling source file: C:\Users\milica\Desktop\ETF\PP1\projekat\workspace\MJCompiler\test\test302.mj
+INFO  22:42:38,676 - #2 program
+INFO  22:42:38,676 - #48 test302
+INFO  22:42:38,676 - #3 const
+INFO  22:42:38,676 - #48 int
+INFO  22:42:38,676 - #48 jedan
+INFO  22:42:38,676 - #21 =
+INFO  22:42:38,676 - #50 1
+INFO  22:42:38,676 - #31 ;
+INFO  22:42:38,677 - #48 int
+INFO  22:42:38,677 - #48 i
+INFO  22:42:38,677 - #31 ;
+INFO  22:42:38,677 - #48 bool
+INFO  22:42:38,679 - #48 ibool
+INFO  22:42:38,679 - #31 ;
+INFO  22:42:38,679 - #48 int
+INFO  22:42:38,679 - #48 niz
+INFO  22:42:38,679 - #35 [
+INFO  22:42:38,679 - #36 ]
+INFO  22:42:38,680 - #31 ;
+INFO  22:42:38,680 - #33 {
+INFO  22:42:38,680 - #48 int
+INFO  22:42:38,682 - #48 sum
+INFO  22:42:38,682 - #37 (
+INFO  22:42:38,682 - #48 int
+ERROR 22:42:38,682 - 
+Sintaksna greska na liniji 13
+ERROR 22:42:38,682 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 13

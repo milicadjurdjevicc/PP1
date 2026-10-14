@@ -1,0 +1,42 @@
+program for_test
+int A;
+
+{
+
+	int sum (int a, int b){
+		return a+b;
+	}
+	
+	void printChar(char c){
+		print(c);
+		return;
+	}
+	
+	void printA(){
+		print(A);
+		return;
+	}
+	
+	void rekurzija(int x){
+		if (x==0) return;
+		print(x);
+		print(eol);
+		rekurzija(x-1);
+	}
+
+	void main()int x;int i; 
+	{	
+		read(A);
+		read(x);
+		read(i);
+		
+		printA();
+		print(sum(x, i));
+		printChar('b');
+		
+		print(eol);
+		
+		rekurzija(5);
+
+	}
+}

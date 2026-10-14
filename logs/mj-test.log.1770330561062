@@ -1,0 +1,14 @@
+INFO  23:28:49,752 - Compiling source file: C:\Users\milica\Desktop\ETF\PP1\projekat\workspace\MJCompiler\test\program.mj
+INFO  23:28:49,764 - #2 program
+INFO  23:28:49,765 - #15 MJProgram
+INFO  23:28:49,765 - #15 int
+INFO  23:28:49,765 - #15 x
+INFO  23:28:49,766 - #6 ;
+INFO  23:28:49,766 - #15 int
+INFO  23:28:49,766 - #15 y
+INFO  23:28:49,767 - #6 ;
+INFO  23:28:49,767 - #4 {
+INFO  23:28:49,767 - #13 void
+ERROR 23:28:49,767 - 
+Sintaksna greska na liniji 4
+ERROR 23:28:49,767 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 4

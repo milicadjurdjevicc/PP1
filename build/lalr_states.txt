@@ -1,0 +1,3102 @@
+Opening files...
+Parsing specification from standard input...
+Checking specification...
+------- ast extension v0.8 summary -------
+  Generated 42 base classes
+  Generated 112 derived classes
+  Generated 43 record classes
+  Generated interface SyntaxNode
+  Generated interface Visitor
+  Generated adapter class VisitorAdaptor
+-----------------------------------------------
+Building parse tables...
+  Computing non-terminal nullability...
+  Computing first sets...
+  Building state machine...
+  Filling in tables...
+  Checking for non-reduced productions...
+Writing parser...
+===== Viable Prefix Recognizer =====
+START lalr_state [0]: {
+  [Program ::= (*) PROG ProgramName DeclList LBRACE MethodDeclList RBRACE , {EOF }]
+  [$START ::= (*) Program EOF , {EOF }]
+}
+transition on PROG to state [2]
+transition on Program to state [1]
+
+-------------------
+lalr_state [1]: {
+  [$START ::= Program (*) EOF , {EOF }]
+}
+transition on EOF to state [263]
+
+-------------------
+lalr_state [2]: {
+  [ProgramName ::= (*) IDENT , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [Program ::= PROG (*) ProgramName DeclList LBRACE MethodDeclList RBRACE , {EOF }]
+}
+transition on IDENT to state [4]
+transition on ProgramName to state [3]
+
+-------------------
+lalr_state [3]: {
+  [Program ::= PROG ProgramName (*) DeclList LBRACE MethodDeclList RBRACE , {EOF }]
+  [DeclList ::= (*) , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [DeclList ::= (*) DeclList Declaration , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+transition on DeclList to state [5]
+
+-------------------
+lalr_state [4]: {
+  [ProgramName ::= IDENT (*) , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [5]: {
+  [Declaration ::= (*) ConstDecl , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [ConstDecl ::= (*) ConstList SEMI , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [ClassName ::= (*) CLASS IDENT EXTENDS Type , {LBRACE }]
+  [DeclList ::= DeclList (*) Declaration , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [Declaration ::= (*) EnumDecl , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [ClassDecl ::= (*) ClassName LBRACE ClassFlds ClassMethods RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [Program ::= PROG ProgramName DeclList (*) LBRACE MethodDeclList RBRACE , {EOF }]
+  [Declaration ::= (*) VarDecl , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [Type ::= (*) IDENT , {IDENT }]
+  [ConstList ::= (*) ConstList COMMA Constant , {SEMI COMMA }]
+  [AbstractClassDecl ::= (*) AbstractClassName LBRACE ClassFlds AbstractClassMethods RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [Declaration ::= (*) AbstractClassDecl , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [ClassName ::= (*) CLASS IDENT , {LBRACE }]
+  [Declaration ::= (*) ClassDecl , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [ConstList ::= (*) CONST Type Constant , {SEMI COMMA }]
+  [VarDecl ::= (*) Type VarList SEMI , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [EnumDecl ::= (*) ENUM EnumName LBRACE EnumConstList RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [AbstractClassName ::= (*) ABSTRACT ClassName , {LBRACE }]
+}
+transition on CLASS to state [21]
+transition on CONST to state [20]
+transition on ConstDecl to state [19]
+transition on EnumDecl to state [18]
+transition on AbstractClassDecl to state [17]
+transition on ClassName to state [16]
+transition on ConstList to state [15]
+transition on VarDecl to state [14]
+transition on ClassDecl to state [13]
+transition on Declaration to state [12]
+transition on AbstractClassName to state [11]
+transition on IDENT to state [10]
+transition on ABSTRACT to state [9]
+transition on LBRACE to state [8]
+transition on Type to state [7]
+transition on ENUM to state [6]
+
+-------------------
+lalr_state [6]: {
+  [EnumName ::= (*) IDENT , {LBRACE }]
+  [EnumDecl ::= ENUM (*) EnumName LBRACE EnumConstList RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+transition on IDENT to state [253]
+transition on EnumName to state [252]
+
+-------------------
+lalr_state [7]: {
+  [VarList ::= (*) Variable , {SEMI COMMA }]
+  [Variable ::= (*) IDENT LBRACK RBRACK , {SEMI COMMA }]
+  [VarList ::= (*) VarList COMMA Variable , {SEMI COMMA }]
+  [Variable ::= (*) IDENT , {SEMI COMMA }]
+  [VarDecl ::= Type (*) VarList SEMI , {CONST ENUM CLASS ABSTRACT LBRACE RBRACE IDENT }]
+}
+transition on VarList to state [248]
+transition on IDENT to state [217]
+transition on Variable to state [247]
+
+-------------------
+lalr_state [8]: {
+  [MethodDeclList ::= (*) MethodDeclList MethodDecl , {VOID RBRACE IDENT }]
+  [Program ::= PROG ProgramName DeclList LBRACE (*) MethodDeclList RBRACE , {EOF }]
+  [MethodDeclList ::= (*) , {VOID RBRACE IDENT }]
+}
+transition on MethodDeclList to state [245]
+
+-------------------
+lalr_state [9]: {
+  [ClassName ::= (*) CLASS IDENT EXTENDS Type , {LBRACE }]
+  [ClassName ::= (*) CLASS IDENT , {LBRACE }]
+  [AbstractClassName ::= ABSTRACT (*) ClassName , {LBRACE }]
+}
+transition on CLASS to state [21]
+transition on ClassName to state [244]
+
+-------------------
+lalr_state [10]: {
+  [Type ::= IDENT (*) , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACE LBRACK RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL IDENT }]
+}
+
+-------------------
+lalr_state [11]: {
+  [AbstractClassDecl ::= AbstractClassName (*) LBRACE ClassFlds AbstractClassMethods RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+transition on LBRACE to state [223]
+
+-------------------
+lalr_state [12]: {
+  [DeclList ::= DeclList Declaration (*) , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [13]: {
+  [Declaration ::= ClassDecl (*) , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [14]: {
+  [Declaration ::= VarDecl (*) , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [15]: {
+  [ConstDecl ::= ConstList (*) SEMI , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [ConstList ::= ConstList (*) COMMA Constant , {SEMI COMMA }]
+}
+transition on SEMI to state [221]
+transition on COMMA to state [220]
+
+-------------------
+lalr_state [16]: {
+  [ClassDecl ::= ClassName (*) LBRACE ClassFlds ClassMethods RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+transition on LBRACE to state [33]
+
+-------------------
+lalr_state [17]: {
+  [Declaration ::= AbstractClassDecl (*) , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [18]: {
+  [Declaration ::= EnumDecl (*) , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [19]: {
+  [Declaration ::= ConstDecl (*) , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [20]: {
+  [ConstList ::= CONST (*) Type Constant , {SEMI COMMA }]
+  [Type ::= (*) IDENT , {IDENT }]
+}
+transition on IDENT to state [10]
+transition on Type to state [25]
+
+-------------------
+lalr_state [21]: {
+  [ClassName ::= CLASS (*) IDENT , {LBRACE }]
+  [ClassName ::= CLASS (*) IDENT EXTENDS Type , {LBRACE }]
+}
+transition on IDENT to state [22]
+
+-------------------
+lalr_state [22]: {
+  [ClassName ::= CLASS IDENT (*) , {LBRACE }]
+  [ClassName ::= CLASS IDENT (*) EXTENDS Type , {LBRACE }]
+}
+transition on EXTENDS to state [23]
+
+-------------------
+lalr_state [23]: {
+  [ClassName ::= CLASS IDENT EXTENDS (*) Type , {LBRACE }]
+  [Type ::= (*) IDENT , {LBRACE }]
+}
+transition on IDENT to state [10]
+transition on Type to state [24]
+
+-------------------
+lalr_state [24]: {
+  [ClassName ::= CLASS IDENT EXTENDS Type (*) , {LBRACE }]
+}
+
+-------------------
+lalr_state [25]: {
+  [Constant ::= (*) IDENT ASSIGN TypeConstant , {SEMI COMMA }]
+  [ConstList ::= CONST Type (*) Constant , {SEMI COMMA }]
+}
+transition on IDENT to state [27]
+transition on Constant to state [26]
+
+-------------------
+lalr_state [26]: {
+  [ConstList ::= CONST Type Constant (*) , {SEMI COMMA }]
+}
+
+-------------------
+lalr_state [27]: {
+  [Constant ::= IDENT (*) ASSIGN TypeConstant , {SEMI COMMA }]
+}
+transition on ASSIGN to state [28]
+
+-------------------
+lalr_state [28]: {
+  [Constant ::= IDENT ASSIGN (*) TypeConstant , {SEMI COMMA }]
+  [TypeConstant ::= (*) BoolConstant , {SEMI COMMA }]
+  [TypeConstant ::= (*) CharConstant , {SEMI COMMA }]
+  [TypeConstant ::= (*) NumConstant , {SEMI COMMA }]
+}
+transition on TypeConstant to state [32]
+transition on BoolConstant to state [31]
+transition on CharConstant to state [30]
+transition on NumConstant to state [29]
+
+-------------------
+lalr_state [29]: {
+  [TypeConstant ::= NumConstant (*) , {SEMI COMMA }]
+}
+
+-------------------
+lalr_state [30]: {
+  [TypeConstant ::= CharConstant (*) , {SEMI COMMA }]
+}
+
+-------------------
+lalr_state [31]: {
+  [TypeConstant ::= BoolConstant (*) , {SEMI COMMA }]
+}
+
+-------------------
+lalr_state [32]: {
+  [Constant ::= IDENT ASSIGN TypeConstant (*) , {SEMI COMMA }]
+}
+
+-------------------
+lalr_state [33]: {
+  [ClassFlds ::= (*) ClassVars , {LBRACE RBRACE }]
+  [ClassVars ::= (*) , {LBRACE RBRACE IDENT }]
+  [ClassDecl ::= ClassName LBRACE (*) ClassFlds ClassMethods RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [ClassVars ::= (*) ClassVars VarDecl , {LBRACE RBRACE IDENT }]
+}
+transition on ClassVars to state [35]
+transition on ClassFlds to state [34]
+
+-------------------
+lalr_state [34]: {
+  [ClassMethods ::= (*) , {RBRACE }]
+  [ClassDecl ::= ClassName LBRACE ClassFlds (*) ClassMethods RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [ClassMethods ::= (*) LBRACE MethodDeclList RBRACE , {RBRACE }]
+}
+transition on ClassMethods to state [38]
+transition on LBRACE to state [37]
+
+-------------------
+lalr_state [35]: {
+  [ClassFlds ::= ClassVars (*) , {LBRACE RBRACE }]
+  [VarDecl ::= (*) Type VarList SEMI , {LBRACE RBRACE IDENT }]
+  [Type ::= (*) IDENT , {IDENT }]
+  [ClassVars ::= ClassVars (*) VarDecl , {LBRACE RBRACE IDENT }]
+}
+transition on IDENT to state [10]
+transition on VarDecl to state [36]
+transition on Type to state [7]
+
+-------------------
+lalr_state [36]: {
+  [ClassVars ::= ClassVars VarDecl (*) , {LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [37]: {
+  [MethodDeclList ::= (*) MethodDeclList MethodDecl , {VOID RBRACE IDENT }]
+  [ClassMethods ::= LBRACE (*) MethodDeclList RBRACE , {RBRACE }]
+  [MethodDeclList ::= (*) , {VOID RBRACE IDENT }]
+}
+transition on MethodDeclList to state [40]
+
+-------------------
+lalr_state [38]: {
+  [ClassDecl ::= ClassName LBRACE ClassFlds ClassMethods (*) RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+transition on RBRACE to state [39]
+
+-------------------
+lalr_state [39]: {
+  [ClassDecl ::= ClassName LBRACE ClassFlds ClassMethods RBRACE (*) , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [40]: {
+  [MethodDeclList ::= MethodDeclList (*) MethodDecl , {VOID RBRACE IDENT }]
+  [MethodDecl ::= (*) ReturnType MethodName LPAREN FormPars RPAREN ClassVars LBRACE StatementList RBRACE , {VOID RBRACE IDENT }]
+  [ReturnType ::= (*) Type , {IDENT }]
+  [ClassMethods ::= LBRACE MethodDeclList (*) RBRACE , {RBRACE }]
+  [Type ::= (*) IDENT , {IDENT }]
+  [ReturnType ::= (*) VOID , {IDENT }]
+}
+transition on ReturnType to state [45]
+transition on VOID to state [44]
+transition on MethodDecl to state [43]
+transition on IDENT to state [10]
+transition on RBRACE to state [42]
+transition on Type to state [41]
+
+-------------------
+lalr_state [41]: {
+  [ReturnType ::= Type (*) , {IDENT }]
+}
+
+-------------------
+lalr_state [42]: {
+  [ClassMethods ::= LBRACE MethodDeclList RBRACE (*) , {RBRACE }]
+}
+
+-------------------
+lalr_state [43]: {
+  [MethodDeclList ::= MethodDeclList MethodDecl (*) , {VOID RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [44]: {
+  [ReturnType ::= VOID (*) , {IDENT }]
+}
+
+-------------------
+lalr_state [45]: {
+  [MethodName ::= (*) IDENT , {LPAREN }]
+  [MethodDecl ::= ReturnType (*) MethodName LPAREN FormPars RPAREN ClassVars LBRACE StatementList RBRACE , {ABSTRACT VOID RBRACE IDENT }]
+}
+transition on MethodName to state [47]
+transition on IDENT to state [46]
+
+-------------------
+lalr_state [46]: {
+  [MethodName ::= IDENT (*) , {LPAREN }]
+}
+
+-------------------
+lalr_state [47]: {
+  [MethodDecl ::= ReturnType MethodName (*) LPAREN FormPars RPAREN ClassVars LBRACE StatementList RBRACE , {ABSTRACT VOID RBRACE IDENT }]
+}
+transition on LPAREN to state [48]
+
+-------------------
+lalr_state [48]: {
+  [MethodDecl ::= ReturnType MethodName LPAREN (*) FormPars RPAREN ClassVars LBRACE StatementList RBRACE , {ABSTRACT VOID RBRACE IDENT }]
+  [FormPar ::= (*) Type Variable , {COMMA RPAREN }]
+  [FormPars ::= (*) , {RPAREN }]
+  [FormalPars ::= (*) FormPar , {COMMA RPAREN }]
+  [FormPars ::= (*) FormalPars , {RPAREN }]
+  [Type ::= (*) IDENT , {IDENT }]
+  [FormalPars ::= (*) FormalPars COMMA FormPar , {COMMA RPAREN }]
+}
+transition on FormalPars to state [52]
+transition on FormPar to state [51]
+transition on IDENT to state [10]
+transition on FormPars to state [50]
+transition on Type to state [49]
+
+-------------------
+lalr_state [49]: {
+  [FormPar ::= Type (*) Variable , {COMMA RPAREN }]
+  [Variable ::= (*) IDENT LBRACK RBRACK , {COMMA RPAREN }]
+  [Variable ::= (*) IDENT , {COMMA RPAREN }]
+}
+transition on IDENT to state [217]
+transition on Variable to state [216]
+
+-------------------
+lalr_state [50]: {
+  [MethodDecl ::= ReturnType MethodName LPAREN FormPars (*) RPAREN ClassVars LBRACE StatementList RBRACE , {ABSTRACT VOID RBRACE IDENT }]
+}
+transition on RPAREN to state [55]
+
+-------------------
+lalr_state [51]: {
+  [FormalPars ::= FormPar (*) , {COMMA RPAREN }]
+}
+
+-------------------
+lalr_state [52]: {
+  [FormPars ::= FormalPars (*) , {RPAREN }]
+  [FormalPars ::= FormalPars (*) COMMA FormPar , {COMMA RPAREN }]
+}
+transition on COMMA to state [53]
+
+-------------------
+lalr_state [53]: {
+  [FormPar ::= (*) Type Variable , {COMMA RPAREN }]
+  [FormalPars ::= FormalPars COMMA (*) FormPar , {COMMA RPAREN }]
+  [Type ::= (*) IDENT , {IDENT }]
+}
+transition on FormPar to state [54]
+transition on IDENT to state [10]
+transition on Type to state [49]
+
+-------------------
+lalr_state [54]: {
+  [FormalPars ::= FormalPars COMMA FormPar (*) , {COMMA RPAREN }]
+}
+
+-------------------
+lalr_state [55]: {
+  [ClassVars ::= (*) , {LBRACE IDENT }]
+  [ClassVars ::= (*) ClassVars VarDecl , {LBRACE IDENT }]
+  [MethodDecl ::= ReturnType MethodName LPAREN FormPars RPAREN (*) ClassVars LBRACE StatementList RBRACE , {ABSTRACT VOID RBRACE IDENT }]
+}
+transition on ClassVars to state [56]
+
+-------------------
+lalr_state [56]: {
+  [VarDecl ::= (*) Type VarList SEMI , {LBRACE IDENT }]
+  [Type ::= (*) IDENT , {IDENT }]
+  [MethodDecl ::= ReturnType MethodName LPAREN FormPars RPAREN ClassVars (*) LBRACE StatementList RBRACE , {ABSTRACT VOID RBRACE IDENT }]
+  [ClassVars ::= ClassVars (*) VarDecl , {LBRACE IDENT }]
+}
+transition on IDENT to state [10]
+transition on VarDecl to state [36]
+transition on Type to state [7]
+transition on LBRACE to state [57]
+
+-------------------
+lalr_state [57]: {
+  [StatementList ::= (*) , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [StatementList ::= (*) StatementList Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [MethodDecl ::= ReturnType MethodName LPAREN FormPars RPAREN ClassVars LBRACE (*) StatementList RBRACE , {ABSTRACT VOID RBRACE IDENT }]
+}
+transition on StatementList to state [58]
+
+-------------------
+lalr_state [58]: {
+  [IfStart ::= (*) IF , {LPAREN }]
+  [StatementList ::= StatementList (*) Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) SwitchStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [ReturnStatement ::= (*) RETURN SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [ForStatement ::= (*) ForStart Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [IfStatement ::= (*) OnlyIfStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ContinueStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator DOT LENGTH , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [MethodDecl ::= ReturnType MethodName LPAREN FormPars RPAREN ClassVars LBRACE StatementList (*) RBRACE , {ABSTRACT VOID RBRACE IDENT }]
+  [LDesignator ::= (*) Designator , {ASSIGN INCREMENT DECREMENT }]
+  [Statement ::= (*) ForStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) LDesignator AssignOp Expr , {SEMI }]
+  [ForStart ::= (*) FOR LPAREN ForInitializer SEMI ForCondition SEMI ForAction RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+  [IfStatement ::= (*) IfElseStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ReturnStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [DDesignator ::= (*) Designator , {LPAREN }]
+  [OnlyIfStatement ::= (*) IfStart LPAREN Condition EndCondition Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) LBRACE StatementList RBRACE , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) DesignatorStatement SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) DDesignator StartParams ActPars RPAREN , {SEMI }]
+  [SwitchStatement ::= (*) SwitchStart LBRACE CaseStatementList RBRACE , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [IfElseStatement ::= (*) IfStart LPAREN Condition EndCondition Statement ElseStart Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ReadStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [ReadStatement ::= (*) READ LPAREN LDesignator RPAREN SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [BreakStatement ::= (*) BREAK SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) IfStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) LDesignator INCREMENT , {SEMI }]
+  [SwitchStart ::= (*) SWITCH LPAREN Expr RPAREN , {LBRACE }]
+  [Statement ::= (*) PrintStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [ReturnStatement ::= (*) RETURN Expr SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [PrintStatement ::= (*) PRINT LPAREN PrintArgument RPAREN SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [ContinueStatement ::= (*) CONTINUE SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) BreakStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator DOT IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [DesignatorStatement ::= (*) LDesignator DECREMENT , {SEMI }]
+}
+transition on BreakStatement to state [87]
+transition on FOR to state [86]
+transition on ReadStatement to state [85]
+transition on ForStart to state [84]
+transition on Statement to state [83]
+transition on PRINT to state [82]
+transition on BREAK to state [81]
+transition on ContinueStatement to state [80]
+transition on SwitchStatement to state [79]
+transition on DDesignator to state [78]
+transition on LBRACE to state [77]
+transition on ForStatement to state [76]
+transition on LDesignator to state [75]
+transition on IF to state [74]
+transition on IfElseStatement to state [73]
+transition on SWITCH to state [72]
+transition on IfStatement to state [71]
+transition on RETURN to state [70]
+transition on IfStart to state [69]
+transition on PrintStatement to state [68]
+transition on ReturnStatement to state [67]
+transition on DesignatorStatement to state [66]
+transition on RBRACE to state [65]
+transition on SwitchStart to state [64]
+transition on IDENT to state [63]
+transition on CONTINUE to state [62]
+transition on READ to state [61]
+transition on Designator to state [60]
+transition on OnlyIfStatement to state [59]
+
+-------------------
+lalr_state [59]: {
+  [IfStatement ::= OnlyIfStatement (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [60]: {
+  [Designator ::= Designator (*) LBRACK Expr RBRACK , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [DDesignator ::= Designator (*) , {LPAREN }]
+  [Designator ::= Designator (*) DOT LENGTH , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [LDesignator ::= Designator (*) , {ASSIGN INCREMENT DECREMENT }]
+  [Designator ::= Designator (*) DOT IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+}
+transition on DOT to state [161]
+transition on LBRACK to state [160]
+
+-------------------
+lalr_state [61]: {
+  [ReadStatement ::= READ (*) LPAREN LDesignator RPAREN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on LPAREN to state [211]
+
+-------------------
+lalr_state [62]: {
+  [ContinueStatement ::= CONTINUE (*) SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on SEMI to state [210]
+
+-------------------
+lalr_state [63]: {
+  [Designator ::= IDENT (*) , {ASSIGN OR AND MINUS PLUS MUL DIV MOD INCREMENT DECREMENT SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+
+-------------------
+lalr_state [64]: {
+  [SwitchStatement ::= SwitchStart (*) LBRACE CaseStatementList RBRACE , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on LBRACE to state [200]
+
+-------------------
+lalr_state [65]: {
+  [MethodDecl ::= ReturnType MethodName LPAREN FormPars RPAREN ClassVars LBRACE StatementList RBRACE (*) , {ABSTRACT VOID RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [66]: {
+  [Statement ::= DesignatorStatement (*) SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on SEMI to state [199]
+
+-------------------
+lalr_state [67]: {
+  [Statement ::= ReturnStatement (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [68]: {
+  [Statement ::= PrintStatement (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [69]: {
+  [OnlyIfStatement ::= IfStart (*) LPAREN Condition EndCondition Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [IfElseStatement ::= IfStart (*) LPAREN Condition EndCondition Statement ElseStart Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on LPAREN to state [191]
+
+-------------------
+lalr_state [70]: {
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND QUESTION }]
+  [Expr ::= (*) TernaryExpr , {SEMI }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [ReturnStatement ::= RETURN (*) SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [CondTerm ::= (*) CondFact , {OR AND QUESTION }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Expr ::= (*) NonternaryExpr , {SEMI }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD SEMI LPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND QUESTION }]
+  [TernaryExpr ::= (*) Condition Question Expr Colon Expr , {SEMI }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD SEMI QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [ReturnStatement ::= RETURN (*) Expr SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on CharConstant to state [108]
+transition on Condition to state [122]
+transition on Term to state [106]
+transition on CondTerm to state [105]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on MINUS to state [102]
+transition on NumConstant to state [101]
+transition on AddExpr to state [100]
+transition on DDesignator to state [98]
+transition on LPAREN to state [97]
+transition on Expr to state [189]
+transition on BoolConstant to state [96]
+transition on CondFact to state [95]
+transition on NonternaryExpr to state [120]
+transition on TernaryExpr to state [119]
+transition on SEMI to state [188]
+transition on IDENT to state [63]
+transition on Factor to state [93]
+transition on Designator to state [92]
+
+-------------------
+lalr_state [71]: {
+  [Statement ::= IfStatement (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [72]: {
+  [SwitchStart ::= SWITCH (*) LPAREN Expr RPAREN , {LBRACE }]
+}
+transition on LPAREN to state [185]
+
+-------------------
+lalr_state [73]: {
+  [IfStatement ::= IfElseStatement (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [74]: {
+  [IfStart ::= IF (*) , {LPAREN }]
+}
+
+-------------------
+lalr_state [75]: {
+  [DesignatorStatement ::= LDesignator (*) DECREMENT , {SEMI RPAREN }]
+  [DesignatorStatement ::= LDesignator (*) AssignOp Expr , {SEMI RPAREN }]
+  [DesignatorStatement ::= LDesignator (*) INCREMENT , {SEMI RPAREN }]
+  [AssignOp ::= (*) ASSIGN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+transition on ASSIGN to state [183]
+transition on INCREMENT to state [182]
+transition on DECREMENT to state [181]
+transition on AssignOp to state [180]
+
+-------------------
+lalr_state [76]: {
+  [Statement ::= ForStatement (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [77]: {
+  [StatementList ::= (*) , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= LBRACE (*) StatementList RBRACE , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [StatementList ::= (*) StatementList Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+}
+transition on StatementList to state [178]
+
+-------------------
+lalr_state [78]: {
+  [StartParams ::= (*) LPAREN , {NEW MINUS LPAREN RPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [DesignatorStatement ::= DDesignator (*) StartParams ActPars RPAREN , {SEMI RPAREN }]
+}
+transition on LPAREN to state [153]
+transition on StartParams to state [175]
+
+-------------------
+lalr_state [79]: {
+  [Statement ::= SwitchStatement (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [80]: {
+  [Statement ::= ContinueStatement (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [81]: {
+  [BreakStatement ::= BREAK (*) SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on SEMI to state [174]
+
+-------------------
+lalr_state [82]: {
+  [PrintStatement ::= PRINT (*) LPAREN PrintArgument RPAREN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on LPAREN to state [167]
+
+-------------------
+lalr_state [83]: {
+  [StatementList ::= StatementList Statement (*) , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [84]: {
+  [IfStart ::= (*) IF , {LPAREN }]
+  [Statement ::= (*) SwitchStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ForStatement ::= ForStart (*) Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ReturnStatement ::= (*) RETURN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ForStatement ::= (*) ForStart Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [IfStatement ::= (*) OnlyIfStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ContinueStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator DOT LENGTH , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [LDesignator ::= (*) Designator , {ASSIGN INCREMENT DECREMENT }]
+  [Statement ::= (*) ForStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) LDesignator AssignOp Expr , {SEMI }]
+  [ForStart ::= (*) FOR LPAREN ForInitializer SEMI ForCondition SEMI ForAction RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+  [IfStatement ::= (*) IfElseStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ReturnStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [DDesignator ::= (*) Designator , {LPAREN }]
+  [OnlyIfStatement ::= (*) IfStart LPAREN Condition EndCondition Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) LBRACE StatementList RBRACE , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) DesignatorStatement SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) DDesignator StartParams ActPars RPAREN , {SEMI }]
+  [SwitchStatement ::= (*) SwitchStart LBRACE CaseStatementList RBRACE , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [IfElseStatement ::= (*) IfStart LPAREN Condition EndCondition Statement ElseStart Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ReadStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [ReadStatement ::= (*) READ LPAREN LDesignator RPAREN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [BreakStatement ::= (*) BREAK SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) IfStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) LDesignator INCREMENT , {SEMI }]
+  [SwitchStart ::= (*) SWITCH LPAREN Expr RPAREN , {LBRACE }]
+  [Statement ::= (*) PrintStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ReturnStatement ::= (*) RETURN Expr SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [PrintStatement ::= (*) PRINT LPAREN PrintArgument RPAREN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ContinueStatement ::= (*) CONTINUE SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) BreakStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator DOT IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [DesignatorStatement ::= (*) LDesignator DECREMENT , {SEMI }]
+}
+transition on BreakStatement to state [87]
+transition on FOR to state [86]
+transition on ReadStatement to state [85]
+transition on ForStart to state [84]
+transition on Statement to state [166]
+transition on PRINT to state [82]
+transition on BREAK to state [81]
+transition on ContinueStatement to state [80]
+transition on SwitchStatement to state [79]
+transition on DDesignator to state [78]
+transition on LBRACE to state [77]
+transition on ForStatement to state [76]
+transition on LDesignator to state [75]
+transition on IF to state [74]
+transition on IfElseStatement to state [73]
+transition on SWITCH to state [72]
+transition on IfStatement to state [71]
+transition on RETURN to state [70]
+transition on IfStart to state [69]
+transition on PrintStatement to state [68]
+transition on ReturnStatement to state [67]
+transition on DesignatorStatement to state [66]
+transition on SwitchStart to state [64]
+transition on IDENT to state [63]
+transition on CONTINUE to state [62]
+transition on READ to state [61]
+transition on Designator to state [60]
+transition on OnlyIfStatement to state [59]
+
+-------------------
+lalr_state [85]: {
+  [Statement ::= ReadStatement (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [86]: {
+  [ForStart ::= FOR (*) LPAREN ForInitializer SEMI ForCondition SEMI ForAction RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+}
+transition on LPAREN to state [88]
+
+-------------------
+lalr_state [87]: {
+  [Statement ::= BreakStatement (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [88]: {
+  [DDesignator ::= (*) Designator , {LPAREN }]
+  [DesignatorStatement ::= (*) LDesignator INCREMENT , {SEMI }]
+  [Designator ::= (*) IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [Designator ::= (*) Designator DOT IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [ForInitializer ::= (*) , {SEMI }]
+  [LDesignator ::= (*) Designator , {ASSIGN INCREMENT DECREMENT }]
+  [DesignatorStatement ::= (*) DDesignator StartParams ActPars RPAREN , {SEMI }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [ForInitializer ::= (*) DesignatorStatement , {SEMI }]
+  [DesignatorStatement ::= (*) LDesignator DECREMENT , {SEMI }]
+  [DesignatorStatement ::= (*) LDesignator AssignOp Expr , {SEMI }]
+  [ForStart ::= FOR LPAREN (*) ForInitializer SEMI ForCondition SEMI ForAction RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+  [Designator ::= (*) Designator DOT LENGTH , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+}
+transition on LDesignator to state [75]
+transition on DesignatorStatement to state [90]
+transition on Designator to state [60]
+transition on IDENT to state [63]
+transition on ForInitializer to state [89]
+transition on DDesignator to state [78]
+
+-------------------
+lalr_state [89]: {
+  [ForStart ::= FOR LPAREN ForInitializer (*) SEMI ForCondition SEMI ForAction RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+}
+transition on SEMI to state [91]
+
+-------------------
+lalr_state [90]: {
+  [ForInitializer ::= DesignatorStatement (*) , {SEMI }]
+}
+
+-------------------
+lalr_state [91]: {
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND SEMI }]
+  [ForStart ::= FOR LPAREN ForInitializer SEMI (*) ForCondition SEMI ForAction RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) CondTerm , {OR SEMI }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND SEMI }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [ForCondition ::= (*) Condition , {SEMI }]
+  [CondTerm ::= (*) CondFact , {OR AND SEMI }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [ForCondition ::= (*) , {SEMI }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD SEMI LPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR SEMI }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND SEMI }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD SEMI LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on CharConstant to state [108]
+transition on Condition to state [107]
+transition on Term to state [106]
+transition on CondTerm to state [105]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on MINUS to state [102]
+transition on NumConstant to state [101]
+transition on AddExpr to state [100]
+transition on ForCondition to state [99]
+transition on DDesignator to state [98]
+transition on LPAREN to state [97]
+transition on BoolConstant to state [96]
+transition on CondFact to state [95]
+transition on NonternaryExpr to state [94]
+transition on IDENT to state [63]
+transition on Factor to state [93]
+transition on Designator to state [92]
+
+-------------------
+lalr_state [92]: {
+  [Designator ::= Designator (*) LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= Designator (*) , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK LPAREN RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= Designator (*) DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= Designator (*) DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on DOT to state [161]
+transition on LBRACK to state [160]
+
+-------------------
+lalr_state [93]: {
+  [Term ::= Factor (*) , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+
+-------------------
+lalr_state [94]: {
+  [RelOp ::= (*) GREATEREQUAL , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [RelOp ::= (*) EQUAL , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [CondFact ::= NonternaryExpr (*) , {OR AND SEMI RPAREN QUESTION }]
+  [RelOp ::= (*) LESSEQUAL , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [RelOp ::= (*) GREATER , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [CondFact ::= NonternaryExpr (*) RelOp NonternaryExpr , {OR AND SEMI RPAREN QUESTION }]
+  [RelOp ::= (*) LESS , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [RelOp ::= (*) NOTEQUAL , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+transition on LESS to state [137]
+transition on NOTEQUAL to state [136]
+transition on GREATEREQUAL to state [135]
+transition on EQUAL to state [134]
+transition on LESSEQUAL to state [133]
+transition on GREATER to state [132]
+transition on RelOp to state [131]
+
+-------------------
+lalr_state [95]: {
+  [CondTerm ::= CondFact (*) , {OR AND SEMI RPAREN QUESTION }]
+}
+
+-------------------
+lalr_state [96]: {
+  [Factor ::= BoolConstant (*) , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+
+-------------------
+lalr_state [97]: {
+  [Lparen ::= LPAREN (*) , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [98]: {
+  [StartParams ::= (*) LPAREN , {NEW MINUS LPAREN RPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Factor ::= DDesignator (*) StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= DDesignator (*) , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on LPAREN to state [153]
+transition on StartParams to state [152]
+
+-------------------
+lalr_state [99]: {
+  [ForStart ::= FOR LPAREN ForInitializer SEMI ForCondition (*) SEMI ForAction RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+}
+transition on SEMI to state [148]
+
+-------------------
+lalr_state [100]: {
+  [AddOp ::= (*) PLUS , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [NonternaryExpr ::= AddExpr (*) , {OR AND SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddOp ::= (*) MINUS , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [AddExpr ::= AddExpr (*) AddOp Term , {OR AND MINUS PLUS SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on AddOp to state [146]
+transition on MINUS to state [145]
+transition on PLUS to state [144]
+
+-------------------
+lalr_state [101]: {
+  [Factor ::= NumConstant (*) , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+
+-------------------
+lalr_state [102]: {
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK LPAREN RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= MINUS (*) Term , {OR AND MINUS PLUS SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on LPAREN to state [97]
+transition on Factor to state [93]
+transition on Term to state [143]
+transition on DDesignator to state [98]
+transition on CharConstant to state [108]
+transition on NumConstant to state [101]
+transition on Designator to state [92]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on IDENT to state [63]
+transition on BoolConstant to state [96]
+
+-------------------
+lalr_state [103]: {
+  [Factor ::= NEW (*) Type , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= NEW (*) Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Type ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on IDENT to state [10]
+transition on Type to state [139]
+
+-------------------
+lalr_state [104]: {
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND QUESTION }]
+  [Expr ::= (*) TernaryExpr , {RPAREN }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= Lparen (*) Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondTerm ::= (*) CondFact , {OR AND QUESTION }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Expr ::= (*) NonternaryExpr , {RPAREN }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD LPAREN RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND QUESTION }]
+  [TernaryExpr ::= (*) Condition Question Expr Colon Expr , {RPAREN }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on CharConstant to state [108]
+transition on Condition to state [122]
+transition on Term to state [106]
+transition on CondTerm to state [105]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on MINUS to state [102]
+transition on NumConstant to state [101]
+transition on AddExpr to state [100]
+transition on DDesignator to state [98]
+transition on LPAREN to state [97]
+transition on Expr to state [121]
+transition on BoolConstant to state [96]
+transition on CondFact to state [95]
+transition on NonternaryExpr to state [120]
+transition on TernaryExpr to state [119]
+transition on IDENT to state [63]
+transition on Factor to state [93]
+transition on Designator to state [92]
+
+-------------------
+lalr_state [105]: {
+  [Condition ::= CondTerm (*) , {OR SEMI RPAREN QUESTION }]
+  [CondTerm ::= CondTerm (*) AND CondFact , {OR AND SEMI RPAREN QUESTION }]
+}
+transition on AND to state [112]
+
+-------------------
+lalr_state [106]: {
+  [MulOp ::= (*) MUL , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [AddExpr ::= Term (*) , {OR AND MINUS PLUS SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [MulOp ::= (*) MOD , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Term ::= Term (*) MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [MulOp ::= (*) DIV , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+transition on MulOp to state [117]
+transition on DIV to state [116]
+transition on MUL to state [115]
+transition on MOD to state [114]
+
+-------------------
+lalr_state [107]: {
+  [ForCondition ::= Condition (*) , {SEMI }]
+  [Condition ::= Condition (*) Or CondTerm , {OR SEMI }]
+  [Or ::= (*) OR , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+transition on Or to state [110]
+transition on OR to state [109]
+
+-------------------
+lalr_state [108]: {
+  [Factor ::= CharConstant (*) , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+
+-------------------
+lalr_state [109]: {
+  [Or ::= OR (*) , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [110]: {
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND SEMI RPAREN QUESTION }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND SEMI RPAREN QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondTerm ::= (*) CondFact , {OR AND SEMI RPAREN QUESTION }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= Condition Or (*) CondTerm , {OR SEMI RPAREN QUESTION }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD SEMI LPAREN RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND SEMI RPAREN QUESTION }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on LPAREN to state [97]
+transition on CondTerm to state [111]
+transition on Factor to state [93]
+transition on Term to state [106]
+transition on DDesignator to state [98]
+transition on NonternaryExpr to state [94]
+transition on CharConstant to state [108]
+transition on CondFact to state [95]
+transition on AddExpr to state [100]
+transition on NumConstant to state [101]
+transition on Lparen to state [104]
+transition on Designator to state [92]
+transition on NEW to state [103]
+transition on IDENT to state [63]
+transition on BoolConstant to state [96]
+transition on MINUS to state [102]
+
+-------------------
+lalr_state [111]: {
+  [Condition ::= Condition Or CondTerm (*) , {OR SEMI RPAREN QUESTION }]
+  [CondTerm ::= CondTerm (*) AND CondFact , {OR AND SEMI RPAREN QUESTION }]
+}
+transition on AND to state [112]
+
+-------------------
+lalr_state [112]: {
+  [CondTerm ::= CondTerm AND (*) CondFact , {OR AND SEMI RPAREN QUESTION }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND SEMI RPAREN QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD SEMI LPAREN RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND SEMI RPAREN QUESTION }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on LPAREN to state [97]
+transition on Factor to state [93]
+transition on Term to state [106]
+transition on DDesignator to state [98]
+transition on NonternaryExpr to state [94]
+transition on CharConstant to state [108]
+transition on CondFact to state [113]
+transition on AddExpr to state [100]
+transition on NumConstant to state [101]
+transition on Lparen to state [104]
+transition on Designator to state [92]
+transition on NEW to state [103]
+transition on IDENT to state [63]
+transition on BoolConstant to state [96]
+transition on MINUS to state [102]
+
+-------------------
+lalr_state [113]: {
+  [CondTerm ::= CondTerm AND CondFact (*) , {OR AND SEMI RPAREN QUESTION }]
+}
+
+-------------------
+lalr_state [114]: {
+  [MulOp ::= MOD (*) , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [115]: {
+  [MulOp ::= MUL (*) , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [116]: {
+  [MulOp ::= DIV (*) , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [117]: {
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK LPAREN RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Term ::= Term MulOp (*) Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on LPAREN to state [97]
+transition on Factor to state [118]
+transition on DDesignator to state [98]
+transition on CharConstant to state [108]
+transition on NumConstant to state [101]
+transition on Designator to state [92]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on IDENT to state [63]
+transition on BoolConstant to state [96]
+
+-------------------
+lalr_state [118]: {
+  [Term ::= Term MulOp Factor (*) , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+
+-------------------
+lalr_state [119]: {
+  [Expr ::= TernaryExpr (*) , {SEMI COMMA RBRACK RPAREN COLON }]
+}
+
+-------------------
+lalr_state [120]: {
+  [RelOp ::= (*) LESS , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [RelOp ::= (*) NOTEQUAL , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [CondFact ::= NonternaryExpr (*) , {OR AND QUESTION }]
+  [RelOp ::= (*) GREATEREQUAL , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [RelOp ::= (*) EQUAL , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [CondFact ::= NonternaryExpr (*) RelOp NonternaryExpr , {OR AND QUESTION }]
+  [RelOp ::= (*) LESSEQUAL , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [RelOp ::= (*) GREATER , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Expr ::= NonternaryExpr (*) , {SEMI COMMA RBRACK RPAREN COLON }]
+}
+transition on LESS to state [137]
+transition on NOTEQUAL to state [136]
+transition on GREATEREQUAL to state [135]
+transition on EQUAL to state [134]
+transition on LESSEQUAL to state [133]
+transition on GREATER to state [132]
+transition on RelOp to state [131]
+
+-------------------
+lalr_state [121]: {
+  [Factor ::= Lparen Expr (*) Rparen , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Rparen ::= (*) RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on Rparen to state [130]
+transition on RPAREN to state [129]
+
+-------------------
+lalr_state [122]: {
+  [Condition ::= Condition (*) Or CondTerm , {OR QUESTION }]
+  [Question ::= (*) QUESTION , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Or ::= (*) OR , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [TernaryExpr ::= Condition (*) Question Expr Colon Expr , {SEMI COMMA RBRACK RPAREN COLON }]
+}
+transition on Or to state [110]
+transition on QUESTION to state [124]
+transition on OR to state [109]
+transition on Question to state [123]
+
+-------------------
+lalr_state [123]: {
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND QUESTION }]
+  [Expr ::= (*) TernaryExpr , {COLON }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondTerm ::= (*) CondFact , {OR AND QUESTION }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Expr ::= (*) NonternaryExpr , {COLON }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD LPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR QUESTION }]
+  [TernaryExpr ::= Condition Question (*) Expr Colon Expr , {SEMI COMMA RBRACK RPAREN COLON }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND QUESTION }]
+  [TernaryExpr ::= (*) Condition Question Expr Colon Expr , {COLON }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on CharConstant to state [108]
+transition on Condition to state [122]
+transition on Term to state [106]
+transition on CondTerm to state [105]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on MINUS to state [102]
+transition on NumConstant to state [101]
+transition on AddExpr to state [100]
+transition on DDesignator to state [98]
+transition on LPAREN to state [97]
+transition on Expr to state [125]
+transition on BoolConstant to state [96]
+transition on CondFact to state [95]
+transition on NonternaryExpr to state [120]
+transition on TernaryExpr to state [119]
+transition on IDENT to state [63]
+transition on Factor to state [93]
+transition on Designator to state [92]
+
+-------------------
+lalr_state [124]: {
+  [Question ::= QUESTION (*) , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [125]: {
+  [Colon ::= (*) COLON , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [TernaryExpr ::= Condition Question Expr (*) Colon Expr , {SEMI COMMA RBRACK RPAREN COLON }]
+}
+transition on COLON to state [127]
+transition on Colon to state [126]
+
+-------------------
+lalr_state [126]: {
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND QUESTION }]
+  [Expr ::= (*) TernaryExpr , {SEMI COMMA RBRACK RPAREN COLON }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondTerm ::= (*) CondFact , {OR AND QUESTION }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Expr ::= (*) NonternaryExpr , {SEMI COMMA RBRACK RPAREN COLON }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [TernaryExpr ::= Condition Question Expr Colon (*) Expr , {SEMI COMMA RBRACK RPAREN COLON }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK LPAREN RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND QUESTION }]
+  [TernaryExpr ::= (*) Condition Question Expr Colon Expr , {SEMI COMMA RBRACK RPAREN COLON }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on CharConstant to state [108]
+transition on Condition to state [122]
+transition on Term to state [106]
+transition on CondTerm to state [105]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on MINUS to state [102]
+transition on NumConstant to state [101]
+transition on AddExpr to state [100]
+transition on DDesignator to state [98]
+transition on LPAREN to state [97]
+transition on Expr to state [128]
+transition on BoolConstant to state [96]
+transition on CondFact to state [95]
+transition on NonternaryExpr to state [120]
+transition on TernaryExpr to state [119]
+transition on IDENT to state [63]
+transition on Factor to state [93]
+transition on Designator to state [92]
+
+-------------------
+lalr_state [127]: {
+  [Colon ::= COLON (*) , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [128]: {
+  [TernaryExpr ::= Condition Question Expr Colon Expr (*) , {SEMI COMMA RBRACK RPAREN COLON }]
+}
+
+-------------------
+lalr_state [129]: {
+  [Rparen ::= RPAREN (*) , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+
+-------------------
+lalr_state [130]: {
+  [Factor ::= Lparen Expr Rparen (*) , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+
+-------------------
+lalr_state [131]: {
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS SEMI RPAREN QUESTION }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND SEMI RPAREN QUESTION }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS SEMI RPAREN QUESTION }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT }]
+  [CondFact ::= NonternaryExpr RelOp (*) NonternaryExpr , {OR AND SEMI RPAREN QUESTION }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD SEMI LPAREN RPAREN QUESTION }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS SEMI RPAREN QUESTION }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT }]
+}
+transition on LPAREN to state [97]
+transition on Factor to state [93]
+transition on Term to state [106]
+transition on DDesignator to state [98]
+transition on NonternaryExpr to state [138]
+transition on CharConstant to state [108]
+transition on AddExpr to state [100]
+transition on NumConstant to state [101]
+transition on Designator to state [92]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on IDENT to state [63]
+transition on BoolConstant to state [96]
+transition on MINUS to state [102]
+
+-------------------
+lalr_state [132]: {
+  [RelOp ::= GREATER (*) , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [133]: {
+  [RelOp ::= LESSEQUAL (*) , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [134]: {
+  [RelOp ::= EQUAL (*) , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [135]: {
+  [RelOp ::= GREATEREQUAL (*) , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [136]: {
+  [RelOp ::= NOTEQUAL (*) , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [137]: {
+  [RelOp ::= LESS (*) , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [138]: {
+  [CondFact ::= NonternaryExpr RelOp NonternaryExpr (*) , {OR AND SEMI RPAREN QUESTION }]
+}
+
+-------------------
+lalr_state [139]: {
+  [Factor ::= NEW Type (*) , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= NEW Type (*) LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on LBRACK to state [140]
+
+-------------------
+lalr_state [140]: {
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND QUESTION }]
+  [Expr ::= (*) TernaryExpr , {RBRACK }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD LBRACK RBRACK LPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondTerm ::= (*) CondFact , {OR AND QUESTION }]
+  [Factor ::= NEW Type LBRACK (*) Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD LBRACK RBRACK LPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Expr ::= (*) NonternaryExpr , {RBRACK }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD LBRACK RBRACK LPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD RBRACK LPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND QUESTION }]
+  [TernaryExpr ::= (*) Condition Question Expr Colon Expr , {RBRACK }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD LBRACK RBRACK LPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on CharConstant to state [108]
+transition on Condition to state [122]
+transition on Term to state [106]
+transition on CondTerm to state [105]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on MINUS to state [102]
+transition on NumConstant to state [101]
+transition on AddExpr to state [100]
+transition on DDesignator to state [98]
+transition on LPAREN to state [97]
+transition on Expr to state [141]
+transition on BoolConstant to state [96]
+transition on CondFact to state [95]
+transition on NonternaryExpr to state [120]
+transition on TernaryExpr to state [119]
+transition on IDENT to state [63]
+transition on Factor to state [93]
+transition on Designator to state [92]
+
+-------------------
+lalr_state [141]: {
+  [Factor ::= NEW Type LBRACK Expr (*) RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on RBRACK to state [142]
+
+-------------------
+lalr_state [142]: {
+  [Factor ::= NEW Type LBRACK Expr RBRACK (*) , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+
+-------------------
+lalr_state [143]: {
+  [MulOp ::= (*) MUL , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [MulOp ::= (*) MOD , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Term ::= Term (*) MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [MulOp ::= (*) DIV , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [AddExpr ::= MINUS Term (*) , {OR AND MINUS PLUS SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on MulOp to state [117]
+transition on DIV to state [116]
+transition on MUL to state [115]
+transition on MOD to state [114]
+
+-------------------
+lalr_state [144]: {
+  [AddOp ::= PLUS (*) , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [145]: {
+  [AddOp ::= MINUS (*) , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [146]: {
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK LPAREN RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= AddExpr AddOp (*) Term , {OR AND MINUS PLUS SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on LPAREN to state [97]
+transition on Factor to state [93]
+transition on DDesignator to state [98]
+transition on Term to state [147]
+transition on CharConstant to state [108]
+transition on NumConstant to state [101]
+transition on Designator to state [92]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on IDENT to state [63]
+transition on BoolConstant to state [96]
+
+-------------------
+lalr_state [147]: {
+  [MulOp ::= (*) MUL , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [MulOp ::= (*) MOD , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [AddExpr ::= AddExpr AddOp Term (*) , {OR AND MINUS PLUS SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Term ::= Term (*) MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [MulOp ::= (*) DIV , {NEW LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+transition on MulOp to state [117]
+transition on DIV to state [116]
+transition on MUL to state [115]
+transition on MOD to state [114]
+
+-------------------
+lalr_state [148]: {
+  [DDesignator ::= (*) Designator , {LPAREN }]
+  [DesignatorStatement ::= (*) LDesignator INCREMENT , {RPAREN }]
+  [Designator ::= (*) IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [ForAction ::= (*) DesignatorStatement , {RPAREN }]
+  [Designator ::= (*) Designator DOT IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [LDesignator ::= (*) Designator , {ASSIGN INCREMENT DECREMENT }]
+  [DesignatorStatement ::= (*) DDesignator StartParams ActPars RPAREN , {RPAREN }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [ForStart ::= FOR LPAREN ForInitializer SEMI ForCondition SEMI (*) ForAction RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+  [DesignatorStatement ::= (*) LDesignator DECREMENT , {RPAREN }]
+  [DesignatorStatement ::= (*) LDesignator AssignOp Expr , {RPAREN }]
+  [ForAction ::= (*) , {RPAREN }]
+  [Designator ::= (*) Designator DOT LENGTH , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+}
+transition on LDesignator to state [75]
+transition on DesignatorStatement to state [150]
+transition on Designator to state [60]
+transition on IDENT to state [63]
+transition on ForAction to state [149]
+transition on DDesignator to state [78]
+
+-------------------
+lalr_state [149]: {
+  [ForStart ::= FOR LPAREN ForInitializer SEMI ForCondition SEMI ForAction (*) RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+}
+transition on RPAREN to state [151]
+
+-------------------
+lalr_state [150]: {
+  [ForAction ::= DesignatorStatement (*) , {RPAREN }]
+}
+
+-------------------
+lalr_state [151]: {
+  [ForStart ::= FOR LPAREN ForInitializer SEMI ForCondition SEMI ForAction RPAREN (*) , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [152]: {
+  [ActualPars ::= (*) ActualPars COMMA Expr , {COMMA RPAREN }]
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND QUESTION }]
+  [Expr ::= (*) TernaryExpr , {COMMA RPAREN }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [ActPars ::= (*) ActualPars , {RPAREN }]
+  [Condition ::= (*) CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [ActualPars ::= (*) Expr , {COMMA RPAREN }]
+  [CondTerm ::= (*) CondFact , {OR AND QUESTION }]
+  [Factor ::= DDesignator StartParams (*) ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [ActPars ::= (*) , {RPAREN }]
+  [Expr ::= (*) NonternaryExpr , {COMMA RPAREN }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD COMMA LPAREN RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND QUESTION }]
+  [TernaryExpr ::= (*) Condition Question Expr Colon Expr , {COMMA RPAREN }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on ActualPars to state [156]
+transition on ActPars to state [155]
+transition on CharConstant to state [108]
+transition on Term to state [106]
+transition on CondTerm to state [105]
+transition on Condition to state [122]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on MINUS to state [102]
+transition on NumConstant to state [101]
+transition on AddExpr to state [100]
+transition on DDesignator to state [98]
+transition on LPAREN to state [97]
+transition on Expr to state [154]
+transition on BoolConstant to state [96]
+transition on CondFact to state [95]
+transition on NonternaryExpr to state [120]
+transition on TernaryExpr to state [119]
+transition on IDENT to state [63]
+transition on Factor to state [93]
+transition on Designator to state [92]
+
+-------------------
+lalr_state [153]: {
+  [StartParams ::= LPAREN (*) , {NEW MINUS LPAREN RPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [154]: {
+  [ActualPars ::= Expr (*) , {COMMA RPAREN }]
+}
+
+-------------------
+lalr_state [155]: {
+  [Factor ::= DDesignator StartParams ActPars (*) RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on RPAREN to state [159]
+
+-------------------
+lalr_state [156]: {
+  [ActualPars ::= ActualPars (*) COMMA Expr , {COMMA RPAREN }]
+  [ActPars ::= ActualPars (*) , {RPAREN }]
+}
+transition on COMMA to state [157]
+
+-------------------
+lalr_state [157]: {
+  [ActualPars ::= ActualPars COMMA (*) Expr , {COMMA RPAREN }]
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND QUESTION }]
+  [Expr ::= (*) TernaryExpr , {COMMA RPAREN }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondTerm ::= (*) CondFact , {OR AND QUESTION }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Expr ::= (*) NonternaryExpr , {COMMA RPAREN }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD COMMA LPAREN RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND QUESTION }]
+  [TernaryExpr ::= (*) Condition Question Expr Colon Expr , {COMMA RPAREN }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on CharConstant to state [108]
+transition on Condition to state [122]
+transition on Term to state [106]
+transition on CondTerm to state [105]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on MINUS to state [102]
+transition on NumConstant to state [101]
+transition on AddExpr to state [100]
+transition on DDesignator to state [98]
+transition on LPAREN to state [97]
+transition on Expr to state [158]
+transition on BoolConstant to state [96]
+transition on CondFact to state [95]
+transition on NonternaryExpr to state [120]
+transition on TernaryExpr to state [119]
+transition on IDENT to state [63]
+transition on Factor to state [93]
+transition on Designator to state [92]
+
+-------------------
+lalr_state [158]: {
+  [ActualPars ::= ActualPars COMMA Expr (*) , {COMMA RPAREN }]
+}
+
+-------------------
+lalr_state [159]: {
+  [Factor ::= DDesignator StartParams ActPars RPAREN (*) , {OR AND MINUS PLUS MUL DIV MOD SEMI COMMA RBRACK RPAREN COLON QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+
+-------------------
+lalr_state [160]: {
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND QUESTION }]
+  [Expr ::= (*) TernaryExpr , {RBRACK }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= Designator LBRACK (*) Expr RBRACK , {ASSIGN OR AND MINUS PLUS MUL DIV MOD INCREMENT DECREMENT SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD LBRACK RBRACK LPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondTerm ::= (*) CondFact , {OR AND QUESTION }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD LBRACK RBRACK LPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Expr ::= (*) NonternaryExpr , {RBRACK }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD LBRACK RBRACK LPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD RBRACK LPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND QUESTION }]
+  [TernaryExpr ::= (*) Condition Question Expr Colon Expr , {RBRACK }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD RBRACK QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD LBRACK RBRACK LPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on CharConstant to state [108]
+transition on Condition to state [122]
+transition on Term to state [106]
+transition on CondTerm to state [105]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on MINUS to state [102]
+transition on NumConstant to state [101]
+transition on AddExpr to state [100]
+transition on DDesignator to state [98]
+transition on LPAREN to state [97]
+transition on Expr to state [164]
+transition on BoolConstant to state [96]
+transition on CondFact to state [95]
+transition on NonternaryExpr to state [120]
+transition on TernaryExpr to state [119]
+transition on IDENT to state [63]
+transition on Factor to state [93]
+transition on Designator to state [92]
+
+-------------------
+lalr_state [161]: {
+  [Designator ::= Designator DOT (*) LENGTH , {ASSIGN OR AND MINUS PLUS MUL DIV MOD INCREMENT DECREMENT SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= Designator DOT (*) IDENT , {ASSIGN OR AND MINUS PLUS MUL DIV MOD INCREMENT DECREMENT SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on IDENT to state [163]
+transition on LENGTH to state [162]
+
+-------------------
+lalr_state [162]: {
+  [Designator ::= Designator DOT LENGTH (*) , {ASSIGN OR AND MINUS PLUS MUL DIV MOD INCREMENT DECREMENT SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+
+-------------------
+lalr_state [163]: {
+  [Designator ::= Designator DOT IDENT (*) , {ASSIGN OR AND MINUS PLUS MUL DIV MOD INCREMENT DECREMENT SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+
+-------------------
+lalr_state [164]: {
+  [Designator ::= Designator LBRACK Expr (*) RBRACK , {ASSIGN OR AND MINUS PLUS MUL DIV MOD INCREMENT DECREMENT SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on RBRACK to state [165]
+
+-------------------
+lalr_state [165]: {
+  [Designator ::= Designator LBRACK Expr RBRACK (*) , {ASSIGN OR AND MINUS PLUS MUL DIV MOD INCREMENT DECREMENT SEMI COMMA LBRACK RBRACK LPAREN RPAREN COLON QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+
+-------------------
+lalr_state [166]: {
+  [ForStatement ::= ForStart Statement (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [167]: {
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND QUESTION }]
+  [Expr ::= (*) TernaryExpr , {COMMA RPAREN }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [PrintArgument ::= (*) Expr COMMA NumConstant , {RPAREN }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondTerm ::= (*) CondFact , {OR AND QUESTION }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [PrintArgument ::= (*) Expr , {RPAREN }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Expr ::= (*) NonternaryExpr , {COMMA RPAREN }]
+  [PrintStatement ::= PRINT LPAREN (*) PrintArgument RPAREN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD COMMA LPAREN RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND QUESTION }]
+  [TernaryExpr ::= (*) Condition Question Expr Colon Expr , {COMMA RPAREN }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on CharConstant to state [108]
+transition on Term to state [106]
+transition on CondTerm to state [105]
+transition on Condition to state [122]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on MINUS to state [102]
+transition on NumConstant to state [101]
+transition on AddExpr to state [100]
+transition on DDesignator to state [98]
+transition on LPAREN to state [97]
+transition on Expr to state [169]
+transition on BoolConstant to state [96]
+transition on CondFact to state [95]
+transition on NonternaryExpr to state [120]
+transition on PrintArgument to state [168]
+transition on TernaryExpr to state [119]
+transition on IDENT to state [63]
+transition on Factor to state [93]
+transition on Designator to state [92]
+
+-------------------
+lalr_state [168]: {
+  [PrintStatement ::= PRINT LPAREN PrintArgument (*) RPAREN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on RPAREN to state [172]
+
+-------------------
+lalr_state [169]: {
+  [PrintArgument ::= Expr (*) COMMA NumConstant , {RPAREN }]
+  [PrintArgument ::= Expr (*) , {RPAREN }]
+}
+transition on COMMA to state [170]
+
+-------------------
+lalr_state [170]: {
+  [PrintArgument ::= Expr COMMA (*) NumConstant , {RPAREN }]
+}
+transition on NumConstant to state [171]
+
+-------------------
+lalr_state [171]: {
+  [PrintArgument ::= Expr COMMA NumConstant (*) , {RPAREN }]
+}
+
+-------------------
+lalr_state [172]: {
+  [PrintStatement ::= PRINT LPAREN PrintArgument RPAREN (*) SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on SEMI to state [173]
+
+-------------------
+lalr_state [173]: {
+  [PrintStatement ::= PRINT LPAREN PrintArgument RPAREN SEMI (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [174]: {
+  [BreakStatement ::= BREAK SEMI (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [175]: {
+  [ActualPars ::= (*) ActualPars COMMA Expr , {COMMA RPAREN }]
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND QUESTION }]
+  [Expr ::= (*) TernaryExpr , {COMMA RPAREN }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DesignatorStatement ::= DDesignator StartParams (*) ActPars RPAREN , {SEMI RPAREN }]
+  [ActPars ::= (*) ActualPars , {RPAREN }]
+  [Condition ::= (*) CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [ActualPars ::= (*) Expr , {COMMA RPAREN }]
+  [CondTerm ::= (*) CondFact , {OR AND QUESTION }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [ActPars ::= (*) , {RPAREN }]
+  [Expr ::= (*) NonternaryExpr , {COMMA RPAREN }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD COMMA LPAREN RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND QUESTION }]
+  [TernaryExpr ::= (*) Condition Question Expr Colon Expr , {COMMA RPAREN }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD COMMA RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD COMMA LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on ActualPars to state [156]
+transition on ActPars to state [176]
+transition on CharConstant to state [108]
+transition on Term to state [106]
+transition on CondTerm to state [105]
+transition on Condition to state [122]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on MINUS to state [102]
+transition on NumConstant to state [101]
+transition on AddExpr to state [100]
+transition on DDesignator to state [98]
+transition on LPAREN to state [97]
+transition on Expr to state [154]
+transition on BoolConstant to state [96]
+transition on CondFact to state [95]
+transition on NonternaryExpr to state [120]
+transition on TernaryExpr to state [119]
+transition on IDENT to state [63]
+transition on Factor to state [93]
+transition on Designator to state [92]
+
+-------------------
+lalr_state [176]: {
+  [DesignatorStatement ::= DDesignator StartParams ActPars (*) RPAREN , {SEMI RPAREN }]
+}
+transition on RPAREN to state [177]
+
+-------------------
+lalr_state [177]: {
+  [DesignatorStatement ::= DDesignator StartParams ActPars RPAREN (*) , {SEMI RPAREN }]
+}
+
+-------------------
+lalr_state [178]: {
+  [IfStart ::= (*) IF , {LPAREN }]
+  [StatementList ::= StatementList (*) Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) SwitchStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [ReturnStatement ::= (*) RETURN SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [ForStatement ::= (*) ForStart Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [IfStatement ::= (*) OnlyIfStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ContinueStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator DOT LENGTH , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [LDesignator ::= (*) Designator , {ASSIGN INCREMENT DECREMENT }]
+  [Statement ::= (*) ForStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) LDesignator AssignOp Expr , {SEMI }]
+  [ForStart ::= (*) FOR LPAREN ForInitializer SEMI ForCondition SEMI ForAction RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+  [IfStatement ::= (*) IfElseStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ReturnStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [DDesignator ::= (*) Designator , {LPAREN }]
+  [Statement ::= LBRACE StatementList (*) RBRACE , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [OnlyIfStatement ::= (*) IfStart LPAREN Condition EndCondition Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) LBRACE StatementList RBRACE , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) DesignatorStatement SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) DDesignator StartParams ActPars RPAREN , {SEMI }]
+  [SwitchStatement ::= (*) SwitchStart LBRACE CaseStatementList RBRACE , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [IfElseStatement ::= (*) IfStart LPAREN Condition EndCondition Statement ElseStart Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ReadStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [ReadStatement ::= (*) READ LPAREN LDesignator RPAREN SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [BreakStatement ::= (*) BREAK SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) IfStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) LDesignator INCREMENT , {SEMI }]
+  [SwitchStart ::= (*) SWITCH LPAREN Expr RPAREN , {LBRACE }]
+  [Statement ::= (*) PrintStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [ReturnStatement ::= (*) RETURN Expr SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [PrintStatement ::= (*) PRINT LPAREN PrintArgument RPAREN SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [ContinueStatement ::= (*) CONTINUE SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) BreakStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator DOT IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [DesignatorStatement ::= (*) LDesignator DECREMENT , {SEMI }]
+}
+transition on BreakStatement to state [87]
+transition on FOR to state [86]
+transition on ReadStatement to state [85]
+transition on ForStart to state [84]
+transition on Statement to state [83]
+transition on PRINT to state [82]
+transition on BREAK to state [81]
+transition on ContinueStatement to state [80]
+transition on SwitchStatement to state [79]
+transition on DDesignator to state [78]
+transition on LBRACE to state [77]
+transition on ForStatement to state [76]
+transition on LDesignator to state [75]
+transition on IF to state [74]
+transition on IfElseStatement to state [73]
+transition on SWITCH to state [72]
+transition on IfStatement to state [71]
+transition on RETURN to state [70]
+transition on IfStart to state [69]
+transition on PrintStatement to state [68]
+transition on ReturnStatement to state [67]
+transition on DesignatorStatement to state [66]
+transition on RBRACE to state [179]
+transition on SwitchStart to state [64]
+transition on IDENT to state [63]
+transition on CONTINUE to state [62]
+transition on READ to state [61]
+transition on Designator to state [60]
+transition on OnlyIfStatement to state [59]
+
+-------------------
+lalr_state [179]: {
+  [Statement ::= LBRACE StatementList RBRACE (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [180]: {
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND QUESTION }]
+  [Expr ::= (*) TernaryExpr , {SEMI RPAREN }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND QUESTION }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondTerm ::= (*) CondFact , {OR AND QUESTION }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Expr ::= (*) NonternaryExpr , {SEMI RPAREN }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DesignatorStatement ::= LDesignator AssignOp (*) Expr , {SEMI RPAREN }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD SEMI LPAREN RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND QUESTION }]
+  [TernaryExpr ::= (*) Condition Question Expr Colon Expr , {SEMI RPAREN }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD SEMI RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD SEMI LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on CharConstant to state [108]
+transition on Condition to state [122]
+transition on Term to state [106]
+transition on CondTerm to state [105]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on MINUS to state [102]
+transition on NumConstant to state [101]
+transition on AddExpr to state [100]
+transition on DDesignator to state [98]
+transition on LPAREN to state [97]
+transition on Expr to state [184]
+transition on BoolConstant to state [96]
+transition on CondFact to state [95]
+transition on NonternaryExpr to state [120]
+transition on TernaryExpr to state [119]
+transition on IDENT to state [63]
+transition on Factor to state [93]
+transition on Designator to state [92]
+
+-------------------
+lalr_state [181]: {
+  [DesignatorStatement ::= LDesignator DECREMENT (*) , {SEMI RPAREN }]
+}
+
+-------------------
+lalr_state [182]: {
+  [DesignatorStatement ::= LDesignator INCREMENT (*) , {SEMI RPAREN }]
+}
+
+-------------------
+lalr_state [183]: {
+  [AssignOp ::= ASSIGN (*) , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+}
+
+-------------------
+lalr_state [184]: {
+  [DesignatorStatement ::= LDesignator AssignOp Expr (*) , {SEMI RPAREN }]
+}
+
+-------------------
+lalr_state [185]: {
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND QUESTION }]
+  [Expr ::= (*) TernaryExpr , {RPAREN }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND QUESTION }]
+  [SwitchStart ::= SWITCH LPAREN (*) Expr RPAREN , {LBRACE }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondTerm ::= (*) CondFact , {OR AND QUESTION }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Expr ::= (*) NonternaryExpr , {RPAREN }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD LPAREN RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR QUESTION }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND QUESTION }]
+  [TernaryExpr ::= (*) Condition Question Expr Colon Expr , {RPAREN }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD RPAREN QUESTION LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN RPAREN QUESTION DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on CharConstant to state [108]
+transition on Condition to state [122]
+transition on Term to state [106]
+transition on CondTerm to state [105]
+transition on Lparen to state [104]
+transition on NEW to state [103]
+transition on MINUS to state [102]
+transition on NumConstant to state [101]
+transition on AddExpr to state [100]
+transition on DDesignator to state [98]
+transition on LPAREN to state [97]
+transition on Expr to state [186]
+transition on BoolConstant to state [96]
+transition on CondFact to state [95]
+transition on NonternaryExpr to state [120]
+transition on TernaryExpr to state [119]
+transition on IDENT to state [63]
+transition on Factor to state [93]
+transition on Designator to state [92]
+
+-------------------
+lalr_state [186]: {
+  [SwitchStart ::= SWITCH LPAREN Expr (*) RPAREN , {LBRACE }]
+}
+transition on RPAREN to state [187]
+
+-------------------
+lalr_state [187]: {
+  [SwitchStart ::= SWITCH LPAREN Expr RPAREN (*) , {LBRACE }]
+}
+
+-------------------
+lalr_state [188]: {
+  [ReturnStatement ::= RETURN SEMI (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [189]: {
+  [ReturnStatement ::= RETURN Expr (*) SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on SEMI to state [190]
+
+-------------------
+lalr_state [190]: {
+  [ReturnStatement ::= RETURN Expr SEMI (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [191]: {
+  [CondTerm ::= (*) CondTerm AND CondFact , {OR AND RPAREN }]
+  [AddExpr ::= (*) AddExpr AddOp Term , {OR AND MINUS PLUS RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator , {OR AND MINUS PLUS MUL DIV MOD RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) Lparen Expr Rparen , {OR AND MINUS PLUS MUL DIV MOD RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [IfElseStatement ::= IfStart LPAREN (*) Condition EndCondition Statement ElseStart Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Condition ::= (*) CondTerm , {OR RPAREN }]
+  [CondFact ::= (*) NonternaryExpr , {OR AND RPAREN }]
+  [Term ::= (*) Term MulOp Factor , {OR AND MINUS PLUS MUL DIV MOD RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) CharConstant , {OR AND MINUS PLUS MUL DIV MOD RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Lparen ::= (*) LPAREN , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN RPAREN DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [CondTerm ::= (*) CondFact , {OR AND RPAREN }]
+  [NonternaryExpr ::= (*) AddExpr , {OR AND RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [AddExpr ::= (*) Term , {OR AND MINUS PLUS RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) DDesignator StartParams ActPars RPAREN , {OR AND MINUS PLUS MUL DIV MOD RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type LBRACK Expr RBRACK , {OR AND MINUS PLUS MUL DIV MOD RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT IDENT , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN RPAREN DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Term ::= (*) Factor , {OR AND MINUS PLUS MUL DIV MOD RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) BoolConstant , {OR AND MINUS PLUS MUL DIV MOD RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) IDENT , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN RPAREN DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [DDesignator ::= (*) Designator , {OR AND MINUS PLUS MUL DIV MOD LPAREN RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Condition ::= (*) Condition Or CondTerm , {OR RPAREN }]
+  [CondFact ::= (*) NonternaryExpr RelOp NonternaryExpr , {OR AND RPAREN }]
+  [OnlyIfStatement ::= IfStart LPAREN (*) Condition EndCondition Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [AddExpr ::= (*) MINUS Term , {OR AND MINUS PLUS RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NumConstant , {OR AND MINUS PLUS MUL DIV MOD RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Factor ::= (*) NEW Type , {OR AND MINUS PLUS MUL DIV MOD RPAREN LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+  [Designator ::= (*) Designator DOT LENGTH , {OR AND MINUS PLUS MUL DIV MOD LBRACK LPAREN RPAREN DOT LESS NOTEQUAL GREATER GREATEREQUAL LESSEQUAL EQUAL }]
+}
+transition on LPAREN to state [97]
+transition on CondTerm to state [105]
+transition on Factor to state [93]
+transition on Term to state [106]
+transition on DDesignator to state [98]
+transition on NonternaryExpr to state [94]
+transition on CharConstant to state [108]
+transition on CondFact to state [95]
+transition on AddExpr to state [100]
+transition on Condition to state [192]
+transition on NumConstant to state [101]
+transition on Lparen to state [104]
+transition on Designator to state [92]
+transition on NEW to state [103]
+transition on IDENT to state [63]
+transition on BoolConstant to state [96]
+transition on MINUS to state [102]
+
+-------------------
+lalr_state [192]: {
+  [IfElseStatement ::= IfStart LPAREN Condition (*) EndCondition Statement ElseStart Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Condition ::= Condition (*) Or CondTerm , {OR RPAREN }]
+  [EndCondition ::= (*) RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+  [Or ::= (*) OR , {NEW MINUS LPAREN IDENT CharConstant NumConstant BoolConstant }]
+  [OnlyIfStatement ::= IfStart LPAREN Condition (*) EndCondition Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on Or to state [110]
+transition on OR to state [109]
+transition on EndCondition to state [194]
+transition on RPAREN to state [193]
+
+-------------------
+lalr_state [193]: {
+  [EndCondition ::= RPAREN (*) , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [194]: {
+  [IfStart ::= (*) IF , {LPAREN }]
+  [Statement ::= (*) SwitchStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ReturnStatement ::= (*) RETURN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ForStatement ::= (*) ForStart Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [IfStatement ::= (*) OnlyIfStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ContinueStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator DOT LENGTH , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [LDesignator ::= (*) Designator , {ASSIGN INCREMENT DECREMENT }]
+  [Statement ::= (*) ForStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) LDesignator AssignOp Expr , {SEMI }]
+  [ForStart ::= (*) FOR LPAREN ForInitializer SEMI ForCondition SEMI ForAction RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+  [IfStatement ::= (*) IfElseStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ReturnStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [OnlyIfStatement ::= IfStart LPAREN Condition EndCondition (*) Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [DDesignator ::= (*) Designator , {LPAREN }]
+  [OnlyIfStatement ::= (*) IfStart LPAREN Condition EndCondition Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) LBRACE StatementList RBRACE , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) DesignatorStatement SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [IfElseStatement ::= IfStart LPAREN Condition EndCondition (*) Statement ElseStart Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) DDesignator StartParams ActPars RPAREN , {SEMI }]
+  [SwitchStatement ::= (*) SwitchStart LBRACE CaseStatementList RBRACE , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [IfElseStatement ::= (*) IfStart LPAREN Condition EndCondition Statement ElseStart Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ReadStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [ReadStatement ::= (*) READ LPAREN LDesignator RPAREN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [BreakStatement ::= (*) BREAK SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) IfStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) LDesignator INCREMENT , {SEMI }]
+  [SwitchStart ::= (*) SWITCH LPAREN Expr RPAREN , {LBRACE }]
+  [Statement ::= (*) PrintStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ReturnStatement ::= (*) RETURN Expr SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [PrintStatement ::= (*) PRINT LPAREN PrintArgument RPAREN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ContinueStatement ::= (*) CONTINUE SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) BreakStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator DOT IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [DesignatorStatement ::= (*) LDesignator DECREMENT , {SEMI }]
+}
+transition on BreakStatement to state [87]
+transition on FOR to state [86]
+transition on ReadStatement to state [85]
+transition on Statement to state [195]
+transition on ForStart to state [84]
+transition on PRINT to state [82]
+transition on BREAK to state [81]
+transition on ContinueStatement to state [80]
+transition on SwitchStatement to state [79]
+transition on DDesignator to state [78]
+transition on LBRACE to state [77]
+transition on ForStatement to state [76]
+transition on LDesignator to state [75]
+transition on IF to state [74]
+transition on IfElseStatement to state [73]
+transition on SWITCH to state [72]
+transition on IfStatement to state [71]
+transition on RETURN to state [70]
+transition on IfStart to state [69]
+transition on PrintStatement to state [68]
+transition on ReturnStatement to state [67]
+transition on DesignatorStatement to state [66]
+transition on SwitchStart to state [64]
+transition on IDENT to state [63]
+transition on CONTINUE to state [62]
+transition on READ to state [61]
+transition on Designator to state [60]
+transition on OnlyIfStatement to state [59]
+
+-------------------
+lalr_state [195]: {
+  [IfElseStatement ::= IfStart LPAREN Condition EndCondition Statement (*) ElseStart Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ElseStart ::= (*) ELSE , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+  [OnlyIfStatement ::= IfStart LPAREN Condition EndCondition Statement (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on ELSE to state [197]
+transition on ElseStart to state [196]
+
+-------------------
+lalr_state [196]: {
+  [IfStart ::= (*) IF , {LPAREN }]
+  [Statement ::= (*) SwitchStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ReturnStatement ::= (*) RETURN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ForStatement ::= (*) ForStart Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [IfStatement ::= (*) OnlyIfStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ContinueStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator DOT LENGTH , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [LDesignator ::= (*) Designator , {ASSIGN INCREMENT DECREMENT }]
+  [Statement ::= (*) ForStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) LDesignator AssignOp Expr , {SEMI }]
+  [ForStart ::= (*) FOR LPAREN ForInitializer SEMI ForCondition SEMI ForAction RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+  [IfStatement ::= (*) IfElseStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ReturnStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [DDesignator ::= (*) Designator , {LPAREN }]
+  [OnlyIfStatement ::= (*) IfStart LPAREN Condition EndCondition Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) LBRACE StatementList RBRACE , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) DesignatorStatement SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [IfElseStatement ::= IfStart LPAREN Condition EndCondition Statement ElseStart (*) Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) DDesignator StartParams ActPars RPAREN , {SEMI }]
+  [SwitchStatement ::= (*) SwitchStart LBRACE CaseStatementList RBRACE , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [IfElseStatement ::= (*) IfStart LPAREN Condition EndCondition Statement ElseStart Statement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ReadStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [ReadStatement ::= (*) READ LPAREN LDesignator RPAREN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [BreakStatement ::= (*) BREAK SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) IfStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) LDesignator INCREMENT , {SEMI }]
+  [SwitchStart ::= (*) SWITCH LPAREN Expr RPAREN , {LBRACE }]
+  [Statement ::= (*) PrintStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ReturnStatement ::= (*) RETURN Expr SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [PrintStatement ::= (*) PRINT LPAREN PrintArgument RPAREN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ContinueStatement ::= (*) CONTINUE SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) BreakStatement , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator DOT IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [DesignatorStatement ::= (*) LDesignator DECREMENT , {SEMI }]
+}
+transition on BreakStatement to state [87]
+transition on FOR to state [86]
+transition on ReadStatement to state [85]
+transition on Statement to state [198]
+transition on ForStart to state [84]
+transition on PRINT to state [82]
+transition on BREAK to state [81]
+transition on ContinueStatement to state [80]
+transition on SwitchStatement to state [79]
+transition on DDesignator to state [78]
+transition on LBRACE to state [77]
+transition on ForStatement to state [76]
+transition on LDesignator to state [75]
+transition on IF to state [74]
+transition on IfElseStatement to state [73]
+transition on SWITCH to state [72]
+transition on IfStatement to state [71]
+transition on RETURN to state [70]
+transition on IfStart to state [69]
+transition on PrintStatement to state [68]
+transition on ReturnStatement to state [67]
+transition on DesignatorStatement to state [66]
+transition on SwitchStart to state [64]
+transition on IDENT to state [63]
+transition on CONTINUE to state [62]
+transition on READ to state [61]
+transition on Designator to state [60]
+transition on OnlyIfStatement to state [59]
+
+-------------------
+lalr_state [197]: {
+  [ElseStart ::= ELSE (*) , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [198]: {
+  [IfElseStatement ::= IfStart LPAREN Condition EndCondition Statement ElseStart Statement (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [199]: {
+  [Statement ::= DesignatorStatement SEMI (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [200]: {
+  [SwitchStatement ::= SwitchStart LBRACE (*) CaseStatementList RBRACE , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [CaseStatementList ::= (*) , {CASE RBRACE }]
+  [CaseStatementList ::= (*) CaseStatementList CaseStatement , {CASE RBRACE }]
+}
+transition on CaseStatementList to state [201]
+
+-------------------
+lalr_state [201]: {
+  [SwitchStatement ::= SwitchStart LBRACE CaseStatementList (*) RBRACE , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [CaseStart ::= (*) CASE , {NumConstant }]
+  [CaseConstant ::= (*) CaseStart NumConstant , {COLON }]
+  [CaseStatementList ::= CaseStatementList (*) CaseStatement , {CASE RBRACE }]
+  [CaseStatement ::= (*) CaseConstant COLON StatementList , {CASE RBRACE }]
+}
+transition on CASE to state [206]
+transition on RBRACE to state [205]
+transition on CaseStart to state [204]
+transition on CaseConstant to state [203]
+transition on CaseStatement to state [202]
+
+-------------------
+lalr_state [202]: {
+  [CaseStatementList ::= CaseStatementList CaseStatement (*) , {CASE RBRACE }]
+}
+
+-------------------
+lalr_state [203]: {
+  [CaseStatement ::= CaseConstant (*) COLON StatementList , {CASE RBRACE }]
+}
+transition on COLON to state [208]
+
+-------------------
+lalr_state [204]: {
+  [CaseConstant ::= CaseStart (*) NumConstant , {COLON }]
+}
+transition on NumConstant to state [207]
+
+-------------------
+lalr_state [205]: {
+  [SwitchStatement ::= SwitchStart LBRACE CaseStatementList RBRACE (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [206]: {
+  [CaseStart ::= CASE (*) , {NumConstant }]
+}
+
+-------------------
+lalr_state [207]: {
+  [CaseConstant ::= CaseStart NumConstant (*) , {COLON }]
+}
+
+-------------------
+lalr_state [208]: {
+  [StatementList ::= (*) , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [StatementList ::= (*) StatementList Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [CaseStatement ::= CaseConstant COLON (*) StatementList , {CASE RBRACE }]
+}
+transition on StatementList to state [209]
+
+-------------------
+lalr_state [209]: {
+  [IfStart ::= (*) IF , {LPAREN }]
+  [StatementList ::= StatementList (*) Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) SwitchStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ReturnStatement ::= (*) RETURN SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ForStatement ::= (*) ForStart Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [IfStatement ::= (*) OnlyIfStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ContinueStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator DOT LENGTH , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [LDesignator ::= (*) Designator , {ASSIGN INCREMENT DECREMENT }]
+  [Statement ::= (*) ForStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) LDesignator AssignOp Expr , {SEMI }]
+  [ForStart ::= (*) FOR LPAREN ForInitializer SEMI ForCondition SEMI ForAction RPAREN , {BREAK CONTINUE RETURN IF READ PRINT SWITCH FOR LBRACE IDENT }]
+  [IfStatement ::= (*) IfElseStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ReturnStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [CaseStatement ::= CaseConstant COLON StatementList (*) , {CASE RBRACE }]
+  [DDesignator ::= (*) Designator , {LPAREN }]
+  [OnlyIfStatement ::= (*) IfStart LPAREN Condition EndCondition Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) LBRACE StatementList RBRACE , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) DesignatorStatement SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) DDesignator StartParams ActPars RPAREN , {SEMI }]
+  [SwitchStatement ::= (*) SwitchStart LBRACE CaseStatementList RBRACE , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [IfElseStatement ::= (*) IfStart LPAREN Condition EndCondition Statement ElseStart Statement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) ReadStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [ReadStatement ::= (*) READ LPAREN LDesignator RPAREN SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [BreakStatement ::= (*) BREAK SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) IfStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [DesignatorStatement ::= (*) LDesignator INCREMENT , {SEMI }]
+  [SwitchStart ::= (*) SWITCH LPAREN Expr RPAREN , {LBRACE }]
+  [Statement ::= (*) PrintStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ReturnStatement ::= (*) RETURN Expr SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [PrintStatement ::= (*) PRINT LPAREN PrintArgument RPAREN SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [ContinueStatement ::= (*) CONTINUE SEMI , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Statement ::= (*) BreakStatement , {BREAK CONTINUE RETURN IF READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [Designator ::= (*) Designator DOT IDENT , {ASSIGN INCREMENT DECREMENT LBRACK LPAREN DOT }]
+  [DesignatorStatement ::= (*) LDesignator DECREMENT , {SEMI }]
+}
+transition on BreakStatement to state [87]
+transition on FOR to state [86]
+transition on ReadStatement to state [85]
+transition on ForStart to state [84]
+transition on Statement to state [83]
+transition on PRINT to state [82]
+transition on BREAK to state [81]
+transition on ContinueStatement to state [80]
+transition on SwitchStatement to state [79]
+transition on DDesignator to state [78]
+transition on LBRACE to state [77]
+transition on ForStatement to state [76]
+transition on LDesignator to state [75]
+transition on IF to state [74]
+transition on IfElseStatement to state [73]
+transition on SWITCH to state [72]
+transition on IfStatement to state [71]
+transition on RETURN to state [70]
+transition on IfStart to state [69]
+transition on PrintStatement to state [68]
+transition on ReturnStatement to state [67]
+transition on DesignatorStatement to state [66]
+transition on SwitchStart to state [64]
+transition on IDENT to state [63]
+transition on CONTINUE to state [62]
+transition on READ to state [61]
+transition on Designator to state [60]
+transition on OnlyIfStatement to state [59]
+
+-------------------
+lalr_state [210]: {
+  [ContinueStatement ::= CONTINUE SEMI (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [211]: {
+  [Designator ::= (*) Designator DOT IDENT , {LBRACK RPAREN DOT }]
+  [Designator ::= (*) Designator LBRACK Expr RBRACK , {LBRACK RPAREN DOT }]
+  [Designator ::= (*) Designator DOT LENGTH , {LBRACK RPAREN DOT }]
+  [ReadStatement ::= READ LPAREN (*) LDesignator RPAREN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+  [LDesignator ::= (*) Designator , {RPAREN }]
+  [Designator ::= (*) IDENT , {LBRACK RPAREN DOT }]
+}
+transition on LDesignator to state [213]
+transition on Designator to state [212]
+transition on IDENT to state [63]
+
+-------------------
+lalr_state [212]: {
+  [Designator ::= Designator (*) LBRACK Expr RBRACK , {LBRACK RPAREN DOT }]
+  [Designator ::= Designator (*) DOT LENGTH , {LBRACK RPAREN DOT }]
+  [LDesignator ::= Designator (*) , {RPAREN }]
+  [Designator ::= Designator (*) DOT IDENT , {LBRACK RPAREN DOT }]
+}
+transition on DOT to state [161]
+transition on LBRACK to state [160]
+
+-------------------
+lalr_state [213]: {
+  [ReadStatement ::= READ LPAREN LDesignator (*) RPAREN SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on RPAREN to state [214]
+
+-------------------
+lalr_state [214]: {
+  [ReadStatement ::= READ LPAREN LDesignator RPAREN (*) SEMI , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+transition on SEMI to state [215]
+
+-------------------
+lalr_state [215]: {
+  [ReadStatement ::= READ LPAREN LDesignator RPAREN SEMI (*) , {BREAK CONTINUE RETURN IF ELSE READ PRINT SWITCH CASE FOR LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [216]: {
+  [FormPar ::= Type Variable (*) , {COMMA RPAREN }]
+}
+
+-------------------
+lalr_state [217]: {
+  [Variable ::= IDENT (*) LBRACK RBRACK , {SEMI COMMA RPAREN }]
+  [Variable ::= IDENT (*) , {SEMI COMMA RPAREN }]
+}
+transition on LBRACK to state [218]
+
+-------------------
+lalr_state [218]: {
+  [Variable ::= IDENT LBRACK (*) RBRACK , {SEMI COMMA RPAREN }]
+}
+transition on RBRACK to state [219]
+
+-------------------
+lalr_state [219]: {
+  [Variable ::= IDENT LBRACK RBRACK (*) , {SEMI COMMA RPAREN }]
+}
+
+-------------------
+lalr_state [220]: {
+  [Constant ::= (*) IDENT ASSIGN TypeConstant , {SEMI COMMA }]
+  [ConstList ::= ConstList COMMA (*) Constant , {SEMI COMMA }]
+}
+transition on IDENT to state [27]
+transition on Constant to state [222]
+
+-------------------
+lalr_state [221]: {
+  [ConstDecl ::= ConstList SEMI (*) , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [222]: {
+  [ConstList ::= ConstList COMMA Constant (*) , {SEMI COMMA }]
+}
+
+-------------------
+lalr_state [223]: {
+  [ClassFlds ::= (*) ClassVars , {LBRACE RBRACE }]
+  [ClassVars ::= (*) , {LBRACE RBRACE IDENT }]
+  [AbstractClassDecl ::= AbstractClassName LBRACE (*) ClassFlds AbstractClassMethods RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [ClassVars ::= (*) ClassVars VarDecl , {LBRACE RBRACE IDENT }]
+}
+transition on ClassVars to state [35]
+transition on ClassFlds to state [224]
+
+-------------------
+lalr_state [224]: {
+  [AbstractClassMethods ::= (*) LBRACE AbstractClassMethodList RBRACE , {RBRACE }]
+  [AbstractClassDecl ::= AbstractClassName LBRACE ClassFlds (*) AbstractClassMethods RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [AbstractClassMethods ::= (*) , {RBRACE }]
+}
+transition on AbstractClassMethods to state [226]
+transition on LBRACE to state [225]
+
+-------------------
+lalr_state [225]: {
+  [AbstractClassMethodList ::= (*) AbstractMethodDecl SEMI , {ABSTRACT VOID RBRACE IDENT }]
+  [AbstractClassMethodList ::= (*) AbstractClassMethodList MethodDecl , {ABSTRACT VOID RBRACE IDENT }]
+  [MethodDecl ::= (*) ReturnType MethodName LPAREN FormPars RPAREN ClassVars LBRACE StatementList RBRACE , {ABSTRACT VOID RBRACE IDENT }]
+  [ReturnType ::= (*) Type , {IDENT }]
+  [AbstractMethodName ::= (*) Abstract ReturnType MethodName , {LPAREN }]
+  [AbstractClassMethodList ::= (*) MethodDecl , {ABSTRACT VOID RBRACE IDENT }]
+  [ReturnType ::= (*) VOID , {IDENT }]
+  [AbstractMethodDecl ::= (*) AbstractMethodName LPAREN FormPars RPAREN , {SEMI }]
+  [AbstractClassMethods ::= LBRACE (*) AbstractClassMethodList RBRACE , {RBRACE }]
+  [AbstractClassMethodList ::= (*) AbstractClassMethodList AbstractMethodDecl SEMI , {ABSTRACT VOID RBRACE IDENT }]
+  [Type ::= (*) IDENT , {IDENT }]
+  [Abstract ::= (*) ABSTRACT , {VOID IDENT }]
+}
+transition on AbstractMethodDecl to state [233]
+transition on AbstractClassMethodList to state [232]
+transition on Abstract to state [231]
+transition on ReturnType to state [45]
+transition on VOID to state [44]
+transition on MethodDecl to state [230]
+transition on IDENT to state [10]
+transition on ABSTRACT to state [229]
+transition on AbstractMethodName to state [228]
+transition on Type to state [41]
+
+-------------------
+lalr_state [226]: {
+  [AbstractClassDecl ::= AbstractClassName LBRACE ClassFlds AbstractClassMethods (*) RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+transition on RBRACE to state [227]
+
+-------------------
+lalr_state [227]: {
+  [AbstractClassDecl ::= AbstractClassName LBRACE ClassFlds AbstractClassMethods RBRACE (*) , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [228]: {
+  [AbstractMethodDecl ::= AbstractMethodName (*) LPAREN FormPars RPAREN , {SEMI }]
+}
+transition on LPAREN to state [241]
+
+-------------------
+lalr_state [229]: {
+  [Abstract ::= ABSTRACT (*) , {VOID IDENT }]
+}
+
+-------------------
+lalr_state [230]: {
+  [AbstractClassMethodList ::= MethodDecl (*) , {ABSTRACT VOID RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [231]: {
+  [ReturnType ::= (*) Type , {IDENT }]
+  [AbstractMethodName ::= Abstract (*) ReturnType MethodName , {LPAREN }]
+  [Type ::= (*) IDENT , {IDENT }]
+  [ReturnType ::= (*) VOID , {IDENT }]
+}
+transition on ReturnType to state [239]
+transition on VOID to state [44]
+transition on IDENT to state [10]
+transition on Type to state [41]
+
+-------------------
+lalr_state [232]: {
+  [AbstractClassMethodList ::= AbstractClassMethodList (*) MethodDecl , {ABSTRACT VOID RBRACE IDENT }]
+  [MethodDecl ::= (*) ReturnType MethodName LPAREN FormPars RPAREN ClassVars LBRACE StatementList RBRACE , {ABSTRACT VOID RBRACE IDENT }]
+  [ReturnType ::= (*) Type , {IDENT }]
+  [AbstractMethodName ::= (*) Abstract ReturnType MethodName , {LPAREN }]
+  [ReturnType ::= (*) VOID , {IDENT }]
+  [AbstractClassMethods ::= LBRACE AbstractClassMethodList (*) RBRACE , {RBRACE }]
+  [AbstractClassMethodList ::= AbstractClassMethodList (*) AbstractMethodDecl SEMI , {ABSTRACT VOID RBRACE IDENT }]
+  [AbstractMethodDecl ::= (*) AbstractMethodName LPAREN FormPars RPAREN , {SEMI }]
+  [Type ::= (*) IDENT , {IDENT }]
+  [Abstract ::= (*) ABSTRACT , {VOID IDENT }]
+}
+transition on RBRACE to state [237]
+transition on AbstractMethodDecl to state [236]
+transition on Abstract to state [231]
+transition on ReturnType to state [45]
+transition on VOID to state [44]
+transition on MethodDecl to state [235]
+transition on IDENT to state [10]
+transition on ABSTRACT to state [229]
+transition on AbstractMethodName to state [228]
+transition on Type to state [41]
+
+-------------------
+lalr_state [233]: {
+  [AbstractClassMethodList ::= AbstractMethodDecl (*) SEMI , {ABSTRACT VOID RBRACE IDENT }]
+}
+transition on SEMI to state [234]
+
+-------------------
+lalr_state [234]: {
+  [AbstractClassMethodList ::= AbstractMethodDecl SEMI (*) , {ABSTRACT VOID RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [235]: {
+  [AbstractClassMethodList ::= AbstractClassMethodList MethodDecl (*) , {ABSTRACT VOID RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [236]: {
+  [AbstractClassMethodList ::= AbstractClassMethodList AbstractMethodDecl (*) SEMI , {ABSTRACT VOID RBRACE IDENT }]
+}
+transition on SEMI to state [238]
+
+-------------------
+lalr_state [237]: {
+  [AbstractClassMethods ::= LBRACE AbstractClassMethodList RBRACE (*) , {RBRACE }]
+}
+
+-------------------
+lalr_state [238]: {
+  [AbstractClassMethodList ::= AbstractClassMethodList AbstractMethodDecl SEMI (*) , {ABSTRACT VOID RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [239]: {
+  [MethodName ::= (*) IDENT , {LPAREN }]
+  [AbstractMethodName ::= Abstract ReturnType (*) MethodName , {LPAREN }]
+}
+transition on MethodName to state [240]
+transition on IDENT to state [46]
+
+-------------------
+lalr_state [240]: {
+  [AbstractMethodName ::= Abstract ReturnType MethodName (*) , {LPAREN }]
+}
+
+-------------------
+lalr_state [241]: {
+  [FormPar ::= (*) Type Variable , {COMMA RPAREN }]
+  [FormPars ::= (*) , {RPAREN }]
+  [FormalPars ::= (*) FormPar , {COMMA RPAREN }]
+  [FormPars ::= (*) FormalPars , {RPAREN }]
+  [AbstractMethodDecl ::= AbstractMethodName LPAREN (*) FormPars RPAREN , {SEMI }]
+  [Type ::= (*) IDENT , {IDENT }]
+  [FormalPars ::= (*) FormalPars COMMA FormPar , {COMMA RPAREN }]
+}
+transition on FormalPars to state [52]
+transition on FormPar to state [51]
+transition on IDENT to state [10]
+transition on FormPars to state [242]
+transition on Type to state [49]
+
+-------------------
+lalr_state [242]: {
+  [AbstractMethodDecl ::= AbstractMethodName LPAREN FormPars (*) RPAREN , {SEMI }]
+}
+transition on RPAREN to state [243]
+
+-------------------
+lalr_state [243]: {
+  [AbstractMethodDecl ::= AbstractMethodName LPAREN FormPars RPAREN (*) , {SEMI }]
+}
+
+-------------------
+lalr_state [244]: {
+  [AbstractClassName ::= ABSTRACT ClassName (*) , {LBRACE }]
+}
+
+-------------------
+lalr_state [245]: {
+  [MethodDeclList ::= MethodDeclList (*) MethodDecl , {VOID RBRACE IDENT }]
+  [Program ::= PROG ProgramName DeclList LBRACE MethodDeclList (*) RBRACE , {EOF }]
+  [MethodDecl ::= (*) ReturnType MethodName LPAREN FormPars RPAREN ClassVars LBRACE StatementList RBRACE , {VOID RBRACE IDENT }]
+  [ReturnType ::= (*) Type , {IDENT }]
+  [Type ::= (*) IDENT , {IDENT }]
+  [ReturnType ::= (*) VOID , {IDENT }]
+}
+transition on ReturnType to state [45]
+transition on VOID to state [44]
+transition on MethodDecl to state [43]
+transition on IDENT to state [10]
+transition on RBRACE to state [246]
+transition on Type to state [41]
+
+-------------------
+lalr_state [246]: {
+  [Program ::= PROG ProgramName DeclList LBRACE MethodDeclList RBRACE (*) , {EOF }]
+}
+
+-------------------
+lalr_state [247]: {
+  [VarList ::= Variable (*) , {SEMI COMMA }]
+}
+
+-------------------
+lalr_state [248]: {
+  [VarList ::= VarList (*) COMMA Variable , {SEMI COMMA }]
+  [VarDecl ::= Type VarList (*) SEMI , {CONST ENUM CLASS ABSTRACT LBRACE RBRACE IDENT }]
+}
+transition on SEMI to state [250]
+transition on COMMA to state [249]
+
+-------------------
+lalr_state [249]: {
+  [VarList ::= VarList COMMA (*) Variable , {SEMI COMMA }]
+  [Variable ::= (*) IDENT LBRACK RBRACK , {SEMI COMMA }]
+  [Variable ::= (*) IDENT , {SEMI COMMA }]
+}
+transition on IDENT to state [217]
+transition on Variable to state [251]
+
+-------------------
+lalr_state [250]: {
+  [VarDecl ::= Type VarList SEMI (*) , {CONST ENUM CLASS ABSTRACT LBRACE RBRACE IDENT }]
+}
+
+-------------------
+lalr_state [251]: {
+  [VarList ::= VarList COMMA Variable (*) , {SEMI COMMA }]
+}
+
+-------------------
+lalr_state [252]: {
+  [EnumDecl ::= ENUM EnumName (*) LBRACE EnumConstList RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+transition on LBRACE to state [254]
+
+-------------------
+lalr_state [253]: {
+  [EnumName ::= IDENT (*) , {LBRACE }]
+}
+
+-------------------
+lalr_state [254]: {
+  [EnumConstant ::= (*) IDENT ASSIGN NumConstant , {COMMA RBRACE }]
+  [EnumConstList ::= (*) EnumConstList COMMA EnumConstant , {COMMA RBRACE }]
+  [EnumConstant ::= (*) IDENT , {COMMA RBRACE }]
+  [EnumDecl ::= ENUM EnumName LBRACE (*) EnumConstList RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+  [EnumConstList ::= (*) EnumConstant , {COMMA RBRACE }]
+}
+transition on IDENT to state [257]
+transition on EnumConstList to state [256]
+transition on EnumConstant to state [255]
+
+-------------------
+lalr_state [255]: {
+  [EnumConstList ::= EnumConstant (*) , {COMMA RBRACE }]
+}
+
+-------------------
+lalr_state [256]: {
+  [EnumConstList ::= EnumConstList (*) COMMA EnumConstant , {COMMA RBRACE }]
+  [EnumDecl ::= ENUM EnumName LBRACE EnumConstList (*) RBRACE , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+transition on RBRACE to state [261]
+transition on COMMA to state [260]
+
+-------------------
+lalr_state [257]: {
+  [EnumConstant ::= IDENT (*) ASSIGN NumConstant , {COMMA RBRACE }]
+  [EnumConstant ::= IDENT (*) , {COMMA RBRACE }]
+}
+transition on ASSIGN to state [258]
+
+-------------------
+lalr_state [258]: {
+  [EnumConstant ::= IDENT ASSIGN (*) NumConstant , {COMMA RBRACE }]
+}
+transition on NumConstant to state [259]
+
+-------------------
+lalr_state [259]: {
+  [EnumConstant ::= IDENT ASSIGN NumConstant (*) , {COMMA RBRACE }]
+}
+
+-------------------
+lalr_state [260]: {
+  [EnumConstList ::= EnumConstList COMMA (*) EnumConstant , {COMMA RBRACE }]
+  [EnumConstant ::= (*) IDENT ASSIGN NumConstant , {COMMA RBRACE }]
+  [EnumConstant ::= (*) IDENT , {COMMA RBRACE }]
+}
+transition on EnumConstant to state [262]
+transition on IDENT to state [257]
+
+-------------------
+lalr_state [261]: {
+  [EnumDecl ::= ENUM EnumName LBRACE EnumConstList RBRACE (*) , {CONST ENUM CLASS ABSTRACT LBRACE IDENT }]
+}
+
+-------------------
+lalr_state [262]: {
+  [EnumConstList ::= EnumConstList COMMA EnumConstant (*) , {COMMA RBRACE }]
+}
+
+-------------------
+lalr_state [263]: {
+  [$START ::= Program EOF (*) , {EOF }]
+}
+
+-------------------
+Closing files...
+------- CUP v0.10k Parser Generation Summary -------
+  0 errors and 0 warnings
+  52 terminals, 86 non-terminals, and 156 productions declared, 
+  producing 264 unique parse states.
+  0 terminals declared but not used.
+  0 non-terminals declared but not used.
+  0 productions never reduced.
+  0 conflicts detected (0 expected).
+  Code written to "MJParser.java", and "sym.java".
+---------------------------------------------------- (v0.10k)

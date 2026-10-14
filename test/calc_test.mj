@@ -1,0 +1,31 @@
+program test
+const int a = 2;
+int b;
+int niz[];
+char cniz[];
+enum Broj { NULA, JEDAN, PET=5, DESET=10}
+{
+	void main()
+	int c;
+	{
+		c = 2;
+		c++;
+		print(c);
+		print(ord('a'));
+		niz = new int[3];
+		niz[0] = Broj.PET;
+		niz[0]++;
+		print(niz[0]);
+		print(Broj.PET);
+		b = niz[0];
+		read(c);
+		c = len(niz);
+		print(c);
+		cniz = new char[4];
+		cniz[0] = 'a';
+		c = 3;
+		print(len(niz));
+		print('c');
+		print(chr(100));
+	}
+}

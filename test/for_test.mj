@@ -1,0 +1,72 @@
+program for_test
+
+{
+
+	void main()int x;int i; 
+	{	
+		read(x);
+		for (i=0;i<x;i++){
+			print(i);
+		}
+		
+		print(eol);
+		
+		for(;x>0;x--){
+			print(x);
+		}
+		
+		print(eol);
+		
+		for(i=0; i+x<5;){
+			print('a');
+			i++;
+			x++;
+		}
+		
+		print(eol);
+		
+		for (i=0;i<3;i++){
+			for(x=3;x>0;x--){
+				print(i);
+				print(x);
+				print(eol);
+			}
+		}
+		
+		for (i=0;i<8;i++){
+			if (i%2==1) continue;
+			print(i);
+		}
+		
+		print(eol);
+		
+		read(x);
+		
+		for (i=0;;i++){
+			print(i);
+			if (i>=x) break;
+		}
+		
+		print(eol);
+		
+		for (i=0;i<5;i++){
+			for(x=0;x<5;x++){
+				if (i<x) break;
+				print(x);
+			}
+			print(eol);
+		}
+		
+		print(eol);
+		
+		for (i=0;i<5;i++){
+			for(x=0;x<5;x++){
+				if (x==i) continue;
+				print(x);
+			}
+			print(eol);
+		}
+		
+		
+	}
+}

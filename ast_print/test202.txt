@@ -1,0 +1,6 @@
+ERROR 22:30:30,626 - 
+Sintaksna greska na liniji 2
+ERROR 22:30:30,626 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 2
+ERROR 22:30:47,553 - 
+Sintaksna greska na liniji 12
+ERROR 22:30:47,553 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 12

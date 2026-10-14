@@ -1,0 +1,39 @@
+program test
+const int a = 2;
+int b;
+{
+	void main()
+	int c;
+	{
+		b = 5;
+		
+		if (true){
+			print('t');print(eol);
+		}
+		else{
+			print('n');print(eol);
+		}
+		
+		read(c);
+		
+		if (c==a){
+			print(1);
+		}
+		if (c>a && c<b){
+			print(2);
+		}
+		if (c == 3 || c == 5){
+			print(3);
+		}
+		if (c==b){
+			print(4);
+		}
+		if (c>=b){
+			print(5);
+		}
+		if(c<=b){
+			print(6);
+		}
+		
+	}
+}

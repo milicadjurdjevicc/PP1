@@ -1,0 +1,37 @@
+INFO  21:31:53,754 - Compiling source file: C:\Users\milica\Desktop\ETF\PP1\projekat\workspace\MJCompiler\test\program.mj
+INFO  21:31:53,793 - Program(
+ MJProgram
+  DeclarationList(
+    DeclarationList(
+      EmptyDecList(
+      ) [EmptyDecList]
+      VarDeclaration(
+        VarDecl(
+          Type(
+           int
+          ) [Type]
+          SingleVarList(
+            SingleVariable(
+             y
+            ) [SingleVariable]
+          ) [SingleVarList]
+        ) [VarDecl]
+      ) [VarDeclaration]
+    ) [DeclarationList]
+    VarDeclaration(
+      VarDecl(
+        Type(
+         int
+        ) [Type]
+        SingleVarList(
+          SingleVariable(
+           x
+          ) [SingleVariable]
+        ) [SingleVarList]
+      ) [VarDecl]
+    ) [VarDeclaration]
+  ) [DeclarationList]
+  EmptyMethodList(
+  ) [EmptyMethodList]
+) [Program]
+INFO  21:31:53,795 - ===================================
